@@ -7,6 +7,14 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [Floating Tea House in the Clouds](https://promptbookapp.github.io/prompts/floating-tea-house-in-the-clouds/)
+- [Sunlit Brutalist Atrium](https://promptbookapp.github.io/prompts/sunlit-brutalist-atrium/)
+- [The Vinyl Repairman](https://promptbookapp.github.io/prompts/the-vinyl-repairman/)
+- [Stellar Nursery Drift](https://promptbookapp.github.io/prompts/stellar-nursery-drift/)
+- [Urban Parkour Vault](https://promptbookapp.github.io/prompts/urban-parkour-vault/)
+- [Golden Astrolabe Calibration](https://promptbookapp.github.io/prompts/golden-astrolabe-calibration/)
+- [The Bronze Scribe of Alexandria](https://promptbookapp.github.io/prompts/the-bronze-scribe-of-alexandria/)
+- [Liquid Mercury Origami Crane](https://promptbookapp.github.io/prompts/liquid-mercury-origami-crane/)
 - [Luminous Lapis Lazuli Mihrab](https://promptbookapp.github.io/prompts/luminous-lapis-lazuli-mihrab/)
 - [The Porcelain Cryptid](https://promptbookapp.github.io/prompts/the-porcelain-cryptid/)
 - [Nebula Weaver's Loom](https://promptbookapp.github.io/prompts/nebula-weaver-s-loom/)
@@ -49,11 +57,3 @@
 - [The Surveyor's Alpine Pocket](https://promptbookapp.github.io/prompts/the-surveyor-s-alpine-pocket/)
 - [The Glasswing Butterfly's Morning Dew](https://promptbookapp.github.io/prompts/the-glasswing-butterfly-s-morning-dew/)
 - [Neon Citrus Splash in Obsidian Glass](https://promptbookapp.github.io/prompts/neon-citrus-splash-in-obsidian-glass/)
-- [The Bakery Inside a Walnut Shell](https://promptbookapp.github.io/prompts/the-bakery-inside-a-walnut-shell/)
-- [Elixir of the Amethyst Sphere](https://promptbookapp.github.io/prompts/elixir-of-the-amethyst-sphere/)
-- [Ghost of the Himalayan Chasm](https://promptbookapp.github.io/prompts/ghost-of-the-himalayan-chasm/)
-- [The Horologist's Mouse Cobbler](https://promptbookapp.github.io/prompts/the-horologist-s-mouse-cobbler/)
-- [The Holographic Blacksmith of Shinjuku](https://promptbookapp.github.io/prompts/the-holographic-blacksmith-of-shinjuku/)
-- [Super 8 Morning at the Desert Motel](https://promptbookapp.github.io/prompts/super-8-morning-at-the-desert-motel/)
-- [Abyssal Leviathan's Ceramic Garden](https://promptbookapp.github.io/prompts/abyssal-leviathan-s-ceramic-garden/)
-- [Fractal Symphony of Velvet Echoes](https://promptbookapp.github.io/prompts/fractal-symphony-of-velvet-echoes/)
