@@ -7,6 +7,9 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [Lanterns of Jiufen](https://promptbookapp.github.io/prompts/lanterns-of-jiufen/)
+- [The Vintage Clockmaker](https://promptbookapp.github.io/prompts/the-vintage-clockmaker/)
+- [Midnight Sapphire Coupe](https://promptbookapp.github.io/prompts/midnight-sapphire-coupe/)
 - [Floating Tea House in the Clouds](https://promptbookapp.github.io/prompts/floating-tea-house-in-the-clouds/)
 - [Sunlit Brutalist Atrium](https://promptbookapp.github.io/prompts/sunlit-brutalist-atrium/)
 - [The Vinyl Repairman](https://promptbookapp.github.io/prompts/the-vinyl-repairman/)
@@ -54,6 +57,3 @@
 - [The Clockmaker's Tiny Aviary](https://promptbookapp.github.io/prompts/the-clockmaker-s-tiny-aviary/)
 - [Sovereign of the Braided Tundra](https://promptbookapp.github.io/prompts/sovereign-of-the-braided-tundra/)
 - [Smoked Sesame Glass Sphere](https://promptbookapp.github.io/prompts/smoked-sesame-glass-sphere/)
-- [The Surveyor's Alpine Pocket](https://promptbookapp.github.io/prompts/the-surveyor-s-alpine-pocket/)
-- [The Glasswing Butterfly's Morning Dew](https://promptbookapp.github.io/prompts/the-glasswing-butterfly-s-morning-dew/)
-- [Neon Citrus Splash in Obsidian Glass](https://promptbookapp.github.io/prompts/neon-citrus-splash-in-obsidian-glass/)
