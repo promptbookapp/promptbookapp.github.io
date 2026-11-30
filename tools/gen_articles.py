@@ -110,6 +110,30 @@ def card(it):
     img = f'<img src="{esc(it["image"])}" alt="" loading="lazy">' if it.get('image') else ''
     return f'<a class="c" href="/prompts/{it["slug"]}/">{img}<div><b>{esc(it["title"])}</b><small>{esc(it["category"])}</small></div></a>'
 
+PLAYLIST_ID = os.environ.get('PLAYLIST_ID', 'PLOLUDFcKa2gU')
+
+def build_videos():
+    """Reads the public YouTube playlist feed and writes videos.json for the app (kept as it was if YouTube cannot be reached)."""
+    import xml.etree.ElementTree as ET
+    url = 'https://www.youtube.com/feeds/videos.xml?playlist_id=' + PLAYLIST_ID
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 pb-articles'}), timeout=30) as r:
+            root = ET.fromstring(r.read())
+    except Exception as e:
+        print('Playlist feed not available (%s) - videos.json left unchanged.' % e)
+        return
+    ns = {'a': 'http://www.w3.org/2005/Atom', 'yt': 'http://www.youtube.com/xml/schemas/2015'}
+    vids = []
+    for en in root.findall('a:entry', ns):
+        vid = en.findtext('yt:videoId', default='', namespaces=ns)
+        title = (en.findtext('a:title', default='', namespaces=ns) or '').strip()
+        date = (en.findtext('a:published', default='', namespaces=ns) or '')[:10]
+        if vid and title:
+            vids.append({'id': vid, 'title': title, 'date': date})
+    if vids:
+        json.dump(vids[:20], open(os.path.join(ROOT, 'videos.json'), 'w'), ensure_ascii=False, indent=1)
+        print('%d playlist videos' % len(vids))
+
 def main():
     raw = load(); items, seen = [], set()
     for x in raw:
@@ -172,3 +196,4 @@ def main():
         f'- App: {PLAY}\n- Website: {SITE}/\n- All prompts: {SITE}/prompts/\n\n## Latest prompts\n' + ''.join(f"- [{i['title']}]({SITE}/prompts/{i['slug']}/)\n" for i in items[:50]))
     print(f'{len(items)} articles generated')
 main()
+build_videos()
