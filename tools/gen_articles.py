@@ -5,6 +5,7 @@ import json, os, re, sys, html, urllib.request, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://promptbookapp.github.io'
+MKA = 'https://mansoorkhanacademy.github.io/'
 PLAY = 'https://play.google.com/store/apps/details?id=com.mkhanacademy.promptbookapp'
 FEED = os.environ.get('PROMPTS_FEED', 'https://prompt-book-3aa95-default-rtdb.firebaseio.com/prompts.json')
 FEED_FILE = os.environ.get('PROMPTS_FILE')        # local JSON, used for testing
@@ -61,7 +62,7 @@ def page(title, desc, canonical, body, ld, image=''):
 <style>{CSS}</style></head><body><div class="wrap">
 <header><a href="/">Prompt Book</a><nav><a href="/prompts/">All prompts</a><a href="{PLAY}">Get the app</a></nav></header>
 {body}
-<footer><p><strong>Mansoor Khan Academy</strong> · <a href="/">Prompt Book</a> · <a href="https://mansoorkhan8185.github.io/Prompt-BooK-Privacy-Policy/">Privacy Policy</a></p>
+<footer><p>Made by <a href="{MKA}"><strong>Mansoor Khan Academy</strong></a> · <a href="{MKA}apps/">More apps</a> · <a href="/">Prompt Book</a> · <a href="https://mansoorkhan8185.github.io/Prompt-BooK-Privacy-Policy/">Privacy Policy</a></p>
 <p>Results may differ from the preview. Prompt Book is not affiliated with any AI tool or social platform.</p></footer></div></body></html>"""
 
 INSTALL = f"""<h2>How to use this prompt in the Prompt Book app</h2>
@@ -84,7 +85,7 @@ def article(it, date, others):
     faq_html = ('<h2>Questions</h2>' + ''.join(f'<h3>{esc(f["q"])}</h3><p>{esc(f["a"])}</p>' for f in faqs)) if faqs else ''
     rel = ''.join(f'<li><a href="/prompts/{o["slug"]}/">{esc(o["title"])}</a></li>' for o in others)
     body = f"""<p class="crumbs"><a href="/">Home</a> › <a href="/prompts/">Prompts</a> › {esc(cat)}</p>
-<span class="tag">{esc(cat)}</span><h1>{esc(t)}</h1><p class="crumbs">Added {esc(date)} · by Mansoor Khan Academy</p>
+<span class="tag">{esc(cat)}</span><h1>{esc(t)}</h1><p class="crumbs">Added {esc(date)} · by <a href="{MKA}">Mansoor Khan Academy</a></p>
 {img}
 {paras or f'<p>This is a <b>{esc(cat)}</b> prompt for AI video and image generators. It describes the scene in detail so the AI tool does not start from a blank page.</p>'}
 <p>Here is the start of the prompt:</p>
@@ -97,7 +98,7 @@ def article(it, date, others):
 <li>Most prompts are written for vertical 9:16 video, the format used by Shorts, Reels and TikTok.</li><li>Try the same prompt in more than one AI tool and keep the result you like best.</li></ul>
 {('<h2>More ' + esc(cat) + ' prompts</h2><ul>' + rel + '</ul>') if rel else ''}"""
     ld = ([{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f['q'], "acceptedAnswer": {"@type": "Answer", "text": f['a']}} for f in faqs]}] if faqs else []) + [{"@context": "https://schema.org", "@type": "Article", "headline": t, "description": desc, "datePublished": date,
-           "author": {"@type": "Organization", "name": "Mansoor Khan Academy"}, "mainEntityOfPage": url,
+           "author": {"@type": "Organization", "name": "Mansoor Khan Academy", "url": MKA}, "publisher": {"@type": "Organization", "name": "Prompt Book by Mansoor Khan Academy", "url": SITE + "/"}, "mainEntityOfPage": url,
            **({"image": it['image']} if it.get('image') else {})},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
@@ -156,6 +157,9 @@ def main():
     open(os.path.join(pdir, 'index.html'), 'w', encoding='utf-8').write(page('AI Video Prompts, Updated Daily | Prompt Book',
         'Browse AI video prompts by category. New prompts are added every day. Install the free Prompt Book app to copy them.', SITE + '/prompts/',
         f'<h1>AI video prompts, updated daily</h1><p>New prompts are added every day. Open any prompt to read a preview, then get the full prompt in the free Prompt Book app.</p><p><a class="btn" href="{PLAY}">Install from Google Play</a></p>{secs}', ld))
+    # feed used by other sites (for example Mansoor Khan Academy) to show the latest prompts
+    json.dump([{'title': i['title'], 'slug': i['slug'], 'url': f"{SITE}/prompts/{i['slug']}/", 'category': i['category'], 'image': i['image'], 'date': i['date']} for i in items[:12]],
+              open(os.path.join(pdir, 'latest.json'), 'w'), ensure_ascii=False, indent=1)
     # home page "latest" block between markers
     hp = os.path.join(ROOT, 'index.html'); s = open(hp, encoding='utf-8').read()
     block = '<!--LATEST-->' + ''.join(card(i) for i in items[:6]) + '<!--/LATEST-->'
