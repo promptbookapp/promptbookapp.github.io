@@ -79,19 +79,24 @@ def article(it, date, others):
     desc = f"{t}: a ready-to-use {cat} AI video prompt. Read a preview and get the full prompt free in the Prompt Book Android app. Added {date}."
     best = f'<p class="box"><b>Best for:</b> {esc(it["bestFor"])}</p>' if it.get('bestFor') else ''
     img = f'<img class="hero" src="{esc(it["image"])}" alt="{esc(t)} preview image" loading="lazy">' if it.get('image') else ''
+    paras = ''.join(f'<p>{esc(p.strip())}</p>' for p in re.split(r'\n\s*\n|(?<=\.)\s{2,}', it.get('article', '')) if p.strip())
+    faqs = it.get('faq') or []
+    faq_html = ('<h2>Questions</h2>' + ''.join(f'<h3>{esc(f["q"])}</h3><p>{esc(f["a"])}</p>' for f in faqs)) if faqs else ''
     rel = ''.join(f'<li><a href="/prompts/{o["slug"]}/">{esc(o["title"])}</a></li>' for o in others)
     body = f"""<p class="crumbs"><a href="/">Home</a> › <a href="/prompts/">Prompts</a> › {esc(cat)}</p>
 <span class="tag">{esc(cat)}</span><h1>{esc(t)}</h1><p class="crumbs">Added {esc(date)} · by Mansoor Khan Academy</p>
 {img}
-<p>This is a <b>{esc(cat)}</b> prompt for AI video and image generators. It describes the scene in detail so the AI tool does not start from a blank page. Here is the start of it:</p>
+{paras or f'<p>This is a <b>{esc(cat)}</b> prompt for AI video and image generators. It describes the scene in detail so the AI tool does not start from a blank page.</p>'}
+<p>Here is the start of the prompt:</p>
 <blockquote class="quote">{esc(ex)}</blockquote>
 <p>The full prompt is free inside the Prompt Book app, where you can copy it in one tap.</p>
 {best}
+{faq_html}
 {INSTALL.format(search=esc(t.split(':')[0][:40]), cat=esc(cat))}
 <h2>Tips</h2><ul><li>Keep the prompt as it is first, then change one detail at a time (setting, lighting or camera movement).</li>
 <li>Most prompts are written for vertical 9:16 video, the format used by Shorts, Reels and TikTok.</li><li>Try the same prompt in more than one AI tool and keep the result you like best.</li></ul>
 {('<h2>More ' + esc(cat) + ' prompts</h2><ul>' + rel + '</ul>') if rel else ''}"""
-    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": t, "description": desc, "datePublished": date,
+    ld = ([{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f['q'], "acceptedAnswer": {"@type": "Answer", "text": f['a']}} for f in faqs]}] if faqs else []) + [{"@context": "https://schema.org", "@type": "Article", "headline": t, "description": desc, "datePublished": date,
            "author": {"@type": "Organization", "name": "Mansoor Khan Academy"}, "mainEntityOfPage": url,
            **({"image": it['image']} if it.get('image') else {})},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -117,7 +122,8 @@ def main():
         if not re.match(r'^https?:', image) or 'pollinations.ai' in image: image = ''
         bf = x.get('bestFor') or x.get('tools') or ''
         items.append({'slug': s, 'title': title, 'category': str(x.get('category') or 'General').strip() or 'General', 'image': image,
-                      'prompt': prompt, 'bestFor': ', '.join(bf) if isinstance(bf, list) else str(bf), 'addedAt': str(x.get('addedAt') or '')})
+                      'prompt': prompt, 'article': str(x.get('article') or '').strip(),
+                      'faq': [f for f in (x.get('faq') or []) if isinstance(f, dict) and f.get('q') and f.get('a')][:3] if isinstance(x.get('faq'), list) else [], 'bestFor': ', '.join(bf) if isinstance(bf, list) else str(bf), 'addedAt': str(x.get('addedAt') or '')})
     if not items: sys.exit('no prompts found - nothing changed')
     # newest first: the feed lists oldest first, same as the app (NEWEST_FIRST reverses it)
     items.reverse()
