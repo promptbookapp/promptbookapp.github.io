@@ -7,6 +7,13 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [Midnight Casino Frenzy](https://promptbookapp.github.io/prompts/midnight-casino-frenzy/)
+- [The Golden Staircase Shower](https://promptbookapp.github.io/prompts/the-golden-staircase-shower/)
+- [Grand Cascade of Currency](https://promptbookapp.github.io/prompts/grand-cascade-of-currency/)
+- [The Golden Ice Cream Cone](https://promptbookapp.github.io/prompts/the-golden-ice-cream-cone/)
+- [The Helicopter Pizza Delivery](https://promptbookapp.github.io/prompts/the-helicopter-pizza-delivery/)
+- [The Infinite Caviar Bath](https://promptbookapp.github.io/prompts/the-infinite-caviar-bath/)
+- [Parrots Playing Dead](https://promptbookapp.github.io/prompts/parrots-playing-dead/)
 - [The Whispering Library](https://promptbookapp.github.io/prompts/the-whispering-library/)
 - [Abyssal Jellyfish Waltz](https://promptbookapp.github.io/prompts/abyssal-jellyfish-waltz/)
 - [Rustic Sourdough Galette](https://promptbookapp.github.io/prompts/rustic-sourdough-galette/)
@@ -50,10 +57,3 @@
 - [Rich vs Poor Dad Story](https://promptbookapp.github.io/prompts/rich-vs-poor-dad-story/)
 - [Chair Cat Rescue Night](https://promptbookapp.github.io/prompts/chair-cat-rescue-night/)
 - [Obsidian Ridge Bighorn](https://promptbookapp.github.io/prompts/obsidian-ridge-bighorn/)
-- [Floating Saffron Honeycomb Cube](https://promptbookapp.github.io/prompts/floating-saffron-honeycomb-cube/)
-- [The Weaver's Hollow in a Cork](https://promptbookapp.github.io/prompts/the-weaver-s-hollow-in-a-cork/)
-- [Smoked Rye Hearth Loaf](https://promptbookapp.github.io/prompts/smoked-rye-hearth-loaf/)
-- [Frost Wardens of Qinling](https://promptbookapp.github.io/prompts/frost-wardens-of-qinling/)
-- [Pyrite Vein Outpost](https://promptbookapp.github.io/prompts/pyrite-vein-outpost/)
-- [The Mossy Sentinel of the Mist](https://promptbookapp.github.io/prompts/the-mossy-sentinel-of-the-mist/)
-- [Sapphire Wave Gelato](https://promptbookapp.github.io/prompts/sapphire-wave-gelato/)
