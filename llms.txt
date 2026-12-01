@@ -7,6 +7,12 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [The Whispering Library](https://promptbookapp.github.io/prompts/the-whispering-library/)
+- [Abyssal Jellyfish Waltz](https://promptbookapp.github.io/prompts/abyssal-jellyfish-waltz/)
+- [Rustic Sourdough Galette](https://promptbookapp.github.io/prompts/rustic-sourdough-galette/)
+- [Kyoto Bamboo Lantern Walk](https://promptbookapp.github.io/prompts/kyoto-bamboo-lantern-walk/)
+- [Neon Roller Skate Spin](https://promptbookapp.github.io/prompts/neon-roller-skate-spin/)
+- [Truffle Butter Sizzling Skillet](https://promptbookapp.github.io/prompts/truffle-butter-sizzling-skillet/)
 - [Lanterns of Jiufen](https://promptbookapp.github.io/prompts/lanterns-of-jiufen/)
 - [The Vintage Clockmaker](https://promptbookapp.github.io/prompts/the-vintage-clockmaker/)
 - [Midnight Sapphire Coupe](https://promptbookapp.github.io/prompts/midnight-sapphire-coupe/)
@@ -51,9 +57,3 @@
 - [Pyrite Vein Outpost](https://promptbookapp.github.io/prompts/pyrite-vein-outpost/)
 - [The Mossy Sentinel of the Mist](https://promptbookapp.github.io/prompts/the-mossy-sentinel-of-the-mist/)
 - [Sapphire Wave Gelato](https://promptbookapp.github.io/prompts/sapphire-wave-gelato/)
-- [The Librarian of the Matchbox](https://promptbookapp.github.io/prompts/the-librarian-of-the-matchbox/)
-- [Aurora's Embrace on the Salt Flats](https://promptbookapp.github.io/prompts/aurora-s-embrace-on-the-salt-flats/)
-- [Obsidian Berry Tart in Zero Gravity](https://promptbookapp.github.io/prompts/obsidian-berry-tart-in-zero-gravity/)
-- [The Clockmaker's Tiny Aviary](https://promptbookapp.github.io/prompts/the-clockmaker-s-tiny-aviary/)
-- [Sovereign of the Braided Tundra](https://promptbookapp.github.io/prompts/sovereign-of-the-braided-tundra/)
-- [Smoked Sesame Glass Sphere](https://promptbookapp.github.io/prompts/smoked-sesame-glass-sphere/)

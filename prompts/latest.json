@@ -1,5 +1,53 @@
 [
  {
+  "title": "The Whispering Library",
+  "slug": "the-whispering-library",
+  "url": "https://promptbookapp.github.io/prompts/the-whispering-library/",
+  "category": "Horror & Dark",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796075870035-the-whispering-library.jpg",
+  "date": "2026-11-30"
+ },
+ {
+  "title": "Abyssal Jellyfish Waltz",
+  "slug": "abyssal-jellyfish-waltz",
+  "url": "https://promptbookapp.github.io/prompts/abyssal-jellyfish-waltz/",
+  "category": "Underwater World",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796075867611-abyssal-jellyfish-waltz.jpg",
+  "date": "2026-11-30"
+ },
+ {
+  "title": "Rustic Sourdough Galette",
+  "slug": "rustic-sourdough-galette",
+  "url": "https://promptbookapp.github.io/prompts/rustic-sourdough-galette/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796075865517-rustic-sourdough-galette.jpg",
+  "date": "2026-11-30"
+ },
+ {
+  "title": "Kyoto Bamboo Lantern Walk",
+  "slug": "kyoto-bamboo-lantern-walk",
+  "url": "https://promptbookapp.github.io/prompts/kyoto-bamboo-lantern-walk/",
+  "category": "Travel & Cities",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796054719265-kyoto-bamboo-lantern-walk.jpg",
+  "date": "2026-11-30"
+ },
+ {
+  "title": "Neon Roller Skate Spin",
+  "slug": "neon-roller-skate-spin",
+  "url": "https://promptbookapp.github.io/prompts/neon-roller-skate-spin/",
+  "category": "Sports & Action",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796054716755-neon-roller-skate-spin.jpg",
+  "date": "2026-11-30"
+ },
+ {
+  "title": "Truffle Butter Sizzling Skillet",
+  "slug": "truffle-butter-sizzling-skillet",
+  "url": "https://promptbookapp.github.io/prompts/truffle-butter-sizzling-skillet/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796054714537-truffle-butter-sizzling-skillet.jpg",
+  "date": "2026-11-30"
+ },
+ {
   "title": "Lanterns of Jiufen",
   "slug": "lanterns-of-jiufen",
   "url": "https://promptbookapp.github.io/prompts/lanterns-of-jiufen/",
@@ -46,53 +94,5 @@
   "category": "Retro & Vintage",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796001509199-the-vinyl-repairman.jpg",
   "date": "2026-11-30"
- },
- {
-  "title": "Stellar Nursery Drift",
-  "slug": "stellar-nursery-drift",
-  "url": "https://promptbookapp.github.io/prompts/stellar-nursery-drift/",
-  "category": "Space & Astronomy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1795973770379-stellar-nursery-drift.jpg",
-  "date": "2026-11-29"
- },
- {
-  "title": "Urban Parkour Vault",
-  "slug": "urban-parkour-vault",
-  "url": "https://promptbookapp.github.io/prompts/urban-parkour-vault/",
-  "category": "Sports & Action",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1795973767882-urban-parkour-vault.jpg",
-  "date": "2026-11-29"
- },
- {
-  "title": "Golden Astrolabe Calibration",
-  "slug": "golden-astrolabe-calibration",
-  "url": "https://promptbookapp.github.io/prompts/golden-astrolabe-calibration/",
-  "category": "Islamic Art",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1795973765760-golden-astrolabe-calibration.jpg",
-  "date": "2026-11-29"
- },
- {
-  "title": "The Bronze Scribe of Alexandria",
-  "slug": "the-bronze-scribe-of-alexandria",
-  "url": "https://promptbookapp.github.io/prompts/the-bronze-scribe-of-alexandria/",
-  "category": "Mythology & History",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1795959893175-the-bronze-scribe-of-alexandria.jpg",
-  "date": "2026-11-29"
- },
- {
-  "title": "Liquid Mercury Origami Crane",
-  "slug": "liquid-mercury-origami-crane",
-  "url": "https://promptbookapp.github.io/prompts/liquid-mercury-origami-crane/",
-  "category": "Abstract & Surreal",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1795959891468-liquid-mercury-origami-crane.jpg",
-  "date": "2026-11-29"
- },
- {
-  "title": "Luminous Lapis Lazuli Mihrab",
-  "slug": "luminous-lapis-lazuli-mihrab",
-  "url": "https://promptbookapp.github.io/prompts/luminous-lapis-lazuli-mihrab/",
-  "category": "Islamic Art",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1795911228107-luminous-lapis-lazuli-mihrab.jpg",
-  "date": "2026-11-29"
  }
 ]
