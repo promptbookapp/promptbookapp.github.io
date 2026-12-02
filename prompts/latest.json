@@ -1,5 +1,85 @@
 [
  {
+  "title": "Wild Blackberry Galette",
+  "slug": "wild-blackberry-galette",
+  "url": "https://promptbookapp.github.io/prompts/wild-blackberry-galette/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796226126438-wild-blackberry-galette.jpg",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "Canyon Waterfall Descent",
+  "slug": "canyon-waterfall-descent",
+  "url": "https://promptbookapp.github.io/prompts/canyon-waterfall-descent/",
+  "category": "Nature & Wildlife",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796196530539-canyon-waterfall-descent.jpg",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "The Tiny Clockwork Bakery",
+  "slug": "the-tiny-clockwork-bakery",
+  "url": "https://promptbookapp.github.io/prompts/the-tiny-clockwork-bakery/",
+  "category": "Miniature & 3D",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796196528063-the-tiny-clockwork-bakery.jpg",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "The Curious Red Fox",
+  "slug": "the-curious-red-fox",
+  "url": "https://promptbookapp.github.io/prompts/the-curious-red-fox/",
+  "category": "Animal Content",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796196525896-the-curious-red-fox.jpg",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "Prince Yellow's Helipad Exit",
+  "slug": "prince-yellow-s-helipad-exit",
+  "url": "https://promptbookapp.github.io/prompts/prince-yellow-s-helipad-exit/",
+  "category": "Prince Yellow",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796193459869-prince-yellow-s-helipad-exit.jpg",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "The Emerald Oasis Promenade",
+  "slug": "the-emerald-oasis-promenade",
+  "url": "https://promptbookapp.github.io/prompts/the-emerald-oasis-promenade/",
+  "category": "Eccentric Luxury Skits",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796193457435-the-emerald-oasis-promenade.jpg",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "Amber Saffron Lobster Bisque",
+  "slug": "amber-saffron-lobster-bisque",
+  "url": "https://promptbookapp.github.io/prompts/amber-saffron-lobster-bisque/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796193454902-amber-saffron-lobster-bisque.jpg",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "The Infinite Diamond Vault Reveal",
+  "slug": "the-infinite-diamond-vault-reveal",
+  "url": "https://promptbookapp.github.io/prompts/the-infinite-diamond-vault-reveal/",
+  "category": "Eccentric Luxury Skits",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796191125011-the-infinite-diamond-vault-reveal.jpg",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "Prince Yellow's Helipad Arrival",
+  "slug": "prince-yellow-s-helipad-arrival",
+  "url": "https://promptbookapp.github.io/prompts/prince-yellow-s-helipad-arrival/",
+  "category": "Prince Yellow",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796191122940-prince-yellow-s-helipad-arrival.jpg",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "Sizzling Saffron Butter Scallops",
+  "slug": "sizzling-saffron-butter-scallops",
+  "url": "https://promptbookapp.github.io/prompts/sizzling-saffron-butter-scallops/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796191119792-sizzling-saffron-butter-scallops.jpg",
+  "date": "2026-12-02"
+ },
+ {
   "title": "Midnight Casino Frenzy",
   "slug": "midnight-casino-frenzy",
   "url": "https://promptbookapp.github.io/prompts/midnight-casino-frenzy/",
@@ -14,85 +94,5 @@
   "category": "Prince Yellow",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796109958172-the-golden-staircase-shower.jpg",
   "date": "2026-12-01"
- },
- {
-  "title": "Grand Cascade of Currency",
-  "slug": "grand-cascade-of-currency",
-  "url": "https://promptbookapp.github.io/prompts/grand-cascade-of-currency/",
-  "category": "Prince Yellow",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796109954744-grand-cascade-of-currency.jpg",
-  "date": "2026-12-01"
- },
- {
-  "title": "The Golden Ice Cream Cone",
-  "slug": "the-golden-ice-cream-cone",
-  "url": "https://promptbookapp.github.io/prompts/the-golden-ice-cream-cone/",
-  "category": "Eccentric Luxury Skits",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796106798855-the-golden-ice-cream-cone.jpg",
-  "date": "2026-12-01"
- },
- {
-  "title": "The Helicopter Pizza Delivery",
-  "slug": "the-helicopter-pizza-delivery",
-  "url": "https://promptbookapp.github.io/prompts/the-helicopter-pizza-delivery/",
-  "category": "Eccentric Luxury Skits",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796106796500-the-helicopter-pizza-delivery.jpg",
-  "date": "2026-12-01"
- },
- {
-  "title": "The Infinite Caviar Bath",
-  "slug": "the-infinite-caviar-bath",
-  "url": "https://promptbookapp.github.io/prompts/the-infinite-caviar-bath/",
-  "category": "Eccentric Luxury Skits",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796106794448-the-infinite-caviar-bath.jpg",
-  "date": "2026-12-01"
- },
- {
-  "title": "Parrots Playing Dead",
-  "slug": "parrots-playing-dead",
-  "url": "https://promptbookapp.github.io/prompts/parrots-playing-dead/",
-  "category": "Animal Content",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796102621548-iirp.jpg",
-  "date": "2026-12-01"
- },
- {
-  "title": "The Whispering Library",
-  "slug": "the-whispering-library",
-  "url": "https://promptbookapp.github.io/prompts/the-whispering-library/",
-  "category": "Horror & Dark",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796075870035-the-whispering-library.jpg",
-  "date": "2026-11-30"
- },
- {
-  "title": "Abyssal Jellyfish Waltz",
-  "slug": "abyssal-jellyfish-waltz",
-  "url": "https://promptbookapp.github.io/prompts/abyssal-jellyfish-waltz/",
-  "category": "Underwater World",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796075867611-abyssal-jellyfish-waltz.jpg",
-  "date": "2026-11-30"
- },
- {
-  "title": "Rustic Sourdough Galette",
-  "slug": "rustic-sourdough-galette",
-  "url": "https://promptbookapp.github.io/prompts/rustic-sourdough-galette/",
-  "category": "Cooking & Recipes",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796075865517-rustic-sourdough-galette.jpg",
-  "date": "2026-11-30"
- },
- {
-  "title": "Kyoto Bamboo Lantern Walk",
-  "slug": "kyoto-bamboo-lantern-walk",
-  "url": "https://promptbookapp.github.io/prompts/kyoto-bamboo-lantern-walk/",
-  "category": "Travel & Cities",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796054719265-kyoto-bamboo-lantern-walk.jpg",
-  "date": "2026-11-30"
- },
- {
-  "title": "Neon Roller Skate Spin",
-  "slug": "neon-roller-skate-spin",
-  "url": "https://promptbookapp.github.io/prompts/neon-roller-skate-spin/",
-  "category": "Sports & Action",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796054716755-neon-roller-skate-spin.jpg",
-  "date": "2026-11-30"
  }
 ]
