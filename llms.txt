@@ -7,6 +7,12 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [Wild Blueberry Honeycomb Tart](https://promptbookapp.github.io/prompts/wild-blueberry-honeycomb-tart/)
+- [The Golden Safari Jeep](https://promptbookapp.github.io/prompts/the-golden-safari-jeep/)
+- [The Velvet Champagne Saber](https://promptbookapp.github.io/prompts/the-velvet-champagne-saber/)
+- [Matcha Crepe Cake](https://promptbookapp.github.io/prompts/matcha-crepe-cake/)
+- [The Infinite Truffle Shaving](https://promptbookapp.github.io/prompts/the-infinite-truffle-shaving/)
+- [The Golden Sarcophagus Showcase](https://promptbookapp.github.io/prompts/the-golden-sarcophagus-showcase/)
 - [Wild Blackberry Galette](https://promptbookapp.github.io/prompts/wild-blackberry-galette/)
 - [Canyon Waterfall Descent](https://promptbookapp.github.io/prompts/canyon-waterfall-descent/)
 - [The Tiny Clockwork Bakery](https://promptbookapp.github.io/prompts/the-tiny-clockwork-bakery/)
@@ -51,9 +57,3 @@
 - [Archive Beneath the Sunken Nave](https://promptbookapp.github.io/prompts/archive-beneath-the-sunken-nave/)
 - [Funicular Ascending Valparaíso](https://promptbookapp.github.io/prompts/funicular-ascending-valpara-so/)
 - [The Alabaster Muqarnas Vault](https://promptbookapp.github.io/prompts/the-alabaster-muqarnas-vault/)
-- [The River Otter's Luminous Cache](https://promptbookapp.github.io/prompts/the-river-otter-s-luminous-cache/)
-- [Metamorphic Basalt Couture](https://promptbookapp.github.io/prompts/metamorphic-basalt-couture/)
-- [The Cloud-Whale Botanist](https://promptbookapp.github.io/prompts/the-cloud-whale-botanist/)
-- [The Viscacha's Turquoise Meridian](https://promptbookapp.github.io/prompts/the-viscacha-s-turquoise-meridian/)
-- [Cyberpunk Tea Ceremony in Neo-Kyoto](https://promptbookapp.github.io/prompts/cyberpunk-tea-ceremony-in-neo-kyoto/)
-- [Celestial Zellige Observatory](https://promptbookapp.github.io/prompts/celestial-zellige-observatory/)

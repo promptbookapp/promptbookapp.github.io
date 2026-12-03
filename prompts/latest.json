@@ -1,5 +1,53 @@
 [
  {
+  "title": "Wild Blueberry Honeycomb Tart",
+  "slug": "wild-blueberry-honeycomb-tart",
+  "url": "https://promptbookapp.github.io/prompts/wild-blueberry-honeycomb-tart/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796310079750-wild-blueberry-honeycomb-tart.jpg",
+  "date": "2026-12-03"
+ },
+ {
+  "title": "The Golden Safari Jeep",
+  "slug": "the-golden-safari-jeep",
+  "url": "https://promptbookapp.github.io/prompts/the-golden-safari-jeep/",
+  "category": "Prince Yellow",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796302866901-the-golden-safari-jeep.jpg",
+  "date": "2026-12-03"
+ },
+ {
+  "title": "The Velvet Champagne Saber",
+  "slug": "the-velvet-champagne-saber",
+  "url": "https://promptbookapp.github.io/prompts/the-velvet-champagne-saber/",
+  "category": "Eccentric Luxury Skits",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796295926654-the-velvet-champagne-saber.jpg",
+  "date": "2026-12-03"
+ },
+ {
+  "title": "Matcha Crepe Cake",
+  "slug": "matcha-crepe-cake",
+  "url": "https://promptbookapp.github.io/prompts/matcha-crepe-cake/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796288828157-t3ez.jpg",
+  "date": "2026-12-03"
+ },
+ {
+  "title": "The Infinite Truffle Shaving",
+  "slug": "the-infinite-truffle-shaving",
+  "url": "https://promptbookapp.github.io/prompts/the-infinite-truffle-shaving/",
+  "category": "Eccentric Luxury Skits",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796281291227-the-infinite-truffle-shaving.jpg",
+  "date": "2026-12-03"
+ },
+ {
+  "title": "The Golden Sarcophagus Showcase",
+  "slug": "the-golden-sarcophagus-showcase",
+  "url": "https://promptbookapp.github.io/prompts/the-golden-sarcophagus-showcase/",
+  "category": "Prince Yellow",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796274271150-the-golden-sarcophagus-showcase.jpg",
+  "date": "2026-12-03"
+ },
+ {
   "title": "Wild Blackberry Galette",
   "slug": "wild-blackberry-galette",
   "url": "https://promptbookapp.github.io/prompts/wild-blackberry-galette/",
@@ -46,53 +94,5 @@
   "category": "Eccentric Luxury Skits",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796193457435-the-emerald-oasis-promenade.jpg",
   "date": "2026-12-02"
- },
- {
-  "title": "Amber Saffron Lobster Bisque",
-  "slug": "amber-saffron-lobster-bisque",
-  "url": "https://promptbookapp.github.io/prompts/amber-saffron-lobster-bisque/",
-  "category": "Cooking & Recipes",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796193454902-amber-saffron-lobster-bisque.jpg",
-  "date": "2026-12-02"
- },
- {
-  "title": "The Infinite Diamond Vault Reveal",
-  "slug": "the-infinite-diamond-vault-reveal",
-  "url": "https://promptbookapp.github.io/prompts/the-infinite-diamond-vault-reveal/",
-  "category": "Eccentric Luxury Skits",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796191125011-the-infinite-diamond-vault-reveal.jpg",
-  "date": "2026-12-02"
- },
- {
-  "title": "Prince Yellow's Helipad Arrival",
-  "slug": "prince-yellow-s-helipad-arrival",
-  "url": "https://promptbookapp.github.io/prompts/prince-yellow-s-helipad-arrival/",
-  "category": "Prince Yellow",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796191122940-prince-yellow-s-helipad-arrival.jpg",
-  "date": "2026-12-02"
- },
- {
-  "title": "Sizzling Saffron Butter Scallops",
-  "slug": "sizzling-saffron-butter-scallops",
-  "url": "https://promptbookapp.github.io/prompts/sizzling-saffron-butter-scallops/",
-  "category": "Cooking & Recipes",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796191119792-sizzling-saffron-butter-scallops.jpg",
-  "date": "2026-12-02"
- },
- {
-  "title": "Midnight Casino Frenzy",
-  "slug": "midnight-casino-frenzy",
-  "url": "https://promptbookapp.github.io/prompts/midnight-casino-frenzy/",
-  "category": "Prince Yellow",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796109960594-midnight-casino-frenzy.jpg",
-  "date": "2026-12-01"
- },
- {
-  "title": "The Golden Staircase Shower",
-  "slug": "the-golden-staircase-shower",
-  "url": "https://promptbookapp.github.io/prompts/the-golden-staircase-shower/",
-  "category": "Prince Yellow",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796109958172-the-golden-staircase-shower.jpg",
-  "date": "2026-12-01"
  }
 ]
