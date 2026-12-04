@@ -7,6 +7,14 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [The Golden Pet Snail Race](https://promptbookapp.github.io/prompts/the-golden-pet-snail-race/)
+- [The Porcelain Chrysalis](https://promptbookapp.github.io/prompts/the-porcelain-chrysalis/)
+- [The Celestial Shrine Sweeper](https://promptbookapp.github.io/prompts/the-celestial-shrine-sweeper/)
+- [The Neon Glitch Courier](https://promptbookapp.github.io/prompts/the-neon-glitch-courier/)
+- [Desert Dune Cruiser](https://promptbookapp.github.io/prompts/desert-dune-cruiser/)
+- [The Weaver's Last Scarf](https://promptbookapp.github.io/prompts/the-weaver-s-last-scarf/)
+- [Bio-luminescent Kelp Forest](https://promptbookapp.github.io/prompts/bio-luminescent-kelp-forest/)
+- [Neon Ramen Vendor](https://promptbookapp.github.io/prompts/neon-ramen-vendor/)
 - [Wild Blueberry Honeycomb Tart](https://promptbookapp.github.io/prompts/wild-blueberry-honeycomb-tart/)
 - [The Golden Safari Jeep](https://promptbookapp.github.io/prompts/the-golden-safari-jeep/)
 - [The Velvet Champagne Saber](https://promptbookapp.github.io/prompts/the-velvet-champagne-saber/)
@@ -49,11 +57,3 @@
 - [Liquid Mercury Origami Crane](https://promptbookapp.github.io/prompts/liquid-mercury-origami-crane/)
 - [Luminous Lapis Lazuli Mihrab](https://promptbookapp.github.io/prompts/luminous-lapis-lazuli-mihrab/)
 - [The Porcelain Cryptid](https://promptbookapp.github.io/prompts/the-porcelain-cryptid/)
-- [Nebula Weaver's Loom](https://promptbookapp.github.io/prompts/nebula-weaver-s-loom/)
-- [Volcanic Cliffside Parkour](https://promptbookapp.github.io/prompts/volcanic-cliffside-parkour/)
-- [Subaquatic Coral Amphitheater](https://promptbookapp.github.io/prompts/subaquatic-coral-amphitheater/)
-- [Cradle of the Crimson Blossom](https://promptbookapp.github.io/prompts/cradle-of-the-crimson-blossom/)
-- [Twilight Solitude on the Fjord](https://promptbookapp.github.io/prompts/twilight-solitude-on-the-fjord/)
-- [Archive Beneath the Sunken Nave](https://promptbookapp.github.io/prompts/archive-beneath-the-sunken-nave/)
-- [Funicular Ascending Valparaíso](https://promptbookapp.github.io/prompts/funicular-ascending-valpara-so/)
-- [The Alabaster Muqarnas Vault](https://promptbookapp.github.io/prompts/the-alabaster-muqarnas-vault/)
