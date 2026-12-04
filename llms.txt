@@ -7,6 +7,9 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [Avocado Citrus Tart](https://promptbookapp.github.io/prompts/avocado-citrus-tart/)
+- [The Attic Mirror Desynchrony](https://promptbookapp.github.io/prompts/the-attic-mirror-desynchrony/)
+- [The Golden Bowling Strike](https://promptbookapp.github.io/prompts/the-golden-bowling-strike/)
 - [The Golden Pet Snail Race](https://promptbookapp.github.io/prompts/the-golden-pet-snail-race/)
 - [The Porcelain Chrysalis](https://promptbookapp.github.io/prompts/the-porcelain-chrysalis/)
 - [The Celestial Shrine Sweeper](https://promptbookapp.github.io/prompts/the-celestial-shrine-sweeper/)
@@ -54,6 +57,3 @@
 - [Urban Parkour Vault](https://promptbookapp.github.io/prompts/urban-parkour-vault/)
 - [Golden Astrolabe Calibration](https://promptbookapp.github.io/prompts/golden-astrolabe-calibration/)
 - [The Bronze Scribe of Alexandria](https://promptbookapp.github.io/prompts/the-bronze-scribe-of-alexandria/)
-- [Liquid Mercury Origami Crane](https://promptbookapp.github.io/prompts/liquid-mercury-origami-crane/)
-- [Luminous Lapis Lazuli Mihrab](https://promptbookapp.github.io/prompts/luminous-lapis-lazuli-mihrab/)
-- [The Porcelain Cryptid](https://promptbookapp.github.io/prompts/the-porcelain-cryptid/)

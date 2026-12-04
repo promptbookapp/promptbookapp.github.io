@@ -1,5 +1,29 @@
 [
  {
+  "title": "Avocado Citrus Tart",
+  "slug": "avocado-citrus-tart",
+  "url": "https://promptbookapp.github.io/prompts/avocado-citrus-tart/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796396508201-avocado-citrus-tart.jpg",
+  "date": "2026-12-04"
+ },
+ {
+  "title": "The Attic Mirror Desynchrony",
+  "slug": "the-attic-mirror-desynchrony",
+  "url": "https://promptbookapp.github.io/prompts/the-attic-mirror-desynchrony/",
+  "category": "Horror & Dark",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796389313451-the-attic-mirror-desynchrony.jpg",
+  "date": "2026-12-04"
+ },
+ {
+  "title": "The Golden Bowling Strike",
+  "slug": "the-golden-bowling-strike",
+  "url": "https://promptbookapp.github.io/prompts/the-golden-bowling-strike/",
+  "category": "Prince Yellow",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796382548044-the-golden-bowling-strike.jpg",
+  "date": "2026-12-04"
+ },
+ {
   "title": "The Golden Pet Snail Race",
   "slug": "the-golden-pet-snail-race",
   "url": "https://promptbookapp.github.io/prompts/the-golden-pet-snail-race/",
@@ -69,30 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/wild-blueberry-honeycomb-tart/",
   "category": "Cooking & Recipes",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796310079750-wild-blueberry-honeycomb-tart.jpg",
-  "date": "2026-12-03"
- },
- {
-  "title": "The Golden Safari Jeep",
-  "slug": "the-golden-safari-jeep",
-  "url": "https://promptbookapp.github.io/prompts/the-golden-safari-jeep/",
-  "category": "Prince Yellow",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796302866901-the-golden-safari-jeep.jpg",
-  "date": "2026-12-03"
- },
- {
-  "title": "The Velvet Champagne Saber",
-  "slug": "the-velvet-champagne-saber",
-  "url": "https://promptbookapp.github.io/prompts/the-velvet-champagne-saber/",
-  "category": "Eccentric Luxury Skits",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796295926654-the-velvet-champagne-saber.jpg",
-  "date": "2026-12-03"
- },
- {
-  "title": "Matcha Crepe Cake",
-  "slug": "matcha-crepe-cake",
-  "url": "https://promptbookapp.github.io/prompts/matcha-crepe-cake/",
-  "category": "Cooking & Recipes",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796288828157-t3ez.jpg",
   "date": "2026-12-03"
  }
 ]
