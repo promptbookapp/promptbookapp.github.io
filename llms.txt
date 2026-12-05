@@ -7,6 +7,12 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [The Enceladus Plume Sampler](https://promptbookapp.github.io/prompts/the-enceladus-plume-sampler/)
+- [Subterranean Mercury Tourer](https://promptbookapp.github.io/prompts/subterranean-mercury-tourer/)
+- [The Orbital Botanist's Harvest](https://promptbookapp.github.io/prompts/the-orbital-botanist-s-harvest/)
+- [The Forgotten Love Letter](https://promptbookapp.github.io/prompts/the-forgotten-love-letter/)
+- [The Steppe Bowyer](https://promptbookapp.github.io/prompts/the-steppe-bowyer/)
+- [The Ottoman Tile Master](https://promptbookapp.github.io/prompts/the-ottoman-tile-master/)
 - [Europa Ice Core Extraction](https://promptbookapp.github.io/prompts/europa-ice-core-extraction/)
 - [The 1970s Vinyl Needle Drop](https://promptbookapp.github.io/prompts/the-1970s-vinyl-needle-drop/)
 - [Sunken Travertine Water Lounge](https://promptbookapp.github.io/prompts/sunken-travertine-water-lounge/)
@@ -51,9 +57,3 @@
 - [Kyoto Bamboo Lantern Walk](https://promptbookapp.github.io/prompts/kyoto-bamboo-lantern-walk/)
 - [Neon Roller Skate Spin](https://promptbookapp.github.io/prompts/neon-roller-skate-spin/)
 - [Truffle Butter Sizzling Skillet](https://promptbookapp.github.io/prompts/truffle-butter-sizzling-skillet/)
-- [Lanterns of Jiufen](https://promptbookapp.github.io/prompts/lanterns-of-jiufen/)
-- [The Vintage Clockmaker](https://promptbookapp.github.io/prompts/the-vintage-clockmaker/)
-- [Midnight Sapphire Coupe](https://promptbookapp.github.io/prompts/midnight-sapphire-coupe/)
-- [Floating Tea House in the Clouds](https://promptbookapp.github.io/prompts/floating-tea-house-in-the-clouds/)
-- [Sunlit Brutalist Atrium](https://promptbookapp.github.io/prompts/sunlit-brutalist-atrium/)
-- [The Vinyl Repairman](https://promptbookapp.github.io/prompts/the-vinyl-repairman/)

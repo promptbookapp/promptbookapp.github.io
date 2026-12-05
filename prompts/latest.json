@@ -1,5 +1,53 @@
 [
  {
+  "title": "The Enceladus Plume Sampler",
+  "slug": "the-enceladus-plume-sampler",
+  "url": "https://promptbookapp.github.io/prompts/the-enceladus-plume-sampler/",
+  "category": "Space & Astronomy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796476498991-xy0h.jpg",
+  "date": "2026-12-05"
+ },
+ {
+  "title": "Subterranean Mercury Tourer",
+  "slug": "subterranean-mercury-tourer",
+  "url": "https://promptbookapp.github.io/prompts/subterranean-mercury-tourer/",
+  "category": "Luxury Car",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796469172709-hd6q.jpg",
+  "date": "2026-12-05"
+ },
+ {
+  "title": "The Orbital Botanist's Harvest",
+  "slug": "the-orbital-botanist-s-harvest",
+  "url": "https://promptbookapp.github.io/prompts/the-orbital-botanist-s-harvest/",
+  "category": "Sci-Fi & Fantasy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796461301541-the-orbital-botanist-s-harvest.jpg",
+  "date": "2026-12-05"
+ },
+ {
+  "title": "The Forgotten Love Letter",
+  "slug": "the-forgotten-love-letter",
+  "url": "https://promptbookapp.github.io/prompts/the-forgotten-love-letter/",
+  "category": "Emotional Stories",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796454157770-the-forgotten-love-letter.jpg",
+  "date": "2026-12-05"
+ },
+ {
+  "title": "The Steppe Bowyer",
+  "slug": "the-steppe-bowyer",
+  "url": "https://promptbookapp.github.io/prompts/the-steppe-bowyer/",
+  "category": "Islamic Art",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796446924618-the-steppe-bowyer.jpg",
+  "date": "2026-12-05"
+ },
+ {
+  "title": "The Ottoman Tile Master",
+  "slug": "the-ottoman-tile-master",
+  "url": "https://promptbookapp.github.io/prompts/the-ottoman-tile-master/",
+  "category": "Islamic Art",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796439694071-the-ottoman-tile-master.jpg",
+  "date": "2026-12-05"
+ },
+ {
   "title": "Europa Ice Core Extraction",
   "slug": "europa-ice-core-extraction",
   "url": "https://promptbookapp.github.io/prompts/europa-ice-core-extraction/",
@@ -45,54 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-attic-mirror-desynchrony/",
   "category": "Horror & Dark",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796389313451-the-attic-mirror-desynchrony.jpg",
-  "date": "2026-12-04"
- },
- {
-  "title": "The Golden Bowling Strike",
-  "slug": "the-golden-bowling-strike",
-  "url": "https://promptbookapp.github.io/prompts/the-golden-bowling-strike/",
-  "category": "Prince Yellow",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796382548044-the-golden-bowling-strike.jpg",
-  "date": "2026-12-04"
- },
- {
-  "title": "The Golden Pet Snail Race",
-  "slug": "the-golden-pet-snail-race",
-  "url": "https://promptbookapp.github.io/prompts/the-golden-pet-snail-race/",
-  "category": "Eccentric Luxury Skits",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796375169034-the-golden-pet-snail-race.jpg",
-  "date": "2026-12-04"
- },
- {
-  "title": "The Porcelain Chrysalis",
-  "slug": "the-porcelain-chrysalis",
-  "url": "https://promptbookapp.github.io/prompts/the-porcelain-chrysalis/",
-  "category": "Abstract & Surreal",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796367921484-the-porcelain-chrysalis.jpg",
-  "date": "2026-12-04"
- },
- {
-  "title": "The Celestial Shrine Sweeper",
-  "slug": "the-celestial-shrine-sweeper",
-  "url": "https://promptbookapp.github.io/prompts/the-celestial-shrine-sweeper/",
-  "category": "Anime",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796360539246-the-celestial-shrine-sweeper.jpg",
-  "date": "2026-12-04"
- },
- {
-  "title": "The Neon Glitch Courier",
-  "slug": "the-neon-glitch-courier",
-  "url": "https://promptbookapp.github.io/prompts/the-neon-glitch-courier/",
-  "category": "Cyberpunk",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796353280086-the-neon-glitch-courier.jpg",
-  "date": "2026-12-04"
- },
- {
-  "title": "Desert Dune Cruiser",
-  "slug": "desert-dune-cruiser",
-  "url": "https://promptbookapp.github.io/prompts/desert-dune-cruiser/",
-  "category": "Luxury Car",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796346206052-desert-dune-cruiser.jpg",
   "date": "2026-12-04"
  }
 ]
