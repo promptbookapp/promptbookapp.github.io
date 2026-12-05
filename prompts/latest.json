@@ -1,5 +1,37 @@
 [
  {
+  "title": "Europa Ice Core Extraction",
+  "slug": "europa-ice-core-extraction",
+  "url": "https://promptbookapp.github.io/prompts/europa-ice-core-extraction/",
+  "category": "Space & Astronomy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796432506844-europa-ice-core-extraction.jpg",
+  "date": "2026-12-05"
+ },
+ {
+  "title": "The 1970s Vinyl Needle Drop",
+  "slug": "the-1970s-vinyl-needle-drop",
+  "url": "https://promptbookapp.github.io/prompts/the-1970s-vinyl-needle-drop/",
+  "category": "Retro & Vintage",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796425323299-the-1970s-vinyl-needle-drop.jpg",
+  "date": "2026-12-04"
+ },
+ {
+  "title": "Sunken Travertine Water Lounge",
+  "slug": "sunken-travertine-water-lounge",
+  "url": "https://promptbookapp.github.io/prompts/sunken-travertine-water-lounge/",
+  "category": "Architecture & Interiors",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796418314664-sunken-travertine-water-lounge.jpg",
+  "date": "2026-12-04"
+ },
+ {
+  "title": "Vestal Flame of Rome",
+  "slug": "vestal-flame-of-rome",
+  "url": "https://promptbookapp.github.io/prompts/vestal-flame-of-rome/",
+  "category": "Mythology & History",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796410969080-vestal-flame-of-rome.jpg",
+  "date": "2026-12-04"
+ },
+ {
   "title": "Avocado Citrus Tart",
   "slug": "avocado-citrus-tart",
   "url": "https://promptbookapp.github.io/prompts/avocado-citrus-tart/",
@@ -62,37 +94,5 @@
   "category": "Luxury Car",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796346206052-desert-dune-cruiser.jpg",
   "date": "2026-12-04"
- },
- {
-  "title": "The Weaver's Last Scarf",
-  "slug": "the-weaver-s-last-scarf",
-  "url": "https://promptbookapp.github.io/prompts/the-weaver-s-last-scarf/",
-  "category": "Emotional Stories",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796338948922-the-weaver-s-last-scarf.jpg",
-  "date": "2026-12-03"
- },
- {
-  "title": "Bio-luminescent Kelp Forest",
-  "slug": "bio-luminescent-kelp-forest",
-  "url": "https://promptbookapp.github.io/prompts/bio-luminescent-kelp-forest/",
-  "category": "Underwater World",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796331661437-bio-luminescent-kelp-forest.jpg",
-  "date": "2026-12-03"
- },
- {
-  "title": "Neon Ramen Vendor",
-  "slug": "neon-ramen-vendor",
-  "url": "https://promptbookapp.github.io/prompts/neon-ramen-vendor/",
-  "category": "Cyberpunk",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796324466593-neon-ramen-vendor.jpg",
-  "date": "2026-12-03"
- },
- {
-  "title": "Wild Blueberry Honeycomb Tart",
-  "slug": "wild-blueberry-honeycomb-tart",
-  "url": "https://promptbookapp.github.io/prompts/wild-blueberry-honeycomb-tart/",
-  "category": "Cooking & Recipes",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796310079750-wild-blueberry-honeycomb-tart.jpg",
-  "date": "2026-12-03"
  }
 ]

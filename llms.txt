@@ -7,6 +7,10 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [Europa Ice Core Extraction](https://promptbookapp.github.io/prompts/europa-ice-core-extraction/)
+- [The 1970s Vinyl Needle Drop](https://promptbookapp.github.io/prompts/the-1970s-vinyl-needle-drop/)
+- [Sunken Travertine Water Lounge](https://promptbookapp.github.io/prompts/sunken-travertine-water-lounge/)
+- [Vestal Flame of Rome](https://promptbookapp.github.io/prompts/vestal-flame-of-rome/)
 - [Avocado Citrus Tart](https://promptbookapp.github.io/prompts/avocado-citrus-tart/)
 - [The Attic Mirror Desynchrony](https://promptbookapp.github.io/prompts/the-attic-mirror-desynchrony/)
 - [The Golden Bowling Strike](https://promptbookapp.github.io/prompts/the-golden-bowling-strike/)
@@ -53,7 +57,3 @@
 - [Floating Tea House in the Clouds](https://promptbookapp.github.io/prompts/floating-tea-house-in-the-clouds/)
 - [Sunlit Brutalist Atrium](https://promptbookapp.github.io/prompts/sunlit-brutalist-atrium/)
 - [The Vinyl Repairman](https://promptbookapp.github.io/prompts/the-vinyl-repairman/)
-- [Stellar Nursery Drift](https://promptbookapp.github.io/prompts/stellar-nursery-drift/)
-- [Urban Parkour Vault](https://promptbookapp.github.io/prompts/urban-parkour-vault/)
-- [Golden Astrolabe Calibration](https://promptbookapp.github.io/prompts/golden-astrolabe-calibration/)
-- [The Bronze Scribe of Alexandria](https://promptbookapp.github.io/prompts/the-bronze-scribe-of-alexandria/)
