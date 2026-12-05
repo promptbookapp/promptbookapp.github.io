@@ -7,6 +7,11 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [Golden Hour Bosphorus Crossing](https://promptbookapp.github.io/prompts/golden-hour-bosphorus-crossing/)
+- [The Kintsugi Vessel](https://promptbookapp.github.io/prompts/the-kintsugi-vessel/)
+- [The Rammed-Earth Oculus Pavilion](https://promptbookapp.github.io/prompts/the-rammed-earth-oculus-pavilion/)
+- [The Sizzling Biang Biang Noodles](https://promptbookapp.github.io/prompts/the-sizzling-biang-biang-noodles/)
+- [The Specimen Cabinet Shadow](https://promptbookapp.github.io/prompts/the-specimen-cabinet-shadow/)
 - [The Enceladus Plume Sampler](https://promptbookapp.github.io/prompts/the-enceladus-plume-sampler/)
 - [Subterranean Mercury Tourer](https://promptbookapp.github.io/prompts/subterranean-mercury-tourer/)
 - [The Orbital Botanist's Harvest](https://promptbookapp.github.io/prompts/the-orbital-botanist-s-harvest/)
@@ -52,8 +57,3 @@
 - [The Infinite Caviar Bath](https://promptbookapp.github.io/prompts/the-infinite-caviar-bath/)
 - [Parrots Playing Dead](https://promptbookapp.github.io/prompts/parrots-playing-dead/)
 - [The Whispering Library](https://promptbookapp.github.io/prompts/the-whispering-library/)
-- [Abyssal Jellyfish Waltz](https://promptbookapp.github.io/prompts/abyssal-jellyfish-waltz/)
-- [Rustic Sourdough Galette](https://promptbookapp.github.io/prompts/rustic-sourdough-galette/)
-- [Kyoto Bamboo Lantern Walk](https://promptbookapp.github.io/prompts/kyoto-bamboo-lantern-walk/)
-- [Neon Roller Skate Spin](https://promptbookapp.github.io/prompts/neon-roller-skate-spin/)
-- [Truffle Butter Sizzling Skillet](https://promptbookapp.github.io/prompts/truffle-butter-sizzling-skillet/)
