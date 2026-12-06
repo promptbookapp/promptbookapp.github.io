@@ -1,5 +1,45 @@
 [
  {
+  "title": "The Cybernetic Lotus Assembly",
+  "slug": "the-cybernetic-lotus-assembly",
+  "url": "https://promptbookapp.github.io/prompts/the-cybernetic-lotus-assembly/",
+  "category": "Cyberpunk",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796591074153-the-cybernetic-lotus-assembly.jpg",
+  "date": "2026-12-06"
+ },
+ {
+  "title": "The 1960s Vespa Espresso Ride",
+  "slug": "the-1960s-vespa-espresso-ride",
+  "url": "https://promptbookapp.github.io/prompts/the-1960s-vespa-espresso-ride/",
+  "category": "Retro & Vintage",
+  "image": "",
+  "date": "2026-12-06"
+ },
+ {
+  "title": "The Chrono-Astrolabe Calibration",
+  "slug": "the-chrono-astrolabe-calibration",
+  "url": "https://promptbookapp.github.io/prompts/the-chrono-astrolabe-calibration/",
+  "category": "Sci-Fi & Fantasy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796579500485-the-chrono-astrolabe-calibration.jpg",
+  "date": "2026-12-06"
+ },
+ {
+  "title": "The Golden Valet Tip",
+  "slug": "the-golden-valet-tip",
+  "url": "https://promptbookapp.github.io/prompts/the-golden-valet-tip/",
+  "category": "Prince Yellow",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796578225348-f3jk.jpg",
+  "date": "2026-12-06"
+ },
+ {
+  "title": "The Bioluminescent Jellyfish Symphony",
+  "slug": "the-bioluminescent-jellyfish-symphony",
+  "url": "https://promptbookapp.github.io/prompts/the-bioluminescent-jellyfish-symphony/",
+  "category": "Underwater World",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796573290748-onoh.jpg",
+  "date": "2026-12-06"
+ },
+ {
   "title": "The Cuneiform Scribe of Ur",
   "slug": "the-cuneiform-scribe-of-ur",
   "url": "https://promptbookapp.github.io/prompts/the-cuneiform-scribe-of-ur/",
@@ -53,46 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-blue-whale-heart-beats/",
   "category": "Stickman Facts",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796541738274-r84l.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Water Drop Lifter",
-  "slug": "the-water-drop-lifter",
-  "url": "https://promptbookapp.github.io/prompts/the-water-drop-lifter/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796541879839-ceut.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Wombat Cube Mystery",
-  "slug": "the-wombat-cube-mystery",
-  "url": "https://promptbookapp.github.io/prompts/the-wombat-cube-mystery/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796541938681-ecmb.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Diamond Rain on Neptune",
-  "slug": "the-diamond-rain-on-neptune",
-  "url": "https://promptbookapp.github.io/prompts/the-diamond-rain-on-neptune/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796542083303-1fj3.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Immortal Jellyfish Cycle",
-  "slug": "the-immortal-jellyfish-cycle",
-  "url": "https://promptbookapp.github.io/prompts/the-immortal-jellyfish-cycle/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796542169651-kql9.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Flamingo Pink Milk Secret",
-  "slug": "the-flamingo-pink-milk-secret",
-  "url": "https://promptbookapp.github.io/prompts/the-flamingo-pink-milk-secret/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796540772384-8b6i.jpg",
   "date": "2026-12-06"
  }
 ]

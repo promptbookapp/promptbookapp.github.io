@@ -7,6 +7,11 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [The Cybernetic Lotus Assembly](https://promptbookapp.github.io/prompts/the-cybernetic-lotus-assembly/)
+- [The 1960s Vespa Espresso Ride](https://promptbookapp.github.io/prompts/the-1960s-vespa-espresso-ride/)
+- [The Chrono-Astrolabe Calibration](https://promptbookapp.github.io/prompts/the-chrono-astrolabe-calibration/)
+- [The Golden Valet Tip](https://promptbookapp.github.io/prompts/the-golden-valet-tip/)
+- [The Bioluminescent Jellyfish Symphony](https://promptbookapp.github.io/prompts/the-bioluminescent-jellyfish-symphony/)
 - [The Cuneiform Scribe of Ur](https://promptbookapp.github.io/prompts/the-cuneiform-scribe-of-ur/)
 - [The Golden Biscuit Dunk](https://promptbookapp.github.io/prompts/the-golden-biscuit-dunk/)
 - [The Analog Darkroom Reveal](https://promptbookapp.github.io/prompts/the-analog-darkroom-reveal/)
@@ -52,8 +57,3 @@
 - [Neon Ramen Vendor](https://promptbookapp.github.io/prompts/neon-ramen-vendor/)
 - [Wild Blueberry Honeycomb Tart](https://promptbookapp.github.io/prompts/wild-blueberry-honeycomb-tart/)
 - [The Golden Safari Jeep](https://promptbookapp.github.io/prompts/the-golden-safari-jeep/)
-- [The Velvet Champagne Saber](https://promptbookapp.github.io/prompts/the-velvet-champagne-saber/)
-- [Matcha Crepe Cake](https://promptbookapp.github.io/prompts/matcha-crepe-cake/)
-- [The Infinite Truffle Shaving](https://promptbookapp.github.io/prompts/the-infinite-truffle-shaving/)
-- [The Golden Sarcophagus Showcase](https://promptbookapp.github.io/prompts/the-golden-sarcophagus-showcase/)
-- [Wild Blackberry Galette](https://promptbookapp.github.io/prompts/wild-blackberry-galette/)
