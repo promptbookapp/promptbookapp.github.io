@@ -7,6 +7,10 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [The Solid Gold Claw Crane](https://promptbookapp.github.io/prompts/the-solid-gold-claw-crane/)
+- [The Rooftop Parkour Vault](https://promptbookapp.github.io/prompts/the-rooftop-parkour-vault/)
+- [The Luminescent Mortar](https://promptbookapp.github.io/prompts/the-luminescent-mortar/)
+- [The Alpine Snow Leopard Leap](https://promptbookapp.github.io/prompts/the-alpine-snow-leopard-leap/)
 - [Golden Hour Bosphorus Crossing](https://promptbookapp.github.io/prompts/golden-hour-bosphorus-crossing/)
 - [The Kintsugi Vessel](https://promptbookapp.github.io/prompts/the-kintsugi-vessel/)
 - [The Rammed-Earth Oculus Pavilion](https://promptbookapp.github.io/prompts/the-rammed-earth-oculus-pavilion/)
@@ -53,7 +57,3 @@
 - [The Golden Staircase Shower](https://promptbookapp.github.io/prompts/the-golden-staircase-shower/)
 - [Grand Cascade of Currency](https://promptbookapp.github.io/prompts/grand-cascade-of-currency/)
 - [The Golden Ice Cream Cone](https://promptbookapp.github.io/prompts/the-golden-ice-cream-cone/)
-- [The Helicopter Pizza Delivery](https://promptbookapp.github.io/prompts/the-helicopter-pizza-delivery/)
-- [The Infinite Caviar Bath](https://promptbookapp.github.io/prompts/the-infinite-caviar-bath/)
-- [Parrots Playing Dead](https://promptbookapp.github.io/prompts/parrots-playing-dead/)
-- [The Whispering Library](https://promptbookapp.github.io/prompts/the-whispering-library/)

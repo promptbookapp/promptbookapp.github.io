@@ -1,5 +1,37 @@
 [
  {
+  "title": "The Solid Gold Claw Crane",
+  "slug": "the-solid-gold-claw-crane",
+  "url": "https://promptbookapp.github.io/prompts/the-solid-gold-claw-crane/",
+  "category": "Prince Yellow",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796526205956-the-solid-gold-claw-crane.jpg",
+  "date": "2026-12-06"
+ },
+ {
+  "title": "The Rooftop Parkour Vault",
+  "slug": "the-rooftop-parkour-vault",
+  "url": "https://promptbookapp.github.io/prompts/the-rooftop-parkour-vault/",
+  "category": "Sports & Action",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796518935647-the-rooftop-parkour-vault.jpg",
+  "date": "2026-12-06"
+ },
+ {
+  "title": "The Luminescent Mortar",
+  "slug": "the-luminescent-mortar",
+  "url": "https://promptbookapp.github.io/prompts/the-luminescent-mortar/",
+  "category": "Anime",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796518586953-the-luminescent-mortar.jpg",
+  "date": "2026-12-06"
+ },
+ {
+  "title": "The Alpine Snow Leopard Leap",
+  "slug": "the-alpine-snow-leopard-leap",
+  "url": "https://promptbookapp.github.io/prompts/the-alpine-snow-leopard-leap/",
+  "category": "Animal Content",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796511658870-the-alpine-snow-leopard-leap.jpg",
+  "date": "2026-12-05"
+ },
+ {
   "title": "Golden Hour Bosphorus Crossing",
   "slug": "golden-hour-bosphorus-crossing",
   "url": "https://promptbookapp.github.io/prompts/golden-hour-bosphorus-crossing/",
@@ -12,7 +44,7 @@
   "slug": "the-kintsugi-vessel",
   "url": "https://promptbookapp.github.io/prompts/the-kintsugi-vessel/",
   "category": "Abstract & Surreal",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796497383539-the-kintsugi-vessel.jpg",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796521901059-p9le.jpg",
   "date": "2026-12-05"
  },
  {
@@ -20,7 +52,7 @@
   "slug": "the-rammed-earth-oculus-pavilion",
   "url": "https://promptbookapp.github.io/prompts/the-rammed-earth-oculus-pavilion/",
   "category": "Architecture & Interiors",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796497135036-the-rammed-earth-oculus-pavilion.jpg",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796521989705-71lq.jpg",
   "date": "2026-12-05"
  },
  {
@@ -61,38 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-orbital-botanist-s-harvest/",
   "category": "Sci-Fi & Fantasy",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796461301541-the-orbital-botanist-s-harvest.jpg",
-  "date": "2026-12-05"
- },
- {
-  "title": "The Forgotten Love Letter",
-  "slug": "the-forgotten-love-letter",
-  "url": "https://promptbookapp.github.io/prompts/the-forgotten-love-letter/",
-  "category": "Emotional Stories",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796454157770-the-forgotten-love-letter.jpg",
-  "date": "2026-12-05"
- },
- {
-  "title": "The Steppe Bowyer",
-  "slug": "the-steppe-bowyer",
-  "url": "https://promptbookapp.github.io/prompts/the-steppe-bowyer/",
-  "category": "Islamic Art",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796446924618-the-steppe-bowyer.jpg",
-  "date": "2026-12-05"
- },
- {
-  "title": "The Ottoman Tile Master",
-  "slug": "the-ottoman-tile-master",
-  "url": "https://promptbookapp.github.io/prompts/the-ottoman-tile-master/",
-  "category": "Islamic Art",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796439694071-the-ottoman-tile-master.jpg",
-  "date": "2026-12-05"
- },
- {
-  "title": "Europa Ice Core Extraction",
-  "slug": "europa-ice-core-extraction",
-  "url": "https://promptbookapp.github.io/prompts/europa-ice-core-extraction/",
-  "category": "Space & Astronomy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796432506844-europa-ice-core-extraction.jpg",
   "date": "2026-12-05"
  }
 ]
