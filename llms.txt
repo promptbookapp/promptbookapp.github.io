@@ -7,6 +7,9 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [The Binchotan Wagyu Baste](https://promptbookapp.github.io/prompts/the-binchotan-wagyu-baste/)
+- [The Muddy Rugby Tackle](https://promptbookapp.github.io/prompts/the-muddy-rugby-tackle/)
+- [The Caviar Birdbath](https://promptbookapp.github.io/prompts/the-caviar-birdbath/)
 - [The Cybernetic Lotus Assembly](https://promptbookapp.github.io/prompts/the-cybernetic-lotus-assembly/)
 - [The 1960s Vespa Espresso Ride](https://promptbookapp.github.io/prompts/the-1960s-vespa-espresso-ride/)
 - [The Chrono-Astrolabe Calibration](https://promptbookapp.github.io/prompts/the-chrono-astrolabe-calibration/)
@@ -54,6 +57,3 @@
 - [Desert Dune Cruiser](https://promptbookapp.github.io/prompts/desert-dune-cruiser/)
 - [The Weaver's Last Scarf](https://promptbookapp.github.io/prompts/the-weaver-s-last-scarf/)
 - [Bio-luminescent Kelp Forest](https://promptbookapp.github.io/prompts/bio-luminescent-kelp-forest/)
-- [Neon Ramen Vendor](https://promptbookapp.github.io/prompts/neon-ramen-vendor/)
-- [Wild Blueberry Honeycomb Tart](https://promptbookapp.github.io/prompts/wild-blueberry-honeycomb-tart/)
-- [The Golden Safari Jeep](https://promptbookapp.github.io/prompts/the-golden-safari-jeep/)

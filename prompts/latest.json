@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Binchotan Wagyu Baste",
+  "slug": "the-binchotan-wagyu-baste",
+  "url": "https://promptbookapp.github.io/prompts/the-binchotan-wagyu-baste/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796612641324-the-binchotan-wagyu-baste.jpg",
+  "date": "2026-12-07"
+ },
+ {
+  "title": "The Muddy Rugby Tackle",
+  "slug": "the-muddy-rugby-tackle",
+  "url": "https://promptbookapp.github.io/prompts/the-muddy-rugby-tackle/",
+  "category": "Sports & Action",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796605264291-the-muddy-rugby-tackle.jpg",
+  "date": "2026-12-07"
+ },
+ {
+  "title": "The Caviar Birdbath",
+  "slug": "the-caviar-birdbath",
+  "url": "https://promptbookapp.github.io/prompts/the-caviar-birdbath/",
+  "category": "Eccentric Luxury Skits",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796598139771-the-caviar-birdbath.jpg",
+  "date": "2026-12-06"
+ },
+ {
   "title": "The Cybernetic Lotus Assembly",
   "slug": "the-cybernetic-lotus-assembly",
   "url": "https://promptbookapp.github.io/prompts/the-cybernetic-lotus-assembly/",
@@ -12,7 +36,7 @@
   "slug": "the-1960s-vespa-espresso-ride",
   "url": "https://promptbookapp.github.io/prompts/the-1960s-vespa-espresso-ride/",
   "category": "Retro & Vintage",
-  "image": "",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796605742029-5s4n.jpg",
   "date": "2026-12-06"
  },
  {
@@ -69,30 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-honey-preservation-fact/",
   "category": "Stickman Facts",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796540977881-the-honey-preservation-fact.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Cloud Weight Fact",
-  "slug": "the-cloud-weight-fact",
-  "url": "https://promptbookapp.github.io/prompts/the-cloud-weight-fact/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796540973620-the-cloud-weight-fact.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Sloth Hair Ecosystem",
-  "slug": "the-sloth-hair-ecosystem",
-  "url": "https://promptbookapp.github.io/prompts/the-sloth-hair-ecosystem/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796541658654-yvbr.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Blue Whale Heart Beats",
-  "slug": "the-blue-whale-heart-beats",
-  "url": "https://promptbookapp.github.io/prompts/the-blue-whale-heart-beats/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796541738274-r84l.jpg",
   "date": "2026-12-06"
  }
 ]
