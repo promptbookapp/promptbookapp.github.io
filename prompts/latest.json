@@ -1,5 +1,53 @@
 [
  {
+  "title": "The Neon Kyoto Rickshaw Run",
+  "slug": "the-neon-kyoto-rickshaw-run",
+  "url": "https://promptbookapp.github.io/prompts/the-neon-kyoto-rickshaw-run/",
+  "category": "Travel & Cities",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796655663939-the-neon-kyoto-rickshaw-run.jpg",
+  "date": "2026-12-07"
+ },
+ {
+  "title": "The Old Violinist's Last Melody",
+  "slug": "the-old-violinist-s-last-melody",
+  "url": "https://promptbookapp.github.io/prompts/the-old-violinist-s-last-melody/",
+  "category": "Emotional Stories",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796641695027-the-old-violinist-s-last-melody.jpg",
+  "date": "2026-12-07"
+ },
+ {
+  "title": "The Bamboo Tension Canopy",
+  "slug": "the-bamboo-tension-canopy",
+  "url": "https://promptbookapp.github.io/prompts/the-bamboo-tension-canopy/",
+  "category": "Architecture & Interiors",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796635966424-5162.jpg",
+  "date": "2026-12-07"
+ },
+ {
+  "title": "The Celestial Astrolabe Maker",
+  "slug": "the-celestial-astrolabe-maker",
+  "url": "https://promptbookapp.github.io/prompts/the-celestial-astrolabe-maker/",
+  "category": "Islamic Art",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796633933603-the-celestial-astrolabe-maker.jpg",
+  "date": "2026-12-07"
+ },
+ {
+  "title": "The Bioluminescent Angler's Lantern",
+  "slug": "the-bioluminescent-angler-s-lantern",
+  "url": "https://promptbookapp.github.io/prompts/the-bioluminescent-angler-s-lantern/",
+  "category": "Underwater World",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796626859227-the-bioluminescent-angler-s-lantern.jpg",
+  "date": "2026-12-07"
+ },
+ {
+  "title": "The Twilight Grand Tourer",
+  "slug": "the-twilight-grand-tourer",
+  "url": "https://promptbookapp.github.io/prompts/the-twilight-grand-tourer/",
+  "category": "Luxury Car",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796619691306-the-twilight-grand-tourer.jpg",
+  "date": "2026-12-07"
+ },
+ {
   "title": "The Binchotan Wagyu Baste",
   "slug": "the-binchotan-wagyu-baste",
   "url": "https://promptbookapp.github.io/prompts/the-binchotan-wagyu-baste/",
@@ -45,54 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-chrono-astrolabe-calibration/",
   "category": "Sci-Fi & Fantasy",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796579500485-the-chrono-astrolabe-calibration.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Golden Valet Tip",
-  "slug": "the-golden-valet-tip",
-  "url": "https://promptbookapp.github.io/prompts/the-golden-valet-tip/",
-  "category": "Prince Yellow",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796578225348-f3jk.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Bioluminescent Jellyfish Symphony",
-  "slug": "the-bioluminescent-jellyfish-symphony",
-  "url": "https://promptbookapp.github.io/prompts/the-bioluminescent-jellyfish-symphony/",
-  "category": "Underwater World",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796573290748-onoh.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Cuneiform Scribe of Ur",
-  "slug": "the-cuneiform-scribe-of-ur",
-  "url": "https://promptbookapp.github.io/prompts/the-cuneiform-scribe-of-ur/",
-  "category": "Mythology & History",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796562493100-t4fc.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Golden Biscuit Dunk",
-  "slug": "the-golden-biscuit-dunk",
-  "url": "https://promptbookapp.github.io/prompts/the-golden-biscuit-dunk/",
-  "category": "Eccentric Luxury Skits",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796560119642-mtdk.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Analog Darkroom Reveal",
-  "slug": "the-analog-darkroom-reveal",
-  "url": "https://promptbookapp.github.io/prompts/the-analog-darkroom-reveal/",
-  "category": "Retro & Vintage",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796551133921-o6lm.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Honey Preservation Fact",
-  "slug": "the-honey-preservation-fact",
-  "url": "https://promptbookapp.github.io/prompts/the-honey-preservation-fact/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796540977881-the-honey-preservation-fact.jpg",
   "date": "2026-12-06"
  }
 ]

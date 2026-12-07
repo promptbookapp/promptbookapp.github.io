@@ -7,6 +7,12 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [The Neon Kyoto Rickshaw Run](https://promptbookapp.github.io/prompts/the-neon-kyoto-rickshaw-run/)
+- [The Old Violinist's Last Melody](https://promptbookapp.github.io/prompts/the-old-violinist-s-last-melody/)
+- [The Bamboo Tension Canopy](https://promptbookapp.github.io/prompts/the-bamboo-tension-canopy/)
+- [The Celestial Astrolabe Maker](https://promptbookapp.github.io/prompts/the-celestial-astrolabe-maker/)
+- [The Bioluminescent Angler's Lantern](https://promptbookapp.github.io/prompts/the-bioluminescent-angler-s-lantern/)
+- [The Twilight Grand Tourer](https://promptbookapp.github.io/prompts/the-twilight-grand-tourer/)
 - [The Binchotan Wagyu Baste](https://promptbookapp.github.io/prompts/the-binchotan-wagyu-baste/)
 - [The Muddy Rugby Tackle](https://promptbookapp.github.io/prompts/the-muddy-rugby-tackle/)
 - [The Caviar Birdbath](https://promptbookapp.github.io/prompts/the-caviar-birdbath/)
@@ -51,9 +57,3 @@
 - [The Attic Mirror Desynchrony](https://promptbookapp.github.io/prompts/the-attic-mirror-desynchrony/)
 - [The Golden Bowling Strike](https://promptbookapp.github.io/prompts/the-golden-bowling-strike/)
 - [The Golden Pet Snail Race](https://promptbookapp.github.io/prompts/the-golden-pet-snail-race/)
-- [The Porcelain Chrysalis](https://promptbookapp.github.io/prompts/the-porcelain-chrysalis/)
-- [The Celestial Shrine Sweeper](https://promptbookapp.github.io/prompts/the-celestial-shrine-sweeper/)
-- [The Neon Glitch Courier](https://promptbookapp.github.io/prompts/the-neon-glitch-courier/)
-- [Desert Dune Cruiser](https://promptbookapp.github.io/prompts/desert-dune-cruiser/)
-- [The Weaver's Last Scarf](https://promptbookapp.github.io/prompts/the-weaver-s-last-scarf/)
-- [Bio-luminescent Kelp Forest](https://promptbookapp.github.io/prompts/bio-luminescent-kelp-forest/)
