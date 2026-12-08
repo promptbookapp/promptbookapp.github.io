@@ -7,6 +7,10 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [The Overweight Pug Skateboard](https://promptbookapp.github.io/prompts/the-overweight-pug-skateboard/)
+- [The Melding Glass Anatomy](https://promptbookapp.github.io/prompts/the-melding-glass-anatomy/)
+- [The Glass Sponge Longevity](https://promptbookapp.github.io/prompts/the-glass-sponge-longevity/)
+- [The Red Panda Bamboo Snack](https://promptbookapp.github.io/prompts/the-red-panda-bamboo-snack/)
 - [The Neon Kyoto Rickshaw Run](https://promptbookapp.github.io/prompts/the-neon-kyoto-rickshaw-run/)
 - [The Old Violinist's Last Melody](https://promptbookapp.github.io/prompts/the-old-violinist-s-last-melody/)
 - [The Bamboo Tension Canopy](https://promptbookapp.github.io/prompts/the-bamboo-tension-canopy/)
@@ -53,7 +57,3 @@
 - [The 1970s Vinyl Needle Drop](https://promptbookapp.github.io/prompts/the-1970s-vinyl-needle-drop/)
 - [Sunken Travertine Water Lounge](https://promptbookapp.github.io/prompts/sunken-travertine-water-lounge/)
 - [Vestal Flame of Rome](https://promptbookapp.github.io/prompts/vestal-flame-of-rome/)
-- [Avocado Citrus Tart](https://promptbookapp.github.io/prompts/avocado-citrus-tart/)
-- [The Attic Mirror Desynchrony](https://promptbookapp.github.io/prompts/the-attic-mirror-desynchrony/)
-- [The Golden Bowling Strike](https://promptbookapp.github.io/prompts/the-golden-bowling-strike/)
-- [The Golden Pet Snail Race](https://promptbookapp.github.io/prompts/the-golden-pet-snail-race/)

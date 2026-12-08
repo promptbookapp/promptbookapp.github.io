@@ -1,5 +1,37 @@
 [
  {
+  "title": "The Overweight Pug Skateboard",
+  "slug": "the-overweight-pug-skateboard",
+  "url": "https://promptbookapp.github.io/prompts/the-overweight-pug-skateboard/",
+  "category": "Funny Animation",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796698863608-the-overweight-pug-skateboard.jpg",
+  "date": "2026-12-08"
+ },
+ {
+  "title": "The Melding Glass Anatomy",
+  "slug": "the-melding-glass-anatomy",
+  "url": "https://promptbookapp.github.io/prompts/the-melding-glass-anatomy/",
+  "category": "Abstract & Surreal",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796691734258-the-melding-glass-anatomy.jpg",
+  "date": "2026-12-08"
+ },
+ {
+  "title": "The Glass Sponge Longevity",
+  "slug": "the-glass-sponge-longevity",
+  "url": "https://promptbookapp.github.io/prompts/the-glass-sponge-longevity/",
+  "category": "Stickman Facts",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796684463273-the-glass-sponge-longevity.jpg",
+  "date": "2026-12-07"
+ },
+ {
+  "title": "The Red Panda Bamboo Snack",
+  "slug": "the-red-panda-bamboo-snack",
+  "url": "https://promptbookapp.github.io/prompts/the-red-panda-bamboo-snack/",
+  "category": "Animal Content",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796677599993-the-red-panda-bamboo-snack.jpg",
+  "date": "2026-12-07"
+ },
+ {
   "title": "The Neon Kyoto Rickshaw Run",
   "slug": "the-neon-kyoto-rickshaw-run",
   "url": "https://promptbookapp.github.io/prompts/the-neon-kyoto-rickshaw-run/",
@@ -62,37 +94,5 @@
   "category": "Sports & Action",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796605264291-the-muddy-rugby-tackle.jpg",
   "date": "2026-12-07"
- },
- {
-  "title": "The Caviar Birdbath",
-  "slug": "the-caviar-birdbath",
-  "url": "https://promptbookapp.github.io/prompts/the-caviar-birdbath/",
-  "category": "Eccentric Luxury Skits",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796598139771-the-caviar-birdbath.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Cybernetic Lotus Assembly",
-  "slug": "the-cybernetic-lotus-assembly",
-  "url": "https://promptbookapp.github.io/prompts/the-cybernetic-lotus-assembly/",
-  "category": "Cyberpunk",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796591074153-the-cybernetic-lotus-assembly.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The 1960s Vespa Espresso Ride",
-  "slug": "the-1960s-vespa-espresso-ride",
-  "url": "https://promptbookapp.github.io/prompts/the-1960s-vespa-espresso-ride/",
-  "category": "Retro & Vintage",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796605742029-5s4n.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Chrono-Astrolabe Calibration",
-  "slug": "the-chrono-astrolabe-calibration",
-  "url": "https://promptbookapp.github.io/prompts/the-chrono-astrolabe-calibration/",
-  "category": "Sci-Fi & Fantasy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796579500485-the-chrono-astrolabe-calibration.jpg",
-  "date": "2026-12-06"
  }
 ]
