@@ -7,6 +7,11 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [The Glacial Rapids Slalom](https://promptbookapp.github.io/prompts/the-glacial-rapids-slalom/)
+- [The Whispering Porcelain](https://promptbookapp.github.io/prompts/the-whispering-porcelain/)
+- [The Floating Tea House](https://promptbookapp.github.io/prompts/the-floating-tea-house/)
+- [The Pulsar Nebula Pulse](https://promptbookapp.github.io/prompts/the-pulsar-nebula-pulse/)
+- [The Bronze Charioteer of Delphi](https://promptbookapp.github.io/prompts/the-bronze-charioteer-of-delphi/)
 - [The Overweight Pug Skateboard](https://promptbookapp.github.io/prompts/the-overweight-pug-skateboard/)
 - [The Melding Glass Anatomy](https://promptbookapp.github.io/prompts/the-melding-glass-anatomy/)
 - [The Glass Sponge Longevity](https://promptbookapp.github.io/prompts/the-glass-sponge-longevity/)
@@ -52,8 +57,3 @@
 - [The Orbital Botanist's Harvest](https://promptbookapp.github.io/prompts/the-orbital-botanist-s-harvest/)
 - [The Forgotten Love Letter](https://promptbookapp.github.io/prompts/the-forgotten-love-letter/)
 - [The Steppe Bowyer](https://promptbookapp.github.io/prompts/the-steppe-bowyer/)
-- [The Ottoman Tile Master](https://promptbookapp.github.io/prompts/the-ottoman-tile-master/)
-- [Europa Ice Core Extraction](https://promptbookapp.github.io/prompts/europa-ice-core-extraction/)
-- [The 1970s Vinyl Needle Drop](https://promptbookapp.github.io/prompts/the-1970s-vinyl-needle-drop/)
-- [Sunken Travertine Water Lounge](https://promptbookapp.github.io/prompts/sunken-travertine-water-lounge/)
-- [Vestal Flame of Rome](https://promptbookapp.github.io/prompts/vestal-flame-of-rome/)

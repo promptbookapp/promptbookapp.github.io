@@ -1,5 +1,45 @@
 [
  {
+  "title": "The Glacial Rapids Slalom",
+  "slug": "the-glacial-rapids-slalom",
+  "url": "https://promptbookapp.github.io/prompts/the-glacial-rapids-slalom/",
+  "category": "Sports & Action",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796749453561-the-glacial-rapids-slalom.jpg",
+  "date": "2026-12-08"
+ },
+ {
+  "title": "The Whispering Porcelain",
+  "slug": "the-whispering-porcelain",
+  "url": "https://promptbookapp.github.io/prompts/the-whispering-porcelain/",
+  "category": "Horror & Dark",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796742065204-the-whispering-porcelain.jpg",
+  "date": "2026-12-08"
+ },
+ {
+  "title": "The Floating Tea House",
+  "slug": "the-floating-tea-house",
+  "url": "https://promptbookapp.github.io/prompts/the-floating-tea-house/",
+  "category": "Anime",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796727984206-the-floating-tea-house.jpg",
+  "date": "2026-12-08"
+ },
+ {
+  "title": "The Pulsar Nebula Pulse",
+  "slug": "the-pulsar-nebula-pulse",
+  "url": "https://promptbookapp.github.io/prompts/the-pulsar-nebula-pulse/",
+  "category": "Space & Astronomy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796729432318-mnta.jpg",
+  "date": "2026-12-08"
+ },
+ {
+  "title": "The Bronze Charioteer of Delphi",
+  "slug": "the-bronze-charioteer-of-delphi",
+  "url": "https://promptbookapp.github.io/prompts/the-bronze-charioteer-of-delphi/",
+  "category": "Mythology & History",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796713556982-the-bronze-charioteer-of-delphi.jpg",
+  "date": "2026-12-08"
+ },
+ {
   "title": "The Overweight Pug Skateboard",
   "slug": "the-overweight-pug-skateboard",
   "url": "https://promptbookapp.github.io/prompts/the-overweight-pug-skateboard/",
@@ -53,46 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-bamboo-tension-canopy/",
   "category": "Architecture & Interiors",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796635966424-5162.jpg",
-  "date": "2026-12-07"
- },
- {
-  "title": "The Celestial Astrolabe Maker",
-  "slug": "the-celestial-astrolabe-maker",
-  "url": "https://promptbookapp.github.io/prompts/the-celestial-astrolabe-maker/",
-  "category": "Islamic Art",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796633933603-the-celestial-astrolabe-maker.jpg",
-  "date": "2026-12-07"
- },
- {
-  "title": "The Bioluminescent Angler's Lantern",
-  "slug": "the-bioluminescent-angler-s-lantern",
-  "url": "https://promptbookapp.github.io/prompts/the-bioluminescent-angler-s-lantern/",
-  "category": "Underwater World",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796626859227-the-bioluminescent-angler-s-lantern.jpg",
-  "date": "2026-12-07"
- },
- {
-  "title": "The Twilight Grand Tourer",
-  "slug": "the-twilight-grand-tourer",
-  "url": "https://promptbookapp.github.io/prompts/the-twilight-grand-tourer/",
-  "category": "Luxury Car",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796619691306-the-twilight-grand-tourer.jpg",
-  "date": "2026-12-07"
- },
- {
-  "title": "The Binchotan Wagyu Baste",
-  "slug": "the-binchotan-wagyu-baste",
-  "url": "https://promptbookapp.github.io/prompts/the-binchotan-wagyu-baste/",
-  "category": "Cooking & Recipes",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796612641324-the-binchotan-wagyu-baste.jpg",
-  "date": "2026-12-07"
- },
- {
-  "title": "The Muddy Rugby Tackle",
-  "slug": "the-muddy-rugby-tackle",
-  "url": "https://promptbookapp.github.io/prompts/the-muddy-rugby-tackle/",
-  "category": "Sports & Action",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796605264291-the-muddy-rugby-tackle.jpg",
   "date": "2026-12-07"
  }
 ]
