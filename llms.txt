@@ -7,6 +7,11 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [The Marrakech Spice Dyer](https://promptbookapp.github.io/prompts/the-marrakech-spice-dyer/)
+- [The 1950s Cherry Soda Jerk](https://promptbookapp.github.io/prompts/the-1950s-cherry-soda-jerk/)
+- [The Porcelain Doll's Rebirth](https://promptbookapp.github.io/prompts/the-porcelain-doll-s-rebirth/)
+- [The Red Fox Snow Dive](https://promptbookapp.github.io/prompts/the-red-fox-snow-dive/)
+- [The Desert Watchmaker's Reunion](https://promptbookapp.github.io/prompts/the-desert-watchmaker-s-reunion/)
 - [The Glacial Rapids Slalom](https://promptbookapp.github.io/prompts/the-glacial-rapids-slalom/)
 - [The Whispering Porcelain](https://promptbookapp.github.io/prompts/the-whispering-porcelain/)
 - [The Floating Tea House](https://promptbookapp.github.io/prompts/the-floating-tea-house/)
@@ -52,8 +57,3 @@
 - [The Rammed-Earth Oculus Pavilion](https://promptbookapp.github.io/prompts/the-rammed-earth-oculus-pavilion/)
 - [The Sizzling Biang Biang Noodles](https://promptbookapp.github.io/prompts/the-sizzling-biang-biang-noodles/)
 - [The Specimen Cabinet Shadow](https://promptbookapp.github.io/prompts/the-specimen-cabinet-shadow/)
-- [The Enceladus Plume Sampler](https://promptbookapp.github.io/prompts/the-enceladus-plume-sampler/)
-- [Subterranean Mercury Tourer](https://promptbookapp.github.io/prompts/subterranean-mercury-tourer/)
-- [The Orbital Botanist's Harvest](https://promptbookapp.github.io/prompts/the-orbital-botanist-s-harvest/)
-- [The Forgotten Love Letter](https://promptbookapp.github.io/prompts/the-forgotten-love-letter/)
-- [The Steppe Bowyer](https://promptbookapp.github.io/prompts/the-steppe-bowyer/)

@@ -1,5 +1,45 @@
 [
  {
+  "title": "The Marrakech Spice Dyer",
+  "slug": "the-marrakech-spice-dyer",
+  "url": "https://promptbookapp.github.io/prompts/the-marrakech-spice-dyer/",
+  "category": "Travel & Cities",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796785263446-the-marrakech-spice-dyer.jpg",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The 1950s Cherry Soda Jerk",
+  "slug": "the-1950s-cherry-soda-jerk",
+  "url": "https://promptbookapp.github.io/prompts/the-1950s-cherry-soda-jerk/",
+  "category": "Retro & Vintage",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796778136915-the-1950s-cherry-soda-jerk.jpg",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The Porcelain Doll's Rebirth",
+  "slug": "the-porcelain-doll-s-rebirth",
+  "url": "https://promptbookapp.github.io/prompts/the-porcelain-doll-s-rebirth/",
+  "category": "Horror & Dark",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796770861245-the-porcelain-doll-s-rebirth.jpg",
+  "date": "2026-12-08"
+ },
+ {
+  "title": "The Red Fox Snow Dive",
+  "slug": "the-red-fox-snow-dive",
+  "url": "https://promptbookapp.github.io/prompts/the-red-fox-snow-dive/",
+  "category": "Animal Content",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796763675582-the-red-fox-snow-dive.jpg",
+  "date": "2026-12-08"
+ },
+ {
+  "title": "The Desert Watchmaker's Reunion",
+  "slug": "the-desert-watchmaker-s-reunion",
+  "url": "https://promptbookapp.github.io/prompts/the-desert-watchmaker-s-reunion/",
+  "category": "Emotional Stories",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796756476045-the-desert-watchmaker-s-reunion.jpg",
+  "date": "2026-12-08"
+ },
+ {
   "title": "The Glacial Rapids Slalom",
   "slug": "the-glacial-rapids-slalom",
   "url": "https://promptbookapp.github.io/prompts/the-glacial-rapids-slalom/",
@@ -54,45 +94,5 @@
   "category": "Abstract & Surreal",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796691734258-the-melding-glass-anatomy.jpg",
   "date": "2026-12-08"
- },
- {
-  "title": "The Glass Sponge Longevity",
-  "slug": "the-glass-sponge-longevity",
-  "url": "https://promptbookapp.github.io/prompts/the-glass-sponge-longevity/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796684463273-the-glass-sponge-longevity.jpg",
-  "date": "2026-12-07"
- },
- {
-  "title": "The Red Panda Bamboo Snack",
-  "slug": "the-red-panda-bamboo-snack",
-  "url": "https://promptbookapp.github.io/prompts/the-red-panda-bamboo-snack/",
-  "category": "Animal Content",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796677599993-the-red-panda-bamboo-snack.jpg",
-  "date": "2026-12-07"
- },
- {
-  "title": "The Neon Kyoto Rickshaw Run",
-  "slug": "the-neon-kyoto-rickshaw-run",
-  "url": "https://promptbookapp.github.io/prompts/the-neon-kyoto-rickshaw-run/",
-  "category": "Travel & Cities",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796655663939-the-neon-kyoto-rickshaw-run.jpg",
-  "date": "2026-12-07"
- },
- {
-  "title": "The Old Violinist's Last Melody",
-  "slug": "the-old-violinist-s-last-melody",
-  "url": "https://promptbookapp.github.io/prompts/the-old-violinist-s-last-melody/",
-  "category": "Emotional Stories",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796641695027-the-old-violinist-s-last-melody.jpg",
-  "date": "2026-12-07"
- },
- {
-  "title": "The Bamboo Tension Canopy",
-  "slug": "the-bamboo-tension-canopy",
-  "url": "https://promptbookapp.github.io/prompts/the-bamboo-tension-canopy/",
-  "category": "Architecture & Interiors",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796635966424-5162.jpg",
-  "date": "2026-12-07"
  }
 ]
