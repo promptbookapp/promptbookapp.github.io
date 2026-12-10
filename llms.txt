@@ -7,6 +7,13 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [The Spartan Shield Smith](https://promptbookapp.github.io/prompts/the-spartan-shield-smith/)
+- [The Ringed Planet Ice Harvester](https://promptbookapp.github.io/prompts/the-ringed-planet-ice-harvester/)
+- [The Glass Poppy Libation](https://promptbookapp.github.io/prompts/the-glass-poppy-libation/)
+- [The Star-Moss Apothecary](https://promptbookapp.github.io/prompts/the-star-moss-apothecary/)
+- [The Pigeon's Diner Heist](https://promptbookapp.github.io/prompts/the-pigeon-s-diner-heist/)
+- [The Alpine Raclette Melt Scrape](https://promptbookapp.github.io/prompts/the-alpine-raclette-melt-scrape/)
+- [The Wombat Cube Geometry](https://promptbookapp.github.io/prompts/the-wombat-cube-geometry/)
 - [The Obsidian Sovereign Drift](https://promptbookapp.github.io/prompts/the-obsidian-sovereign-drift/)
 - [The Brutalist Moss Library](https://promptbookapp.github.io/prompts/the-brutalist-moss-library/)
 - [The Alley Ocular Tuning](https://promptbookapp.github.io/prompts/the-alley-ocular-tuning/)
@@ -50,10 +57,3 @@
 - [The Sloth Hair Ecosystem](https://promptbookapp.github.io/prompts/the-sloth-hair-ecosystem/)
 - [The Blue Whale Heart Beats](https://promptbookapp.github.io/prompts/the-blue-whale-heart-beats/)
 - [The Water Drop Lifter](https://promptbookapp.github.io/prompts/the-water-drop-lifter/)
-- [The Wombat Cube Mystery](https://promptbookapp.github.io/prompts/the-wombat-cube-mystery/)
-- [The Diamond Rain on Neptune](https://promptbookapp.github.io/prompts/the-diamond-rain-on-neptune/)
-- [The Immortal Jellyfish Cycle](https://promptbookapp.github.io/prompts/the-immortal-jellyfish-cycle/)
-- [The Flamingo Pink Milk Secret](https://promptbookapp.github.io/prompts/the-flamingo-pink-milk-secret/)
-- [The Hoverbike Mechanic](https://promptbookapp.github.io/prompts/the-hoverbike-mechanic/)
-- [The Solid Gold Claw Crane](https://promptbookapp.github.io/prompts/the-solid-gold-claw-crane/)
-- [The Rooftop Parkour Vault](https://promptbookapp.github.io/prompts/the-rooftop-parkour-vault/)
