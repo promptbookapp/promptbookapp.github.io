@@ -1,5 +1,85 @@
 [
  {
+  "title": "The Frog Eyeball Gulp",
+  "slug": "the-frog-eyeball-gulp",
+  "url": "https://promptbookapp.github.io/prompts/the-frog-eyeball-gulp/",
+  "category": "Stickman Facts",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796965308167-the-frog-eyeball-gulp.jpg",
+  "date": "2026-12-11"
+ },
+ {
+  "title": "The Infinite Chronometer",
+  "slug": "the-infinite-chronometer",
+  "url": "https://promptbookapp.github.io/prompts/the-infinite-chronometer/",
+  "category": "Abstract & Surreal",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796958061346-the-infinite-chronometer.jpg",
+  "date": "2026-12-11"
+ },
+ {
+  "title": "The Sizzling Truffle Butter Mushroom",
+  "slug": "the-sizzling-truffle-butter-mushroom",
+  "url": "https://promptbookapp.github.io/prompts/the-sizzling-truffle-butter-mushroom/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796957592873-the-sizzling-truffle-butter-mushroom.jpg",
+  "date": "2026-12-11"
+ },
+ {
+  "title": "The Desert Fennec Fox Hunt",
+  "slug": "the-desert-fennec-fox-hunt",
+  "url": "https://promptbookapp.github.io/prompts/the-desert-fennec-fox-hunt/",
+  "category": "Animal Content",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796950864523-the-desert-fennec-fox-hunt.jpg",
+  "date": "2026-12-11"
+ },
+ {
+  "title": "The Minoan Saffron Offering",
+  "slug": "the-minoan-saffron-offering",
+  "url": "https://promptbookapp.github.io/prompts/the-minoan-saffron-offering/",
+  "category": "Mythology & History",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796943697813-the-minoan-saffron-offering.jpg",
+  "date": "2026-12-10"
+ },
+ {
+  "title": "The Galata Simit Vendor",
+  "slug": "the-galata-simit-vendor",
+  "url": "https://promptbookapp.github.io/prompts/the-galata-simit-vendor/",
+  "category": "Travel & Cities",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796936504796-the-galata-simit-vendor.jpg",
+  "date": "2026-12-10"
+ },
+ {
+  "title": "The Terraced Moss Atrium",
+  "slug": "the-terraced-moss-atrium",
+  "url": "https://promptbookapp.github.io/prompts/the-terraced-moss-atrium/",
+  "category": "Architecture & Interiors",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796929264548-the-terraced-moss-atrium.jpg",
+  "date": "2026-12-10"
+ },
+ {
+  "title": "The Grandfather's Pocket Watch",
+  "slug": "the-grandfather-s-pocket-watch",
+  "url": "https://promptbookapp.github.io/prompts/the-grandfather-s-pocket-watch/",
+  "category": "Emotional Stories",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796922080018-the-grandfather-s-pocket-watch.jpg",
+  "date": "2026-12-10"
+ },
+ {
+  "title": "The Neon Ramen Siphon",
+  "slug": "the-neon-ramen-siphon",
+  "url": "https://promptbookapp.github.io/prompts/the-neon-ramen-siphon/",
+  "category": "Cyberpunk",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796914874400-the-neon-ramen-siphon.jpg",
+  "date": "2026-12-10"
+ },
+ {
+  "title": "The Master Swordsmith's Forge",
+  "slug": "the-master-swordsmith-s-forge",
+  "url": "https://promptbookapp.github.io/prompts/the-master-swordsmith-s-forge/",
+  "category": "Islamic Art",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796907672175-the-master-swordsmith-s-forge.jpg",
+  "date": "2026-12-10"
+ },
+ {
   "title": "The Spartan Shield Smith",
   "slug": "the-spartan-shield-smith",
   "url": "https://promptbookapp.github.io/prompts/the-spartan-shield-smith/",
@@ -14,85 +94,5 @@
   "category": "Space & Astronomy",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796886059370-the-ringed-planet-ice-harvester.jpg",
   "date": "2026-12-10"
- },
- {
-  "title": "The Glass Poppy Libation",
-  "slug": "the-glass-poppy-libation",
-  "url": "https://promptbookapp.github.io/prompts/the-glass-poppy-libation/",
-  "category": "Abstract & Surreal",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796878894351-the-glass-poppy-libation.jpg",
-  "date": "2026-12-10"
- },
- {
-  "title": "The Star-Moss Apothecary",
-  "slug": "the-star-moss-apothecary",
-  "url": "https://promptbookapp.github.io/prompts/the-star-moss-apothecary/",
-  "category": "Anime",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796871706950-the-star-moss-apothecary.jpg",
-  "date": "2026-12-10"
- },
- {
-  "title": "The Pigeon's Diner Heist",
-  "slug": "the-pigeon-s-diner-heist",
-  "url": "https://promptbookapp.github.io/prompts/the-pigeon-s-diner-heist/",
-  "category": "Funny Animation",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796864483028-the-pigeon-s-diner-heist.jpg",
-  "date": "2026-12-10"
- },
- {
-  "title": "The Alpine Raclette Melt Scrape",
-  "slug": "the-alpine-raclette-melt-scrape",
-  "url": "https://promptbookapp.github.io/prompts/the-alpine-raclette-melt-scrape/",
-  "category": "Cooking & Recipes",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796857328509-the-alpine-raclette-melt-scrape.jpg",
-  "date": "2026-12-09"
- },
- {
-  "title": "The Wombat Cube Geometry",
-  "slug": "the-wombat-cube-geometry",
-  "url": "https://promptbookapp.github.io/prompts/the-wombat-cube-geometry/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796850150442-the-wombat-cube-geometry.jpg",
-  "date": "2026-12-09"
- },
- {
-  "title": "The Obsidian Sovereign Drift",
-  "slug": "the-obsidian-sovereign-drift",
-  "url": "https://promptbookapp.github.io/prompts/the-obsidian-sovereign-drift/",
-  "category": "Luxury Car",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796848965505-the-obsidian-sovereign-drift.jpg",
-  "date": "2026-12-09"
- },
- {
-  "title": "The Brutalist Moss Library",
-  "slug": "the-brutalist-moss-library",
-  "url": "https://promptbookapp.github.io/prompts/the-brutalist-moss-library/",
-  "category": "Architecture & Interiors",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796836283259-the-brutalist-moss-library.jpg",
-  "date": "2026-12-09"
- },
- {
-  "title": "The Alley Ocular Tuning",
-  "slug": "the-alley-ocular-tuning",
-  "url": "https://promptbookapp.github.io/prompts/the-alley-ocular-tuning/",
-  "category": "Cyberpunk",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796828643989-the-alley-ocular-tuning.jpg",
-  "date": "2026-12-09"
- },
- {
-  "title": "The Coconut Octopus Fortress",
-  "slug": "the-coconut-octopus-fortress",
-  "url": "https://promptbookapp.github.io/prompts/the-coconut-octopus-fortress/",
-  "category": "Underwater World",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1796814202314-the-coconut-octopus-fortress.jpg",
-  "date": "2026-12-09"
- },
- {
-  "title": "The Helicopter Heliport Arrival",
-  "slug": "the-helicopter-heliport-arrival",
-  "url": "https://promptbookapp.github.io/prompts/the-helicopter-heliport-arrival/",
-  "category": "Prince Yellow",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1796807815486-fffp.jpg",
-  "date": "2026-12-09"
  }
 ]
