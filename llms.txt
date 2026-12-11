@@ -7,6 +7,14 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [The Chameleon's Donut Disguise](https://promptbookapp.github.io/prompts/the-chameleon-s-donut-disguise/)
+- [The Jetway Crystal Bowling Strike](https://promptbookapp.github.io/prompts/the-jetway-crystal-bowling-strike/)
+- [The Shackleton Rim Surveyor](https://promptbookapp.github.io/prompts/the-shackleton-rim-surveyor/)
+- [The Origami Spirit Vessel](https://promptbookapp.github.io/prompts/the-origami-spirit-vessel/)
+- [The Superyacht Caviar Spoon](https://promptbookapp.github.io/prompts/the-superyacht-caviar-spoon/)
+- [The Redwood Berm Roost](https://promptbookapp.github.io/prompts/the-redwood-berm-roost/)
+- [The Peacock Mantis Shrimp Burrow](https://promptbookapp.github.io/prompts/the-peacock-mantis-shrimp-burrow/)
+- [The Mourning Mannequin](https://promptbookapp.github.io/prompts/the-mourning-mannequin/)
 - [The Frog Eyeball Gulp](https://promptbookapp.github.io/prompts/the-frog-eyeball-gulp/)
 - [The Infinite Chronometer](https://promptbookapp.github.io/prompts/the-infinite-chronometer/)
 - [The Sizzling Truffle Butter Mushroom](https://promptbookapp.github.io/prompts/the-sizzling-truffle-butter-mushroom/)
@@ -49,11 +57,3 @@
 - [The Old Violinist's Last Melody](https://promptbookapp.github.io/prompts/the-old-violinist-s-last-melody/)
 - [The Bamboo Tension Canopy](https://promptbookapp.github.io/prompts/the-bamboo-tension-canopy/)
 - [The Celestial Astrolabe Maker](https://promptbookapp.github.io/prompts/the-celestial-astrolabe-maker/)
-- [The Bioluminescent Angler's Lantern](https://promptbookapp.github.io/prompts/the-bioluminescent-angler-s-lantern/)
-- [The Twilight Grand Tourer](https://promptbookapp.github.io/prompts/the-twilight-grand-tourer/)
-- [The Binchotan Wagyu Baste](https://promptbookapp.github.io/prompts/the-binchotan-wagyu-baste/)
-- [The Muddy Rugby Tackle](https://promptbookapp.github.io/prompts/the-muddy-rugby-tackle/)
-- [The Caviar Birdbath](https://promptbookapp.github.io/prompts/the-caviar-birdbath/)
-- [The Cybernetic Lotus Assembly](https://promptbookapp.github.io/prompts/the-cybernetic-lotus-assembly/)
-- [The 1960s Vespa Espresso Ride](https://promptbookapp.github.io/prompts/the-1960s-vespa-espresso-ride/)
-- [The Chrono-Astrolabe Calibration](https://promptbookapp.github.io/prompts/the-chrono-astrolabe-calibration/)
