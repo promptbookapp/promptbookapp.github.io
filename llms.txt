@@ -7,6 +7,13 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [The Chambered Nautilus Drift](https://promptbookapp.github.io/prompts/the-chambered-nautilus-drift/)
+- [The Fibre-Optic Bonsai Pruner](https://promptbookapp.github.io/prompts/the-fibre-optic-bonsai-pruner/)
+- [The 1940s Darkroom Printmaker](https://promptbookapp.github.io/prompts/the-1940s-darkroom-printmaker/)
+- [The 1970s Cassette Mixtape Exchange](https://promptbookapp.github.io/prompts/the-1970s-cassette-mixtape-exchange/)
+- [The Golden Age Astrolabe Scholar](https://promptbookapp.github.io/prompts/the-golden-age-astrolabe-scholar/)
+- [The Orbital Plasma Glassblower](https://promptbookapp.github.io/prompts/the-orbital-plasma-glassblower/)
+- [The Alpine Sapphire Grand Tourer](https://promptbookapp.github.io/prompts/the-alpine-sapphire-grand-tourer/)
 - [The Chameleon's Donut Disguise](https://promptbookapp.github.io/prompts/the-chameleon-s-donut-disguise/)
 - [The Jetway Crystal Bowling Strike](https://promptbookapp.github.io/prompts/the-jetway-crystal-bowling-strike/)
 - [The Shackleton Rim Surveyor](https://promptbookapp.github.io/prompts/the-shackleton-rim-surveyor/)
@@ -50,10 +57,3 @@
 - [The Pulsar Nebula Pulse](https://promptbookapp.github.io/prompts/the-pulsar-nebula-pulse/)
 - [The Bronze Charioteer of Delphi](https://promptbookapp.github.io/prompts/the-bronze-charioteer-of-delphi/)
 - [The Overweight Pug Skateboard](https://promptbookapp.github.io/prompts/the-overweight-pug-skateboard/)
-- [The Melding Glass Anatomy](https://promptbookapp.github.io/prompts/the-melding-glass-anatomy/)
-- [The Glass Sponge Longevity](https://promptbookapp.github.io/prompts/the-glass-sponge-longevity/)
-- [The Red Panda Bamboo Snack](https://promptbookapp.github.io/prompts/the-red-panda-bamboo-snack/)
-- [The Neon Kyoto Rickshaw Run](https://promptbookapp.github.io/prompts/the-neon-kyoto-rickshaw-run/)
-- [The Old Violinist's Last Melody](https://promptbookapp.github.io/prompts/the-old-violinist-s-last-melody/)
-- [The Bamboo Tension Canopy](https://promptbookapp.github.io/prompts/the-bamboo-tension-canopy/)
-- [The Celestial Astrolabe Maker](https://promptbookapp.github.io/prompts/the-celestial-astrolabe-maker/)
