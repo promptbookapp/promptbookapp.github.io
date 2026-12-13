@@ -7,6 +7,15 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [The Kelp Forest Anvil](https://promptbookapp.github.io/prompts/the-kelp-forest-anvil/)
+- [The Gyroscopic Vault Archivist](https://promptbookapp.github.io/prompts/the-gyroscopic-vault-archivist/)
+- [The Royal Bullion Claw](https://promptbookapp.github.io/prompts/the-royal-bullion-claw/)
+- [The Root Cellar Marionette](https://promptbookapp.github.io/prompts/the-root-cellar-marionette/)
+- [The Artisan Sourdough Steam Break](https://promptbookapp.github.io/prompts/the-artisan-sourdough-steam-break/)
+- [The Alfama Chestnut Roaster](https://promptbookapp.github.io/prompts/the-alfama-chestnut-roaster/)
+- [The Ninja Hamster Flour Flop](https://promptbookapp.github.io/prompts/the-ninja-hamster-flour-flop/)
+- [The Cloud Weight Cracker](https://promptbookapp.github.io/prompts/the-cloud-weight-cracker/)
+- [The Solar Sail Rigger](https://promptbookapp.github.io/prompts/the-solar-sail-rigger/)
 - [The Tarmac Caviar Spoon](https://promptbookapp.github.io/prompts/the-tarmac-caviar-spoon/)
 - [The Steppe Nomad Kilim Weaver](https://promptbookapp.github.io/prompts/the-steppe-nomad-kilim-weaver/)
 - [The Patagonian Gravel Sprint](https://promptbookapp.github.io/prompts/the-patagonian-gravel-sprint/)
@@ -48,12 +57,3 @@
 - [The Alpine Raclette Melt Scrape](https://promptbookapp.github.io/prompts/the-alpine-raclette-melt-scrape/)
 - [The Wombat Cube Geometry](https://promptbookapp.github.io/prompts/the-wombat-cube-geometry/)
 - [The Obsidian Sovereign Drift](https://promptbookapp.github.io/prompts/the-obsidian-sovereign-drift/)
-- [The Brutalist Moss Library](https://promptbookapp.github.io/prompts/the-brutalist-moss-library/)
-- [The Alley Ocular Tuning](https://promptbookapp.github.io/prompts/the-alley-ocular-tuning/)
-- [The Coconut Octopus Fortress](https://promptbookapp.github.io/prompts/the-coconut-octopus-fortress/)
-- [The Helicopter Heliport Arrival](https://promptbookapp.github.io/prompts/the-helicopter-heliport-arrival/)
-- [The Gold Bar Aquarium Bath](https://promptbookapp.github.io/prompts/the-gold-bar-aquarium-bath/)
-- [The Xenoflora Harvest](https://promptbookapp.github.io/prompts/the-xenoflora-harvest/)
-- [The Marrakech Spice Dyer](https://promptbookapp.github.io/prompts/the-marrakech-spice-dyer/)
-- [The 1950s Cherry Soda Jerk](https://promptbookapp.github.io/prompts/the-1950s-cherry-soda-jerk/)
-- [The Porcelain Doll's Rebirth](https://promptbookapp.github.io/prompts/the-porcelain-doll-s-rebirth/)
