@@ -1,5 +1,69 @@
 [
  {
+  "title": "The Tarmac Caviar Spoon",
+  "slug": "the-tarmac-caviar-spoon",
+  "url": "https://promptbookapp.github.io/prompts/the-tarmac-caviar-spoon/",
+  "category": "Eccentric Luxury Skits",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797138086852-the-tarmac-caviar-spoon.jpg",
+  "date": "2026-12-13"
+ },
+ {
+  "title": "The Steppe Nomad Kilim Weaver",
+  "slug": "the-steppe-nomad-kilim-weaver",
+  "url": "https://promptbookapp.github.io/prompts/the-steppe-nomad-kilim-weaver/",
+  "category": "Islamic Art",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797130913873-the-steppe-nomad-kilim-weaver.jpg",
+  "date": "2026-12-13"
+ },
+ {
+  "title": "The Patagonian Gravel Sprint",
+  "slug": "the-patagonian-gravel-sprint",
+  "url": "https://promptbookapp.github.io/prompts/the-patagonian-gravel-sprint/",
+  "category": "Luxury Car",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797123656381-the-patagonian-gravel-sprint.jpg",
+  "date": "2026-12-13"
+ },
+ {
+  "title": "The Sunken Travertine Bathhouse",
+  "slug": "the-sunken-travertine-bathhouse",
+  "url": "https://promptbookapp.github.io/prompts/the-sunken-travertine-bathhouse/",
+  "category": "Architecture & Interiors",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797116502358-the-sunken-travertine-bathhouse.jpg",
+  "date": "2026-12-12"
+ },
+ {
+  "title": "The Rooftop Botanist's Morning",
+  "slug": "the-rooftop-botanist-s-morning",
+  "url": "https://promptbookapp.github.io/prompts/the-rooftop-botanist-s-morning/",
+  "category": "Anime",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797109316177-the-rooftop-botanist-s-morning.jpg",
+  "date": "2026-12-12"
+ },
+ {
+  "title": "The Crestline Sandboard Slice",
+  "slug": "the-crestline-sandboard-slice",
+  "url": "https://promptbookapp.github.io/prompts/the-crestline-sandboard-slice/",
+  "category": "Sports & Action",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797102094938-the-crestline-sandboard-slice.jpg",
+  "date": "2026-12-12"
+ },
+ {
+  "title": "The Aztec Feather Mosaicist",
+  "slug": "the-aztec-feather-mosaicist",
+  "url": "https://promptbookapp.github.io/prompts/the-aztec-feather-mosaicist/",
+  "category": "Mythology & History",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797094940436-the-aztec-feather-mosaicist.jpg",
+  "date": "2026-12-12"
+ },
+ {
+  "title": "The Lighthouse Keeper's Letter",
+  "slug": "the-lighthouse-keeper-s-letter",
+  "url": "https://promptbookapp.github.io/prompts/the-lighthouse-keeper-s-letter/",
+  "category": "Emotional Stories",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797087686110-the-lighthouse-keeper-s-letter.jpg",
+  "date": "2026-12-12"
+ },
+ {
   "title": "The Chambered Nautilus Drift",
   "slug": "the-chambered-nautilus-drift",
   "url": "https://promptbookapp.github.io/prompts/the-chambered-nautilus-drift/",
@@ -30,69 +94,5 @@
   "category": "Retro & Vintage",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797058851874-the-1970s-cassette-mixtape-exchange.jpg",
   "date": "2026-12-12"
- },
- {
-  "title": "The Golden Age Astrolabe Scholar",
-  "slug": "the-golden-age-astrolabe-scholar",
-  "url": "https://promptbookapp.github.io/prompts/the-golden-age-astrolabe-scholar/",
-  "category": "Islamic Art",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797051694491-the-golden-age-astrolabe-scholar.jpg",
-  "date": "2026-12-12"
- },
- {
-  "title": "The Orbital Plasma Glassblower",
-  "slug": "the-orbital-plasma-glassblower",
-  "url": "https://promptbookapp.github.io/prompts/the-orbital-plasma-glassblower/",
-  "category": "Sci-Fi & Fantasy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797044480946-the-orbital-plasma-glassblower.jpg",
-  "date": "2026-12-12"
- },
- {
-  "title": "The Alpine Sapphire Grand Tourer",
-  "slug": "the-alpine-sapphire-grand-tourer",
-  "url": "https://promptbookapp.github.io/prompts/the-alpine-sapphire-grand-tourer/",
-  "category": "Luxury Car",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797037303071-the-alpine-sapphire-grand-tourer.jpg",
-  "date": "2026-12-12"
- },
- {
-  "title": "The Chameleon's Donut Disguise",
-  "slug": "the-chameleon-s-donut-disguise",
-  "url": "https://promptbookapp.github.io/prompts/the-chameleon-s-donut-disguise/",
-  "category": "Funny Animation",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797030109456-the-chameleon-s-donut-disguise.jpg",
-  "date": "2026-12-11"
- },
- {
-  "title": "The Jetway Crystal Bowling Strike",
-  "slug": "the-jetway-crystal-bowling-strike",
-  "url": "https://promptbookapp.github.io/prompts/the-jetway-crystal-bowling-strike/",
-  "category": "Eccentric Luxury Skits",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797022944524-the-jetway-crystal-bowling-strike.jpg",
-  "date": "2026-12-11"
- },
- {
-  "title": "The Shackleton Rim Surveyor",
-  "slug": "the-shackleton-rim-surveyor",
-  "url": "https://promptbookapp.github.io/prompts/the-shackleton-rim-surveyor/",
-  "category": "Space & Astronomy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797015744698-the-shackleton-rim-surveyor.jpg",
-  "date": "2026-12-11"
- },
- {
-  "title": "The Origami Spirit Vessel",
-  "slug": "the-origami-spirit-vessel",
-  "url": "https://promptbookapp.github.io/prompts/the-origami-spirit-vessel/",
-  "category": "Anime",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797008552694-the-origami-spirit-vessel.jpg",
-  "date": "2026-12-11"
- },
- {
-  "title": "The Superyacht Caviar Spoon",
-  "slug": "the-superyacht-caviar-spoon",
-  "url": "https://promptbookapp.github.io/prompts/the-superyacht-caviar-spoon/",
-  "category": "Prince Yellow",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797001375067-the-superyacht-caviar-spoon.jpg",
-  "date": "2026-12-11"
  }
 ]

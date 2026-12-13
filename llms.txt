@@ -7,6 +7,14 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [The Tarmac Caviar Spoon](https://promptbookapp.github.io/prompts/the-tarmac-caviar-spoon/)
+- [The Steppe Nomad Kilim Weaver](https://promptbookapp.github.io/prompts/the-steppe-nomad-kilim-weaver/)
+- [The Patagonian Gravel Sprint](https://promptbookapp.github.io/prompts/the-patagonian-gravel-sprint/)
+- [The Sunken Travertine Bathhouse](https://promptbookapp.github.io/prompts/the-sunken-travertine-bathhouse/)
+- [The Rooftop Botanist's Morning](https://promptbookapp.github.io/prompts/the-rooftop-botanist-s-morning/)
+- [The Crestline Sandboard Slice](https://promptbookapp.github.io/prompts/the-crestline-sandboard-slice/)
+- [The Aztec Feather Mosaicist](https://promptbookapp.github.io/prompts/the-aztec-feather-mosaicist/)
+- [The Lighthouse Keeper's Letter](https://promptbookapp.github.io/prompts/the-lighthouse-keeper-s-letter/)
 - [The Chambered Nautilus Drift](https://promptbookapp.github.io/prompts/the-chambered-nautilus-drift/)
 - [The Fibre-Optic Bonsai Pruner](https://promptbookapp.github.io/prompts/the-fibre-optic-bonsai-pruner/)
 - [The 1940s Darkroom Printmaker](https://promptbookapp.github.io/prompts/the-1940s-darkroom-printmaker/)
@@ -49,11 +57,3 @@
 - [The Marrakech Spice Dyer](https://promptbookapp.github.io/prompts/the-marrakech-spice-dyer/)
 - [The 1950s Cherry Soda Jerk](https://promptbookapp.github.io/prompts/the-1950s-cherry-soda-jerk/)
 - [The Porcelain Doll's Rebirth](https://promptbookapp.github.io/prompts/the-porcelain-doll-s-rebirth/)
-- [The Red Fox Snow Dive](https://promptbookapp.github.io/prompts/the-red-fox-snow-dive/)
-- [The Desert Watchmaker's Reunion](https://promptbookapp.github.io/prompts/the-desert-watchmaker-s-reunion/)
-- [The Glacial Rapids Slalom](https://promptbookapp.github.io/prompts/the-glacial-rapids-slalom/)
-- [The Whispering Porcelain](https://promptbookapp.github.io/prompts/the-whispering-porcelain/)
-- [The Floating Tea House](https://promptbookapp.github.io/prompts/the-floating-tea-house/)
-- [The Pulsar Nebula Pulse](https://promptbookapp.github.io/prompts/the-pulsar-nebula-pulse/)
-- [The Bronze Charioteer of Delphi](https://promptbookapp.github.io/prompts/the-bronze-charioteer-of-delphi/)
-- [The Overweight Pug Skateboard](https://promptbookapp.github.io/prompts/the-overweight-pug-skateboard/)
