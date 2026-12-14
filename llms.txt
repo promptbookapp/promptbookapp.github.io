@@ -7,6 +7,13 @@
 - All prompts: https://promptbookapp.github.io/prompts/
 
 ## Latest prompts
+- [The Bosphorus Simit Commute](https://promptbookapp.github.io/prompts/the-bosphorus-simit-commute/)
+- [The Limestone Ceiling Dyno](https://promptbookapp.github.io/prompts/the-limestone-ceiling-dyno/)
+- [The Enceladus Cryovolcano Probe](https://promptbookapp.github.io/prompts/the-enceladus-cryovolcano-probe/)
+- [The Alpine Raclette Scrape](https://promptbookapp.github.io/prompts/the-alpine-raclette-scrape/)
+- [The Bioluminescent Spore Siphon](https://promptbookapp.github.io/prompts/the-bioluminescent-spore-siphon/)
+- [The Citrus Clockwork Heart](https://promptbookapp.github.io/prompts/the-citrus-clockwork-heart/)
+- [The Celestial Tension Peel](https://promptbookapp.github.io/prompts/the-celestial-tension-peel/)
 - [The Kelp Forest Anvil](https://promptbookapp.github.io/prompts/the-kelp-forest-anvil/)
 - [The Gyroscopic Vault Archivist](https://promptbookapp.github.io/prompts/the-gyroscopic-vault-archivist/)
 - [The Royal Bullion Claw](https://promptbookapp.github.io/prompts/the-royal-bullion-claw/)
@@ -50,10 +57,3 @@
 - [The Neon Ramen Siphon](https://promptbookapp.github.io/prompts/the-neon-ramen-siphon/)
 - [The Master Swordsmith's Forge](https://promptbookapp.github.io/prompts/the-master-swordsmith-s-forge/)
 - [The Spartan Shield Smith](https://promptbookapp.github.io/prompts/the-spartan-shield-smith/)
-- [The Ringed Planet Ice Harvester](https://promptbookapp.github.io/prompts/the-ringed-planet-ice-harvester/)
-- [The Glass Poppy Libation](https://promptbookapp.github.io/prompts/the-glass-poppy-libation/)
-- [The Star-Moss Apothecary](https://promptbookapp.github.io/prompts/the-star-moss-apothecary/)
-- [The Pigeon's Diner Heist](https://promptbookapp.github.io/prompts/the-pigeon-s-diner-heist/)
-- [The Alpine Raclette Melt Scrape](https://promptbookapp.github.io/prompts/the-alpine-raclette-melt-scrape/)
-- [The Wombat Cube Geometry](https://promptbookapp.github.io/prompts/the-wombat-cube-geometry/)
-- [The Obsidian Sovereign Drift](https://promptbookapp.github.io/prompts/the-obsidian-sovereign-drift/)

@@ -1,5 +1,61 @@
 [
  {
+  "title": "The Bosphorus Simit Commute",
+  "slug": "the-bosphorus-simit-commute",
+  "url": "https://promptbookapp.github.io/prompts/the-bosphorus-simit-commute/",
+  "category": "Travel & Cities",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797253485143-the-bosphorus-simit-commute.jpg",
+  "date": "2026-12-14"
+ },
+ {
+  "title": "The Limestone Ceiling Dyno",
+  "slug": "the-limestone-ceiling-dyno",
+  "url": "https://promptbookapp.github.io/prompts/the-limestone-ceiling-dyno/",
+  "category": "Sports & Action",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1797248770362-ar3i.jpg",
+  "date": "2026-12-14"
+ },
+ {
+  "title": "The Enceladus Cryovolcano Probe",
+  "slug": "the-enceladus-cryovolcano-probe",
+  "url": "https://promptbookapp.github.io/prompts/the-enceladus-cryovolcano-probe/",
+  "category": "Space & Astronomy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797238980760-the-enceladus-cryovolcano-probe.jpg",
+  "date": "2026-12-14"
+ },
+ {
+  "title": "The Alpine Raclette Scrape",
+  "slug": "the-alpine-raclette-scrape",
+  "url": "https://promptbookapp.github.io/prompts/the-alpine-raclette-scrape/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797231709259-the-alpine-raclette-scrape.jpg",
+  "date": "2026-12-14"
+ },
+ {
+  "title": "The Bioluminescent Spore Siphon",
+  "slug": "the-bioluminescent-spore-siphon",
+  "url": "https://promptbookapp.github.io/prompts/the-bioluminescent-spore-siphon/",
+  "category": "Sci-Fi & Fantasy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797224489876-the-bioluminescent-spore-siphon.jpg",
+  "date": "2026-12-14"
+ },
+ {
+  "title": "The Citrus Clockwork Heart",
+  "slug": "the-citrus-clockwork-heart",
+  "url": "https://promptbookapp.github.io/prompts/the-citrus-clockwork-heart/",
+  "category": "Abstract & Surreal",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797217306391-the-citrus-clockwork-heart.jpg",
+  "date": "2026-12-14"
+ },
+ {
+  "title": "The Celestial Tension Peel",
+  "slug": "the-celestial-tension-peel",
+  "url": "https://promptbookapp.github.io/prompts/the-celestial-tension-peel/",
+  "category": "Abstract & Surreal",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797210115528-the-celestial-tension-peel.jpg",
+  "date": "2026-12-14"
+ },
+ {
   "title": "The Kelp Forest Anvil",
   "slug": "the-kelp-forest-anvil",
   "url": "https://promptbookapp.github.io/prompts/the-kelp-forest-anvil/",
@@ -37,62 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-artisan-sourdough-steam-break/",
   "category": "Cooking & Recipes",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797174124170-the-artisan-sourdough-steam-break.jpg",
-  "date": "2026-12-13"
- },
- {
-  "title": "The Alfama Chestnut Roaster",
-  "slug": "the-alfama-chestnut-roaster",
-  "url": "https://promptbookapp.github.io/prompts/the-alfama-chestnut-roaster/",
-  "category": "Travel & Cities",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797166942749-the-alfama-chestnut-roaster.jpg",
-  "date": "2026-12-13"
- },
- {
-  "title": "The Ninja Hamster Flour Flop",
-  "slug": "the-ninja-hamster-flour-flop",
-  "url": "https://promptbookapp.github.io/prompts/the-ninja-hamster-flour-flop/",
-  "category": "Funny Animation",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797159740766-the-ninja-hamster-flour-flop.jpg",
-  "date": "2026-12-13"
- },
- {
-  "title": "The Cloud Weight Cracker",
-  "slug": "the-cloud-weight-cracker",
-  "url": "https://promptbookapp.github.io/prompts/the-cloud-weight-cracker/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797152506007-the-cloud-weight-cracker.jpg",
-  "date": "2026-12-13"
- },
- {
-  "title": "The Solar Sail Rigger",
-  "slug": "the-solar-sail-rigger",
-  "url": "https://promptbookapp.github.io/prompts/the-solar-sail-rigger/",
-  "category": "Space & Astronomy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797145276938-the-solar-sail-rigger.jpg",
-  "date": "2026-12-13"
- },
- {
-  "title": "The Tarmac Caviar Spoon",
-  "slug": "the-tarmac-caviar-spoon",
-  "url": "https://promptbookapp.github.io/prompts/the-tarmac-caviar-spoon/",
-  "category": "Eccentric Luxury Skits",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797138086852-the-tarmac-caviar-spoon.jpg",
-  "date": "2026-12-13"
- },
- {
-  "title": "The Steppe Nomad Kilim Weaver",
-  "slug": "the-steppe-nomad-kilim-weaver",
-  "url": "https://promptbookapp.github.io/prompts/the-steppe-nomad-kilim-weaver/",
-  "category": "Islamic Art",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797130913873-the-steppe-nomad-kilim-weaver.jpg",
-  "date": "2026-12-13"
- },
- {
-  "title": "The Patagonian Gravel Sprint",
-  "slug": "the-patagonian-gravel-sprint",
-  "url": "https://promptbookapp.github.io/prompts/the-patagonian-gravel-sprint/",
-  "category": "Luxury Car",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797123656381-the-patagonian-gravel-sprint.jpg",
   "date": "2026-12-13"
  }
 ]
