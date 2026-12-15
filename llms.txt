@@ -5,6 +5,9 @@
 - App: https://play.google.com/store/apps/details?id=com.mkhanacademy.promptbookapp
 - Website: https://promptbookapp.github.io/
 - All prompts: https://promptbookapp.github.io/prompts/
+- AI prompt book: https://promptbookapp.github.io/ai-prompt-book/
+- AI prompt generator: https://promptbookapp.github.io/ai-prompt-generator/
+- AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
 - [The 1950s Soda Jerk Float](https://promptbookapp.github.io/prompts/the-1950s-soda-jerk-float/)

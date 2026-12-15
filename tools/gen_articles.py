@@ -60,7 +60,7 @@ def page(title, desc, canonical, body, ld, image=''):
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}</style></head><body><div class="wrap">
-<header><a href="/">Prompt Book</a><nav><a href="/prompts/">All prompts</a><a href="{PLAY}">Get the app</a></nav></header>
+<header><a href="/">Prompt Book</a><nav><a href="/prompts/">All prompts</a><a href="/ai-prompt-generator/">Prompt generator</a><a href="{PLAY}">Get the app</a></nav></header>
 {body}
 <footer><p>Made by <a href="{MKA}"><strong>Mansoor Khan Academy</strong></a> · <a href="{MKA}apps/">More apps</a> · <a href="/">Prompt Book</a> · <a href="https://mansoorkhan8185.github.io/Prompt-BooK-Privacy-Policy/">Privacy Policy</a></p>
 <p>Results may differ from the preview. Prompt Book is not affiliated with any AI tool or social platform.</p></footer></div></body></html>"""
@@ -189,11 +189,11 @@ def main():
     block = '<!--LATEST-->' + ''.join(card(i) for i in items[:6]) + '<!--/LATEST-->'
     if '<!--LATEST-->' in s: s = re.sub(r'<!--LATEST-->.*?<!--/LATEST-->', lambda m: block, s, flags=re.S); open(hp, 'w', encoding='utf-8').write(s)
     # sitemap + llms.txt
-    urls = [(SITE + '/', today), (SITE + '/prompts/', today)] + [(f"{SITE}/prompts/{i['slug']}/", i['date']) for i in items]
+    urls = [(SITE + '/', today), (SITE + '/prompts/', today), (SITE + '/ai-prompt-book/', today), (SITE + '/ai-prompt-generator/', today), (SITE + '/ai-prompt-book-pdf/', today)] + [(f"{SITE}/prompts/{i['slug']}/", i['date']) for i in items]
     open(os.path.join(ROOT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         ''.join(f'<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n' for u, d in urls) + '</urlset>\n')
     open(os.path.join(ROOT, 'llms.txt'), 'w').write('# Prompt Book: AI Video Prompts\n\n> A daily updated library of ready-to-use AI video and image prompts. Free Android app by Mansoor Khan Academy.\n\n'
-        f'- App: {PLAY}\n- Website: {SITE}/\n- All prompts: {SITE}/prompts/\n\n## Latest prompts\n' + ''.join(f"- [{i['title']}]({SITE}/prompts/{i['slug']}/)\n" for i in items[:50]))
+        f'- App: {PLAY}\n- Website: {SITE}/\n- All prompts: {SITE}/prompts/\n- AI prompt book: {SITE}/ai-prompt-book/\n- AI prompt generator: {SITE}/ai-prompt-generator/\n- AI prompt book PDF: {SITE}/ai-prompt-book-pdf/\n\n## Latest prompts\n' + ''.join(f"- [{i['title']}]({SITE}/prompts/{i['slug']}/)\n" for i in items[:50]))
     print(f'{len(items)} articles generated')
 main()
 build_videos()
