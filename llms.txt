@@ -10,6 +10,11 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Neutron Spoon Drop](https://promptbookapp.github.io/prompts/the-neutron-spoon-drop/)
+- [The Fiber-Optic Orchid Graft](https://promptbookapp.github.io/prompts/the-fiber-optic-orchid-graft/)
+- [The Diamond Olive Splash](https://promptbookapp.github.io/prompts/the-diamond-olive-splash/)
+- [The Frosted Persimmon Forager](https://promptbookapp.github.io/prompts/the-frosted-persimmon-forager/)
+- [The Jovian Aerostat Tether](https://promptbookapp.github.io/prompts/the-jovian-aerostat-tether/)
 - [The Obsidian Sled Stride](https://promptbookapp.github.io/prompts/the-obsidian-sled-stride/)
 - [The Amber Darkroom Agitation](https://promptbookapp.github.io/prompts/the-amber-darkroom-agitation/)
 - [The Overweight Pigeon Bakery Heist](https://promptbookapp.github.io/prompts/the-overweight-pigeon-bakery-heist/)
@@ -55,8 +60,3 @@
 - [The Chambered Nautilus Drift](https://promptbookapp.github.io/prompts/the-chambered-nautilus-drift/)
 - [The Fibre-Optic Bonsai Pruner](https://promptbookapp.github.io/prompts/the-fibre-optic-bonsai-pruner/)
 - [The 1940s Darkroom Printmaker](https://promptbookapp.github.io/prompts/the-1940s-darkroom-printmaker/)
-- [The 1970s Cassette Mixtape Exchange](https://promptbookapp.github.io/prompts/the-1970s-cassette-mixtape-exchange/)
-- [The Golden Age Astrolabe Scholar](https://promptbookapp.github.io/prompts/the-golden-age-astrolabe-scholar/)
-- [The Orbital Plasma Glassblower](https://promptbookapp.github.io/prompts/the-orbital-plasma-glassblower/)
-- [The Alpine Sapphire Grand Tourer](https://promptbookapp.github.io/prompts/the-alpine-sapphire-grand-tourer/)
-- [The Chameleon's Donut Disguise](https://promptbookapp.github.io/prompts/the-chameleon-s-donut-disguise/)
