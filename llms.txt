@@ -10,6 +10,14 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Obsidian Sled Stride](https://promptbookapp.github.io/prompts/the-obsidian-sled-stride/)
+- [The Amber Darkroom Agitation](https://promptbookapp.github.io/prompts/the-amber-darkroom-agitation/)
+- [The Overweight Pigeon Bakery Heist](https://promptbookapp.github.io/prompts/the-overweight-pigeon-bakery-heist/)
+- [The Sub-Level Synapse Welder](https://promptbookapp.github.io/prompts/the-sub-level-synapse-welder/)
+- [The Master Calligrapher's Inkwell](https://promptbookapp.github.io/prompts/the-master-calligrapher-s-inkwell/)
+- [The Rammed-Earth Pivot](https://promptbookapp.github.io/prompts/the-rammed-earth-pivot/)
+- [The Wax Sculptor's Penance](https://promptbookapp.github.io/prompts/the-wax-sculptor-s-penance/)
+- [The Music Box Ballerina](https://promptbookapp.github.io/prompts/the-music-box-ballerina/)
 - [The 1950s Soda Jerk Float](https://promptbookapp.github.io/prompts/the-1950s-soda-jerk-float/)
 - [The Deep Sea Glass Sponge](https://promptbookapp.github.io/prompts/the-deep-sea-glass-sponge/)
 - [The Bronze Foundry of Hephaestus](https://promptbookapp.github.io/prompts/the-bronze-foundry-of-hephaestus/)
@@ -52,11 +60,3 @@
 - [The Orbital Plasma Glassblower](https://promptbookapp.github.io/prompts/the-orbital-plasma-glassblower/)
 - [The Alpine Sapphire Grand Tourer](https://promptbookapp.github.io/prompts/the-alpine-sapphire-grand-tourer/)
 - [The Chameleon's Donut Disguise](https://promptbookapp.github.io/prompts/the-chameleon-s-donut-disguise/)
-- [The Jetway Crystal Bowling Strike](https://promptbookapp.github.io/prompts/the-jetway-crystal-bowling-strike/)
-- [The Shackleton Rim Surveyor](https://promptbookapp.github.io/prompts/the-shackleton-rim-surveyor/)
-- [The Origami Spirit Vessel](https://promptbookapp.github.io/prompts/the-origami-spirit-vessel/)
-- [The Superyacht Caviar Spoon](https://promptbookapp.github.io/prompts/the-superyacht-caviar-spoon/)
-- [The Redwood Berm Roost](https://promptbookapp.github.io/prompts/the-redwood-berm-roost/)
-- [The Peacock Mantis Shrimp Burrow](https://promptbookapp.github.io/prompts/the-peacock-mantis-shrimp-burrow/)
-- [The Mourning Mannequin](https://promptbookapp.github.io/prompts/the-mourning-mannequin/)
-- [The Frog Eyeball Gulp](https://promptbookapp.github.io/prompts/the-frog-eyeball-gulp/)
