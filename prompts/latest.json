@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Basalt Oculus Threshold",
+  "slug": "the-basalt-oculus-threshold",
+  "url": "https://promptbookapp.github.io/prompts/the-basalt-oculus-threshold/",
+  "category": "Architecture & Interiors",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797505411394-the-basalt-oculus-threshold.jpg",
+  "date": "2026-12-17"
+ },
+ {
+  "title": "The Glassblower's Final Breath",
+  "slug": "the-glassblower-s-final-breath",
+  "url": "https://promptbookapp.github.io/prompts/the-glassblower-s-final-breath/",
+  "category": "Emotional Stories",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797498126057-the-glassblower-s-final-breath.jpg",
+  "date": "2026-12-17"
+ },
+ {
+  "title": "The Matchbox Bookbinder",
+  "slug": "the-matchbox-bookbinder",
+  "url": "https://promptbookapp.github.io/prompts/the-matchbox-bookbinder/",
+  "category": "Miniature & 3D",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797495956386-the-matchbox-bookbinder.jpg",
+  "date": "2026-12-17"
+ },
+ {
   "title": "The Bronze Charioteer of Delphi",
   "slug": "the-bronze-charioteer-of-delphi-2",
   "url": "https://promptbookapp.github.io/prompts/the-bronze-charioteer-of-delphi-2/",
@@ -69,30 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-diamond-olive-splash/",
   "category": "Eccentric Luxury Skits",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797419022761-the-diamond-olive-splash.jpg",
-  "date": "2026-12-16"
- },
- {
-  "title": "The Frosted Persimmon Forager",
-  "slug": "the-frosted-persimmon-forager",
-  "url": "https://promptbookapp.github.io/prompts/the-frosted-persimmon-forager/",
-  "category": "Animal Content",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797411696688-the-frosted-persimmon-forager.jpg",
-  "date": "2026-12-16"
- },
- {
-  "title": "The Jovian Aerostat Tether",
-  "slug": "the-jovian-aerostat-tether",
-  "url": "https://promptbookapp.github.io/prompts/the-jovian-aerostat-tether/",
-  "category": "Space & Astronomy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797404460637-the-jovian-aerostat-tether.jpg",
-  "date": "2026-12-16"
- },
- {
-  "title": "The Obsidian Sled Stride",
-  "slug": "the-obsidian-sled-stride",
-  "url": "https://promptbookapp.github.io/prompts/the-obsidian-sled-stride/",
-  "category": "Prince Yellow",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797397265421-the-obsidian-sled-stride.jpg",
   "date": "2026-12-16"
  }
 ]

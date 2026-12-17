@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Basalt Oculus Threshold](https://promptbookapp.github.io/prompts/the-basalt-oculus-threshold/)
+- [The Glassblower's Final Breath](https://promptbookapp.github.io/prompts/the-glassblower-s-final-breath/)
+- [The Matchbox Bookbinder](https://promptbookapp.github.io/prompts/the-matchbox-bookbinder/)
 - [The Bronze Charioteer of Delphi](https://promptbookapp.github.io/prompts/the-bronze-charioteer-of-delphi-2/)
 - [The Dune Sandboard Arc](https://promptbookapp.github.io/prompts/the-dune-sandboard-arc/)
 - [The Obsidian Core Calibrator](https://promptbookapp.github.io/prompts/the-obsidian-core-calibrator/)
@@ -57,6 +60,3 @@
 - [The Solar Sail Rigger](https://promptbookapp.github.io/prompts/the-solar-sail-rigger/)
 - [The Tarmac Caviar Spoon](https://promptbookapp.github.io/prompts/the-tarmac-caviar-spoon/)
 - [The Steppe Nomad Kilim Weaver](https://promptbookapp.github.io/prompts/the-steppe-nomad-kilim-weaver/)
-- [The Patagonian Gravel Sprint](https://promptbookapp.github.io/prompts/the-patagonian-gravel-sprint/)
-- [The Sunken Travertine Bathhouse](https://promptbookapp.github.io/prompts/the-sunken-travertine-bathhouse/)
-- [The Rooftop Botanist's Morning](https://promptbookapp.github.io/prompts/the-rooftop-botanist-s-morning/)
