@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Spirit Lantern Weaver](https://promptbookapp.github.io/prompts/the-spirit-lantern-weaver/)
+- [The Lanzhou Lamian Flour Snap](https://promptbookapp.github.io/prompts/the-lanzhou-lamian-flour-snap/)
+- [The Silver Nitrate Restorer](https://promptbookapp.github.io/prompts/the-silver-nitrate-restorer/)
 - [The Neutron Spoon Drop](https://promptbookapp.github.io/prompts/the-neutron-spoon-drop/)
 - [The Fiber-Optic Orchid Graft](https://promptbookapp.github.io/prompts/the-fiber-optic-orchid-graft/)
 - [The Diamond Olive Splash](https://promptbookapp.github.io/prompts/the-diamond-olive-splash/)
@@ -57,6 +60,3 @@
 - [The Crestline Sandboard Slice](https://promptbookapp.github.io/prompts/the-crestline-sandboard-slice/)
 - [The Aztec Feather Mosaicist](https://promptbookapp.github.io/prompts/the-aztec-feather-mosaicist/)
 - [The Lighthouse Keeper's Letter](https://promptbookapp.github.io/prompts/the-lighthouse-keeper-s-letter/)
-- [The Chambered Nautilus Drift](https://promptbookapp.github.io/prompts/the-chambered-nautilus-drift/)
-- [The Fibre-Optic Bonsai Pruner](https://promptbookapp.github.io/prompts/the-fibre-optic-bonsai-pruner/)
-- [The 1940s Darkroom Printmaker](https://promptbookapp.github.io/prompts/the-1940s-darkroom-printmaker/)

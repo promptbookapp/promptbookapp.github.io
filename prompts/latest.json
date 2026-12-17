@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Spirit Lantern Weaver",
+  "slug": "the-spirit-lantern-weaver",
+  "url": "https://promptbookapp.github.io/prompts/the-spirit-lantern-weaver/",
+  "category": "Anime",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1797459385897-q4bd.jpg",
+  "date": "2026-12-17"
+ },
+ {
+  "title": "The Lanzhou Lamian Flour Snap",
+  "slug": "the-lanzhou-lamian-flour-snap",
+  "url": "https://promptbookapp.github.io/prompts/the-lanzhou-lamian-flour-snap/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797454828309-the-lanzhou-lamian-flour-snap.jpg",
+  "date": "2026-12-16"
+ },
+ {
+  "title": "The Silver Nitrate Restorer",
+  "slug": "the-silver-nitrate-restorer",
+  "url": "https://promptbookapp.github.io/prompts/the-silver-nitrate-restorer/",
+  "category": "Horror & Dark",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797447695042-the-silver-nitrate-restorer.jpg",
+  "date": "2026-12-16"
+ },
+ {
   "title": "The Neutron Spoon Drop",
   "slug": "the-neutron-spoon-drop",
   "url": "https://promptbookapp.github.io/prompts/the-neutron-spoon-drop/",
@@ -69,30 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-sub-level-synapse-welder/",
   "category": "Cyberpunk",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797375779322-the-sub-level-synapse-welder.jpg",
-  "date": "2026-12-15"
- },
- {
-  "title": "The Master Calligrapher's Inkwell",
-  "slug": "the-master-calligrapher-s-inkwell",
-  "url": "https://promptbookapp.github.io/prompts/the-master-calligrapher-s-inkwell/",
-  "category": "Islamic Art",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797368490400-the-master-calligrapher-s-inkwell.jpg",
-  "date": "2026-12-15"
- },
- {
-  "title": "The Rammed-Earth Pivot",
-  "slug": "the-rammed-earth-pivot",
-  "url": "https://promptbookapp.github.io/prompts/the-rammed-earth-pivot/",
-  "category": "Architecture & Interiors",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797361333927-the-rammed-earth-pivot.jpg",
-  "date": "2026-12-15"
- },
- {
-  "title": "The Wax Sculptor's Penance",
-  "slug": "the-wax-sculptor-s-penance",
-  "url": "https://promptbookapp.github.io/prompts/the-wax-sculptor-s-penance/",
-  "category": "Horror & Dark",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797354067539-the-wax-sculptor-s-penance.jpg",
   "date": "2026-12-15"
  }
 ]
