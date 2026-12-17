@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Mirrored Travertine Glide](https://promptbookapp.github.io/prompts/the-mirrored-travertine-glide/)
+- [The Porcelain Nautilus Navigator](https://promptbookapp.github.io/prompts/the-porcelain-nautilus-navigator/)
+- [The Lapis Gyroscope Weave](https://promptbookapp.github.io/prompts/the-lapis-gyroscope-weave/)
 - [The Basalt Oculus Threshold](https://promptbookapp.github.io/prompts/the-basalt-oculus-threshold/)
 - [The Glassblower's Final Breath](https://promptbookapp.github.io/prompts/the-glassblower-s-final-breath/)
 - [The Matchbox Bookbinder](https://promptbookapp.github.io/prompts/the-matchbox-bookbinder/)
@@ -57,6 +60,3 @@
 - [The Alfama Chestnut Roaster](https://promptbookapp.github.io/prompts/the-alfama-chestnut-roaster/)
 - [The Ninja Hamster Flour Flop](https://promptbookapp.github.io/prompts/the-ninja-hamster-flour-flop/)
 - [The Cloud Weight Cracker](https://promptbookapp.github.io/prompts/the-cloud-weight-cracker/)
-- [The Solar Sail Rigger](https://promptbookapp.github.io/prompts/the-solar-sail-rigger/)
-- [The Tarmac Caviar Spoon](https://promptbookapp.github.io/prompts/the-tarmac-caviar-spoon/)
-- [The Steppe Nomad Kilim Weaver](https://promptbookapp.github.io/prompts/the-steppe-nomad-kilim-weaver/)
