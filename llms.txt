@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Bronze Charioteer of Delphi](https://promptbookapp.github.io/prompts/the-bronze-charioteer-of-delphi-2/)
+- [The Dune Sandboard Arc](https://promptbookapp.github.io/prompts/the-dune-sandboard-arc/)
+- [The Obsidian Core Calibrator](https://promptbookapp.github.io/prompts/the-obsidian-core-calibrator/)
 - [The Spirit Lantern Weaver](https://promptbookapp.github.io/prompts/the-spirit-lantern-weaver/)
 - [The Lanzhou Lamian Flour Snap](https://promptbookapp.github.io/prompts/the-lanzhou-lamian-flour-snap/)
 - [The Silver Nitrate Restorer](https://promptbookapp.github.io/prompts/the-silver-nitrate-restorer/)
@@ -57,6 +60,3 @@
 - [The Patagonian Gravel Sprint](https://promptbookapp.github.io/prompts/the-patagonian-gravel-sprint/)
 - [The Sunken Travertine Bathhouse](https://promptbookapp.github.io/prompts/the-sunken-travertine-bathhouse/)
 - [The Rooftop Botanist's Morning](https://promptbookapp.github.io/prompts/the-rooftop-botanist-s-morning/)
-- [The Crestline Sandboard Slice](https://promptbookapp.github.io/prompts/the-crestline-sandboard-slice/)
-- [The Aztec Feather Mosaicist](https://promptbookapp.github.io/prompts/the-aztec-feather-mosaicist/)
-- [The Lighthouse Keeper's Letter](https://promptbookapp.github.io/prompts/the-lighthouse-keeper-s-letter/)

@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Bronze Charioteer of Delphi",
+  "slug": "the-bronze-charioteer-of-delphi-2",
+  "url": "https://promptbookapp.github.io/prompts/the-bronze-charioteer-of-delphi-2/",
+  "category": "Mythology & History",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797483664142-the-bronze-charioteer-of-delphi.jpg",
+  "date": "2026-12-17"
+ },
+ {
+  "title": "The Dune Sandboard Arc",
+  "slug": "the-dune-sandboard-arc",
+  "url": "https://promptbookapp.github.io/prompts/the-dune-sandboard-arc/",
+  "category": "Sports & Action",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797476669926-the-dune-sandboard-arc.jpg",
+  "date": "2026-12-17"
+ },
+ {
+  "title": "The Obsidian Core Calibrator",
+  "slug": "the-obsidian-core-calibrator",
+  "url": "https://promptbookapp.github.io/prompts/the-obsidian-core-calibrator/",
+  "category": "Sci-Fi & Fantasy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797469362071-the-obsidian-core-calibrator.jpg",
+  "date": "2026-12-17"
+ },
+ {
   "title": "The Spirit Lantern Weaver",
   "slug": "the-spirit-lantern-weaver",
   "url": "https://promptbookapp.github.io/prompts/the-spirit-lantern-weaver/",
@@ -70,29 +94,5 @@
   "category": "Prince Yellow",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797397265421-the-obsidian-sled-stride.jpg",
   "date": "2026-12-16"
- },
- {
-  "title": "The Amber Darkroom Agitation",
-  "slug": "the-amber-darkroom-agitation",
-  "url": "https://promptbookapp.github.io/prompts/the-amber-darkroom-agitation/",
-  "category": "Retro & Vintage",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797390319094-the-amber-darkroom-agitation.jpg",
-  "date": "2026-12-16"
- },
- {
-  "title": "The Overweight Pigeon Bakery Heist",
-  "slug": "the-overweight-pigeon-bakery-heist",
-  "url": "https://promptbookapp.github.io/prompts/the-overweight-pigeon-bakery-heist/",
-  "category": "Funny Animation",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797382943850-the-overweight-pigeon-bakery-heist.jpg",
-  "date": "2026-12-16"
- },
- {
-  "title": "The Sub-Level Synapse Welder",
-  "slug": "the-sub-level-synapse-welder",
-  "url": "https://promptbookapp.github.io/prompts/the-sub-level-synapse-welder/",
-  "category": "Cyberpunk",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797375779322-the-sub-level-synapse-welder.jpg",
-  "date": "2026-12-15"
  }
 ]
