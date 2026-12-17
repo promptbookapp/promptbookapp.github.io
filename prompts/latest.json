@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Chefchaouen Cobalt Wash",
+  "slug": "the-chefchaouen-cobalt-wash",
+  "url": "https://promptbookapp.github.io/prompts/the-chefchaouen-cobalt-wash/",
+  "category": "Travel & Cities",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797548601047-the-chefchaouen-cobalt-wash.jpg",
+  "date": "2026-12-17"
+ },
+ {
+  "title": "The Steppe Frontier Archery",
+  "slug": "the-steppe-frontier-archery",
+  "url": "https://promptbookapp.github.io/prompts/the-steppe-frontier-archery/",
+  "category": "Islamic Art",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797541282173-the-steppe-frontier-archery.jpg",
+  "date": "2026-12-17"
+ },
+ {
+  "title": "The Alfama Cobblestone Curve",
+  "slug": "the-alfama-cobblestone-curve",
+  "url": "https://promptbookapp.github.io/prompts/the-alfama-cobblestone-curve/",
+  "category": "Travel & Cities",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797534117688-the-alfama-cobblestone-curve.jpg",
+  "date": "2026-12-17"
+ },
+ {
   "title": "The Mirrored Travertine Glide",
   "slug": "the-mirrored-travertine-glide",
   "url": "https://promptbookapp.github.io/prompts/the-mirrored-travertine-glide/",
@@ -70,29 +94,5 @@
   "category": "Sci-Fi & Fantasy",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797469362071-the-obsidian-core-calibrator.jpg",
   "date": "2026-12-17"
- },
- {
-  "title": "The Spirit Lantern Weaver",
-  "slug": "the-spirit-lantern-weaver",
-  "url": "https://promptbookapp.github.io/prompts/the-spirit-lantern-weaver/",
-  "category": "Anime",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/up-1797459385897-q4bd.jpg",
-  "date": "2026-12-17"
- },
- {
-  "title": "The Lanzhou Lamian Flour Snap",
-  "slug": "the-lanzhou-lamian-flour-snap",
-  "url": "https://promptbookapp.github.io/prompts/the-lanzhou-lamian-flour-snap/",
-  "category": "Cooking & Recipes",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797454828309-the-lanzhou-lamian-flour-snap.jpg",
-  "date": "2026-12-16"
- },
- {
-  "title": "The Silver Nitrate Restorer",
-  "slug": "the-silver-nitrate-restorer",
-  "url": "https://promptbookapp.github.io/prompts/the-silver-nitrate-restorer/",
-  "category": "Horror & Dark",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797447695042-the-silver-nitrate-restorer.jpg",
-  "date": "2026-12-16"
  }
 ]
