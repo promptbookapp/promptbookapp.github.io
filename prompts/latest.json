@@ -1,5 +1,37 @@
 [
  {
+  "title": "The Emerald Caviar Vault Plunge",
+  "slug": "the-emerald-caviar-vault-plunge",
+  "url": "https://promptbookapp.github.io/prompts/the-emerald-caviar-vault-plunge/",
+  "category": "Eccentric Luxury Skits",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797570094721-the-emerald-caviar-vault-plunge.jpg",
+  "date": "2026-12-18"
+ },
+ {
+  "title": "The Neon Ramen Alchemist",
+  "slug": "the-neon-ramen-alchemist",
+  "url": "https://promptbookapp.github.io/prompts/the-neon-ramen-alchemist/",
+  "category": "Cyberpunk",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797562863972-the-neon-ramen-alchemist.jpg",
+  "date": "2026-12-18"
+ },
+ {
+  "title": "The Tardigrade Survival Factor",
+  "slug": "the-tardigrade-survival-factor",
+  "url": "https://promptbookapp.github.io/prompts/the-tardigrade-survival-factor/",
+  "category": "Stickman Facts",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797561800766-the-tardigrade-survival-factor.jpg",
+  "date": "2026-12-18"
+ },
+ {
+  "title": "The Galata Brass Astrolabe",
+  "slug": "the-galata-brass-astrolabe",
+  "url": "https://promptbookapp.github.io/prompts/the-galata-brass-astrolabe/",
+  "category": "Islamic Art",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797555734378-the-galata-brass-astrolabe.jpg",
+  "date": "2026-12-18"
+ },
+ {
   "title": "The Chefchaouen Cobalt Wash",
   "slug": "the-chefchaouen-cobalt-wash",
   "url": "https://promptbookapp.github.io/prompts/the-chefchaouen-cobalt-wash/",
@@ -61,38 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-glassblower-s-final-breath/",
   "category": "Emotional Stories",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797498126057-the-glassblower-s-final-breath.jpg",
-  "date": "2026-12-17"
- },
- {
-  "title": "The Matchbox Bookbinder",
-  "slug": "the-matchbox-bookbinder",
-  "url": "https://promptbookapp.github.io/prompts/the-matchbox-bookbinder/",
-  "category": "Miniature & 3D",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797495956386-the-matchbox-bookbinder.jpg",
-  "date": "2026-12-17"
- },
- {
-  "title": "The Bronze Charioteer of Delphi",
-  "slug": "the-bronze-charioteer-of-delphi-2",
-  "url": "https://promptbookapp.github.io/prompts/the-bronze-charioteer-of-delphi-2/",
-  "category": "Mythology & History",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797483664142-the-bronze-charioteer-of-delphi.jpg",
-  "date": "2026-12-17"
- },
- {
-  "title": "The Dune Sandboard Arc",
-  "slug": "the-dune-sandboard-arc",
-  "url": "https://promptbookapp.github.io/prompts/the-dune-sandboard-arc/",
-  "category": "Sports & Action",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797476669926-the-dune-sandboard-arc.jpg",
-  "date": "2026-12-17"
- },
- {
-  "title": "The Obsidian Core Calibrator",
-  "slug": "the-obsidian-core-calibrator",
-  "url": "https://promptbookapp.github.io/prompts/the-obsidian-core-calibrator/",
-  "category": "Sci-Fi & Fantasy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797469362071-the-obsidian-core-calibrator.jpg",
   "date": "2026-12-17"
  }
 ]

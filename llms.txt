@@ -10,6 +10,10 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Emerald Caviar Vault Plunge](https://promptbookapp.github.io/prompts/the-emerald-caviar-vault-plunge/)
+- [The Neon Ramen Alchemist](https://promptbookapp.github.io/prompts/the-neon-ramen-alchemist/)
+- [The Tardigrade Survival Factor](https://promptbookapp.github.io/prompts/the-tardigrade-survival-factor/)
+- [The Galata Brass Astrolabe](https://promptbookapp.github.io/prompts/the-galata-brass-astrolabe/)
 - [The Chefchaouen Cobalt Wash](https://promptbookapp.github.io/prompts/the-chefchaouen-cobalt-wash/)
 - [The Steppe Frontier Archery](https://promptbookapp.github.io/prompts/the-steppe-frontier-archery/)
 - [The Alfama Cobblestone Curve](https://promptbookapp.github.io/prompts/the-alfama-cobblestone-curve/)
@@ -56,7 +60,3 @@
 - [The Citrus Clockwork Heart](https://promptbookapp.github.io/prompts/the-citrus-clockwork-heart/)
 - [The Celestial Tension Peel](https://promptbookapp.github.io/prompts/the-celestial-tension-peel/)
 - [The Kelp Forest Anvil](https://promptbookapp.github.io/prompts/the-kelp-forest-anvil/)
-- [The Gyroscopic Vault Archivist](https://promptbookapp.github.io/prompts/the-gyroscopic-vault-archivist/)
-- [The Royal Bullion Claw](https://promptbookapp.github.io/prompts/the-royal-bullion-claw/)
-- [The Root Cellar Marionette](https://promptbookapp.github.io/prompts/the-root-cellar-marionette/)
-- [The Artisan Sourdough Steam Break](https://promptbookapp.github.io/prompts/the-artisan-sourdough-steam-break/)
