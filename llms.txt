@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Peacock Mantis Strike](https://promptbookapp.github.io/prompts/the-peacock-mantis-strike/)
+- [The Bioluminescent Spore Gatherer](https://promptbookapp.github.io/prompts/the-bioluminescent-spore-gatherer/)
+- [The Reel-to-Reel Tape Splicer](https://promptbookapp.github.io/prompts/the-reel-to-reel-tape-splicer/)
 - [The Cardboard Tube Operative](https://promptbookapp.github.io/prompts/the-cardboard-tube-operative/)
 - [The Golden Rollercoaster Dip](https://promptbookapp.github.io/prompts/the-golden-rollercoaster-dip/)
 - [The Emerald Alpine Ascent](https://promptbookapp.github.io/prompts/the-emerald-alpine-ascent/)
@@ -57,6 +60,3 @@
 - [The Bootie Pug Slide](https://promptbookapp.github.io/prompts/the-bootie-pug-slide/)
 - [The Bosphorus Simit Commute](https://promptbookapp.github.io/prompts/the-bosphorus-simit-commute/)
 - [The Limestone Ceiling Dyno](https://promptbookapp.github.io/prompts/the-limestone-ceiling-dyno/)
-- [The Enceladus Cryovolcano Probe](https://promptbookapp.github.io/prompts/the-enceladus-cryovolcano-probe/)
-- [The Alpine Raclette Scrape](https://promptbookapp.github.io/prompts/the-alpine-raclette-scrape/)
-- [The Bioluminescent Spore Siphon](https://promptbookapp.github.io/prompts/the-bioluminescent-spore-siphon/)

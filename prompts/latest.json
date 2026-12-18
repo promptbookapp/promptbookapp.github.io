@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Peacock Mantis Strike",
+  "slug": "the-peacock-mantis-strike",
+  "url": "https://promptbookapp.github.io/prompts/the-peacock-mantis-strike/",
+  "category": "Underwater World",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797613584608-the-peacock-mantis-strike.jpg",
+  "date": "2026-12-18"
+ },
+ {
+  "title": "The Bioluminescent Spore Gatherer",
+  "slug": "the-bioluminescent-spore-gatherer",
+  "url": "https://promptbookapp.github.io/prompts/the-bioluminescent-spore-gatherer/",
+  "category": "Sci-Fi & Fantasy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797606229651-the-bioluminescent-spore-gatherer.jpg",
+  "date": "2026-12-18"
+ },
+ {
+  "title": "The Reel-to-Reel Tape Splicer",
+  "slug": "the-reel-to-reel-tape-splicer",
+  "url": "https://promptbookapp.github.io/prompts/the-reel-to-reel-tape-splicer/",
+  "category": "Retro & Vintage",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797599068191-the-reel-to-reel-tape-splicer.jpg",
+  "date": "2026-12-18"
+ },
+ {
   "title": "The Cardboard Tube Operative",
   "slug": "the-cardboard-tube-operative",
   "url": "https://promptbookapp.github.io/prompts/the-cardboard-tube-operative/",
@@ -69,30 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-steppe-frontier-archery/",
   "category": "Islamic Art",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797541282173-the-steppe-frontier-archery.jpg",
-  "date": "2026-12-17"
- },
- {
-  "title": "The Alfama Cobblestone Curve",
-  "slug": "the-alfama-cobblestone-curve",
-  "url": "https://promptbookapp.github.io/prompts/the-alfama-cobblestone-curve/",
-  "category": "Travel & Cities",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797534117688-the-alfama-cobblestone-curve.jpg",
-  "date": "2026-12-17"
- },
- {
-  "title": "The Mirrored Travertine Glide",
-  "slug": "the-mirrored-travertine-glide",
-  "url": "https://promptbookapp.github.io/prompts/the-mirrored-travertine-glide/",
-  "category": "Luxury Car",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797527008982-the-mirrored-travertine-glide.jpg",
-  "date": "2026-12-17"
- },
- {
-  "title": "The Porcelain Nautilus Navigator",
-  "slug": "the-porcelain-nautilus-navigator",
-  "url": "https://promptbookapp.github.io/prompts/the-porcelain-nautilus-navigator/",
-  "category": "Underwater World",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797519928879-the-porcelain-nautilus-navigator.jpg",
   "date": "2026-12-17"
  }
 ]
