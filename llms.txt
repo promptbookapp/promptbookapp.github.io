@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Sumerian Cuneiform Scribe](https://promptbookapp.github.io/prompts/the-sumerian-cuneiform-scribe/)
+- [The Forgotten Greenhouse Key](https://promptbookapp.github.io/prompts/the-forgotten-greenhouse-key/)
+- [The Shackleton Permafrost Core](https://promptbookapp.github.io/prompts/the-shackleton-permafrost-core/)
 - [The Peacock Mantis Strike](https://promptbookapp.github.io/prompts/the-peacock-mantis-strike/)
 - [The Bioluminescent Spore Gatherer](https://promptbookapp.github.io/prompts/the-bioluminescent-spore-gatherer/)
 - [The Reel-to-Reel Tape Splicer](https://promptbookapp.github.io/prompts/the-reel-to-reel-tape-splicer/)
@@ -57,6 +60,3 @@
 - [The Flamboyant Cuttlefish Stroll](https://promptbookapp.github.io/prompts/the-flamboyant-cuttlefish-stroll/)
 - [The Champagne Monocoque Awakening](https://promptbookapp.github.io/prompts/the-champagne-monocoque-awakening/)
 - [The Gilded Helium Lift](https://promptbookapp.github.io/prompts/the-gilded-helium-lift/)
-- [The Bootie Pug Slide](https://promptbookapp.github.io/prompts/the-bootie-pug-slide/)
-- [The Bosphorus Simit Commute](https://promptbookapp.github.io/prompts/the-bosphorus-simit-commute/)
-- [The Limestone Ceiling Dyno](https://promptbookapp.github.io/prompts/the-limestone-ceiling-dyno/)

@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Sumerian Cuneiform Scribe",
+  "slug": "the-sumerian-cuneiform-scribe",
+  "url": "https://promptbookapp.github.io/prompts/the-sumerian-cuneiform-scribe/",
+  "category": "Mythology & History",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797634890955-the-sumerian-cuneiform-scribe.jpg",
+  "date": "2026-12-18"
+ },
+ {
+  "title": "The Forgotten Greenhouse Key",
+  "slug": "the-forgotten-greenhouse-key",
+  "url": "https://promptbookapp.github.io/prompts/the-forgotten-greenhouse-key/",
+  "category": "Emotional Stories",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797627725491-the-forgotten-greenhouse-key.jpg",
+  "date": "2026-12-18"
+ },
+ {
+  "title": "The Shackleton Permafrost Core",
+  "slug": "the-shackleton-permafrost-core",
+  "url": "https://promptbookapp.github.io/prompts/the-shackleton-permafrost-core/",
+  "category": "Space & Astronomy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797620895541-the-shackleton-permafrost-core.jpg",
+  "date": "2026-12-18"
+ },
+ {
   "title": "The Peacock Mantis Strike",
   "slug": "the-peacock-mantis-strike",
   "url": "https://promptbookapp.github.io/prompts/the-peacock-mantis-strike/",
@@ -70,29 +94,5 @@
   "category": "Stickman Facts",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797561800766-the-tardigrade-survival-factor.jpg",
   "date": "2026-12-18"
- },
- {
-  "title": "The Galata Brass Astrolabe",
-  "slug": "the-galata-brass-astrolabe",
-  "url": "https://promptbookapp.github.io/prompts/the-galata-brass-astrolabe/",
-  "category": "Islamic Art",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797555734378-the-galata-brass-astrolabe.jpg",
-  "date": "2026-12-18"
- },
- {
-  "title": "The Chefchaouen Cobalt Wash",
-  "slug": "the-chefchaouen-cobalt-wash",
-  "url": "https://promptbookapp.github.io/prompts/the-chefchaouen-cobalt-wash/",
-  "category": "Travel & Cities",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797548601047-the-chefchaouen-cobalt-wash.jpg",
-  "date": "2026-12-17"
- },
- {
-  "title": "The Steppe Frontier Archery",
-  "slug": "the-steppe-frontier-archery",
-  "url": "https://promptbookapp.github.io/prompts/the-steppe-frontier-archery/",
-  "category": "Islamic Art",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797541282173-the-steppe-frontier-archery.jpg",
-  "date": "2026-12-17"
  }
 ]
