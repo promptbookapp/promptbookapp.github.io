@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Cardboard Tube Operative",
+  "slug": "the-cardboard-tube-operative",
+  "url": "https://promptbookapp.github.io/prompts/the-cardboard-tube-operative/",
+  "category": "Funny Animation",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797591685695-the-cardboard-tube-operative.jpg",
+  "date": "2026-12-18"
+ },
+ {
+  "title": "The Golden Rollercoaster Dip",
+  "slug": "the-golden-rollercoaster-dip",
+  "url": "https://promptbookapp.github.io/prompts/the-golden-rollercoaster-dip/",
+  "category": "Prince Yellow",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797584852150-the-golden-rollercoaster-dip.jpg",
+  "date": "2026-12-18"
+ },
+ {
+  "title": "The Emerald Alpine Ascent",
+  "slug": "the-emerald-alpine-ascent",
+  "url": "https://promptbookapp.github.io/prompts/the-emerald-alpine-ascent/",
+  "category": "Luxury Car",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797577277678-the-emerald-alpine-ascent.jpg",
+  "date": "2026-12-18"
+ },
+ {
   "title": "The Emerald Caviar Vault Plunge",
   "slug": "the-emerald-caviar-vault-plunge",
   "url": "https://promptbookapp.github.io/prompts/the-emerald-caviar-vault-plunge/",
@@ -69,30 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-porcelain-nautilus-navigator/",
   "category": "Underwater World",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797519928879-the-porcelain-nautilus-navigator.jpg",
-  "date": "2026-12-17"
- },
- {
-  "title": "The Lapis Gyroscope Weave",
-  "slug": "the-lapis-gyroscope-weave",
-  "url": "https://promptbookapp.github.io/prompts/the-lapis-gyroscope-weave/",
-  "category": "Abstract & Surreal",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797512608821-the-lapis-gyroscope-weave.jpg",
-  "date": "2026-12-17"
- },
- {
-  "title": "The Basalt Oculus Threshold",
-  "slug": "the-basalt-oculus-threshold",
-  "url": "https://promptbookapp.github.io/prompts/the-basalt-oculus-threshold/",
-  "category": "Architecture & Interiors",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797505411394-the-basalt-oculus-threshold.jpg",
-  "date": "2026-12-17"
- },
- {
-  "title": "The Glassblower's Final Breath",
-  "slug": "the-glassblower-s-final-breath",
-  "url": "https://promptbookapp.github.io/prompts/the-glassblower-s-final-breath/",
-  "category": "Emotional Stories",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797498126057-the-glassblower-s-final-breath.jpg",
   "date": "2026-12-17"
  }
 ]
