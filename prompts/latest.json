@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Glazed Windchime Tuner",
+  "slug": "the-glazed-windchime-tuner",
+  "url": "https://promptbookapp.github.io/prompts/the-glazed-windchime-tuner/",
+  "category": "Anime",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797678144185-the-glazed-windchime-tuner.jpg",
+  "date": "2026-12-19"
+ },
+ {
+  "title": "The Wax Museum Thaw",
+  "slug": "the-wax-museum-thaw",
+  "url": "https://promptbookapp.github.io/prompts/the-wax-museum-thaw/",
+  "category": "Horror & Dark",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797670906096-the-wax-museum-thaw.jpg",
+  "date": "2026-12-19"
+ },
+ {
+  "title": "The Gallium Chrysalis Unfurl",
+  "slug": "the-gallium-chrysalis-unfurl",
+  "url": "https://promptbookapp.github.io/prompts/the-gallium-chrysalis-unfurl/",
+  "category": "Abstract & Surreal",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797663694698-the-gallium-chrysalis-unfurl.jpg",
+  "date": "2026-12-19"
+ },
+ {
   "title": "The Salted Caramel Mille-Feuille Cascade",
   "slug": "the-salted-caramel-mille-feuille-cascade",
   "url": "https://promptbookapp.github.io/prompts/the-salted-caramel-mille-feuille-cascade/",
@@ -69,30 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-bioluminescent-spore-gatherer/",
   "category": "Sci-Fi & Fantasy",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797606229651-the-bioluminescent-spore-gatherer.jpg",
-  "date": "2026-12-18"
- },
- {
-  "title": "The Reel-to-Reel Tape Splicer",
-  "slug": "the-reel-to-reel-tape-splicer",
-  "url": "https://promptbookapp.github.io/prompts/the-reel-to-reel-tape-splicer/",
-  "category": "Retro & Vintage",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797599068191-the-reel-to-reel-tape-splicer.jpg",
-  "date": "2026-12-18"
- },
- {
-  "title": "The Cardboard Tube Operative",
-  "slug": "the-cardboard-tube-operative",
-  "url": "https://promptbookapp.github.io/prompts/the-cardboard-tube-operative/",
-  "category": "Funny Animation",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797591685695-the-cardboard-tube-operative.jpg",
-  "date": "2026-12-18"
- },
- {
-  "title": "The Golden Rollercoaster Dip",
-  "slug": "the-golden-rollercoaster-dip",
-  "url": "https://promptbookapp.github.io/prompts/the-golden-rollercoaster-dip/",
-  "category": "Prince Yellow",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797584852150-the-golden-rollercoaster-dip.jpg",
   "date": "2026-12-18"
  }
 ]
