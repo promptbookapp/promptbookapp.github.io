@@ -1,5 +1,37 @@
 [
  {
+  "title": "The Salted Caramel Mille-Feuille Cascade",
+  "slug": "the-salted-caramel-mille-feuille-cascade",
+  "url": "https://promptbookapp.github.io/prompts/the-salted-caramel-mille-feuille-cascade/",
+  "category": "Product & Food",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797656540046-the-salted-caramel-mille-feuille-cascade.jpg",
+  "date": "2026-12-19"
+ },
+ {
+  "title": "The Harvest Mouse Blossom Ascent",
+  "slug": "the-harvest-mouse-blossom-ascent",
+  "url": "https://promptbookapp.github.io/prompts/the-harvest-mouse-blossom-ascent/",
+  "category": "Animal Content",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797656345412-the-harvest-mouse-blossom-ascent.jpg",
+  "date": "2026-12-19"
+ },
+ {
+  "title": "The Honey Onyx Partition",
+  "slug": "the-honey-onyx-partition",
+  "url": "https://promptbookapp.github.io/prompts/the-honey-onyx-partition/",
+  "category": "Architecture & Interiors",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797649364125-the-honey-onyx-partition.jpg",
+  "date": "2026-12-19"
+ },
+ {
+  "title": "The Saffron Paella Frizzle",
+  "slug": "the-saffron-paella-frizzle",
+  "url": "https://promptbookapp.github.io/prompts/the-saffron-paella-frizzle/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797642063317-the-saffron-paella-frizzle.jpg",
+  "date": "2026-12-19"
+ },
+ {
   "title": "The Sumerian Cuneiform Scribe",
   "slug": "the-sumerian-cuneiform-scribe",
   "url": "https://promptbookapp.github.io/prompts/the-sumerian-cuneiform-scribe/",
@@ -61,38 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-golden-rollercoaster-dip/",
   "category": "Prince Yellow",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797584852150-the-golden-rollercoaster-dip.jpg",
-  "date": "2026-12-18"
- },
- {
-  "title": "The Emerald Alpine Ascent",
-  "slug": "the-emerald-alpine-ascent",
-  "url": "https://promptbookapp.github.io/prompts/the-emerald-alpine-ascent/",
-  "category": "Luxury Car",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797577277678-the-emerald-alpine-ascent.jpg",
-  "date": "2026-12-18"
- },
- {
-  "title": "The Emerald Caviar Vault Plunge",
-  "slug": "the-emerald-caviar-vault-plunge",
-  "url": "https://promptbookapp.github.io/prompts/the-emerald-caviar-vault-plunge/",
-  "category": "Eccentric Luxury Skits",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797570094721-the-emerald-caviar-vault-plunge.jpg",
-  "date": "2026-12-18"
- },
- {
-  "title": "The Neon Ramen Alchemist",
-  "slug": "the-neon-ramen-alchemist",
-  "url": "https://promptbookapp.github.io/prompts/the-neon-ramen-alchemist/",
-  "category": "Cyberpunk",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797562863972-the-neon-ramen-alchemist.jpg",
-  "date": "2026-12-18"
- },
- {
-  "title": "The Tardigrade Survival Factor",
-  "slug": "the-tardigrade-survival-factor",
-  "url": "https://promptbookapp.github.io/prompts/the-tardigrade-survival-factor/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797561800766-the-tardigrade-survival-factor.jpg",
   "date": "2026-12-18"
  }
 ]

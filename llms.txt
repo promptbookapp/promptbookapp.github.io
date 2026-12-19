@@ -10,6 +10,10 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Salted Caramel Mille-Feuille Cascade](https://promptbookapp.github.io/prompts/the-salted-caramel-mille-feuille-cascade/)
+- [The Harvest Mouse Blossom Ascent](https://promptbookapp.github.io/prompts/the-harvest-mouse-blossom-ascent/)
+- [The Honey Onyx Partition](https://promptbookapp.github.io/prompts/the-honey-onyx-partition/)
+- [The Saffron Paella Frizzle](https://promptbookapp.github.io/prompts/the-saffron-paella-frizzle/)
 - [The Sumerian Cuneiform Scribe](https://promptbookapp.github.io/prompts/the-sumerian-cuneiform-scribe/)
 - [The Forgotten Greenhouse Key](https://promptbookapp.github.io/prompts/the-forgotten-greenhouse-key/)
 - [The Shackleton Permafrost Core](https://promptbookapp.github.io/prompts/the-shackleton-permafrost-core/)
@@ -56,7 +60,3 @@
 - [The Bronze Foundry of Hephaestus](https://promptbookapp.github.io/prompts/the-bronze-foundry-of-hephaestus/)
 - [The Starfall Calligrapher](https://promptbookapp.github.io/prompts/the-starfall-calligrapher/)
 - [The Red Carpet Grilled Cheese Reveal](https://promptbookapp.github.io/prompts/the-red-carpet-grilled-cheese-reveal/)
-- [The Harvest Mouse Bramble Feast](https://promptbookapp.github.io/prompts/the-harvest-mouse-bramble-feast/)
-- [The Flamboyant Cuttlefish Stroll](https://promptbookapp.github.io/prompts/the-flamboyant-cuttlefish-stroll/)
-- [The Champagne Monocoque Awakening](https://promptbookapp.github.io/prompts/the-champagne-monocoque-awakening/)
-- [The Gilded Helium Lift](https://promptbookapp.github.io/prompts/the-gilded-helium-lift/)
