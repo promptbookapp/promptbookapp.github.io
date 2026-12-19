@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Smoked Lavender Affogato Pour](https://promptbookapp.github.io/prompts/the-smoked-lavender-affogato-pour/)
+- [The Vacuum Tube Ignition](https://promptbookapp.github.io/prompts/the-vacuum-tube-ignition/)
+- [The Jovian Aerogel Harvester](https://promptbookapp.github.io/prompts/the-jovian-aerogel-harvester/)
 - [The Glacial Meltwater Boof](https://promptbookapp.github.io/prompts/the-glacial-meltwater-boof/)
 - [The Acorn Barrel Cooper](https://promptbookapp.github.io/prompts/the-acorn-barrel-cooper/)
 - [The Glazed Windchime Tuner](https://promptbookapp.github.io/prompts/the-glazed-windchime-tuner/)
@@ -57,6 +60,3 @@
 - [The Overweight Pigeon Bakery Heist](https://promptbookapp.github.io/prompts/the-overweight-pigeon-bakery-heist/)
 - [The Sub-Level Synapse Welder](https://promptbookapp.github.io/prompts/the-sub-level-synapse-welder/)
 - [The Master Calligrapher's Inkwell](https://promptbookapp.github.io/prompts/the-master-calligrapher-s-inkwell/)
-- [The Rammed-Earth Pivot](https://promptbookapp.github.io/prompts/the-rammed-earth-pivot/)
-- [The Wax Sculptor's Penance](https://promptbookapp.github.io/prompts/the-wax-sculptor-s-penance/)
-- [The Music Box Ballerina](https://promptbookapp.github.io/prompts/the-music-box-ballerina/)

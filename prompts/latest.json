@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Smoked Lavender Affogato Pour",
+  "slug": "the-smoked-lavender-affogato-pour",
+  "url": "https://promptbookapp.github.io/prompts/the-smoked-lavender-affogato-pour/",
+  "category": "Product & Food",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797714121361-the-smoked-lavender-affogato-pour.jpg",
+  "date": "2026-12-19"
+ },
+ {
+  "title": "The Vacuum Tube Ignition",
+  "slug": "the-vacuum-tube-ignition",
+  "url": "https://promptbookapp.github.io/prompts/the-vacuum-tube-ignition/",
+  "category": "Retro & Vintage",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797706920953-the-vacuum-tube-ignition.jpg",
+  "date": "2026-12-19"
+ },
+ {
+  "title": "The Jovian Aerogel Harvester",
+  "slug": "the-jovian-aerogel-harvester",
+  "url": "https://promptbookapp.github.io/prompts/the-jovian-aerogel-harvester/",
+  "category": "Space & Astronomy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797699716342-the-jovian-aerogel-harvester.jpg",
+  "date": "2026-12-19"
+ },
+ {
   "title": "The Glacial Meltwater Boof",
   "slug": "the-glacial-meltwater-boof",
   "url": "https://promptbookapp.github.io/prompts/the-glacial-meltwater-boof/",
@@ -70,29 +94,5 @@
   "category": "Cooking & Recipes",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797642063317-the-saffron-paella-frizzle.jpg",
   "date": "2026-12-19"
- },
- {
-  "title": "The Sumerian Cuneiform Scribe",
-  "slug": "the-sumerian-cuneiform-scribe",
-  "url": "https://promptbookapp.github.io/prompts/the-sumerian-cuneiform-scribe/",
-  "category": "Mythology & History",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797634890955-the-sumerian-cuneiform-scribe.jpg",
-  "date": "2026-12-18"
- },
- {
-  "title": "The Forgotten Greenhouse Key",
-  "slug": "the-forgotten-greenhouse-key",
-  "url": "https://promptbookapp.github.io/prompts/the-forgotten-greenhouse-key/",
-  "category": "Emotional Stories",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797627725491-the-forgotten-greenhouse-key.jpg",
-  "date": "2026-12-18"
- },
- {
-  "title": "The Shackleton Permafrost Core",
-  "slug": "the-shackleton-permafrost-core",
-  "url": "https://promptbookapp.github.io/prompts/the-shackleton-permafrost-core/",
-  "category": "Space & Astronomy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797620895541-the-shackleton-permafrost-core.jpg",
-  "date": "2026-12-18"
  }
 ]
