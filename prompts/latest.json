@@ -1,5 +1,21 @@
 [
  {
+  "title": "The Glacial Meltwater Boof",
+  "slug": "the-glacial-meltwater-boof",
+  "url": "https://promptbookapp.github.io/prompts/the-glacial-meltwater-boof/",
+  "category": "Sports & Action",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797692539071-the-glacial-meltwater-boof.jpg",
+  "date": "2026-12-19"
+ },
+ {
+  "title": "The Acorn Barrel Cooper",
+  "slug": "the-acorn-barrel-cooper",
+  "url": "https://promptbookapp.github.io/prompts/the-acorn-barrel-cooper/",
+  "category": "Miniature & 3D",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797685408257-the-acorn-barrel-cooper.jpg",
+  "date": "2026-12-19"
+ },
+ {
   "title": "The Glazed Windchime Tuner",
   "slug": "the-glazed-windchime-tuner",
   "url": "https://promptbookapp.github.io/prompts/the-glazed-windchime-tuner/",
@@ -77,22 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-shackleton-permafrost-core/",
   "category": "Space & Astronomy",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797620895541-the-shackleton-permafrost-core.jpg",
-  "date": "2026-12-18"
- },
- {
-  "title": "The Peacock Mantis Strike",
-  "slug": "the-peacock-mantis-strike",
-  "url": "https://promptbookapp.github.io/prompts/the-peacock-mantis-strike/",
-  "category": "Underwater World",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797613584608-the-peacock-mantis-strike.jpg",
-  "date": "2026-12-18"
- },
- {
-  "title": "The Bioluminescent Spore Gatherer",
-  "slug": "the-bioluminescent-spore-gatherer",
-  "url": "https://promptbookapp.github.io/prompts/the-bioluminescent-spore-gatherer/",
-  "category": "Sci-Fi & Fantasy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797606229651-the-bioluminescent-spore-gatherer.jpg",
   "date": "2026-12-18"
  }
 ]

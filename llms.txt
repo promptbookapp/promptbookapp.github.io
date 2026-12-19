@@ -10,6 +10,8 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Glacial Meltwater Boof](https://promptbookapp.github.io/prompts/the-glacial-meltwater-boof/)
+- [The Acorn Barrel Cooper](https://promptbookapp.github.io/prompts/the-acorn-barrel-cooper/)
 - [The Glazed Windchime Tuner](https://promptbookapp.github.io/prompts/the-glazed-windchime-tuner/)
 - [The Wax Museum Thaw](https://promptbookapp.github.io/prompts/the-wax-museum-thaw/)
 - [The Gallium Chrysalis Unfurl](https://promptbookapp.github.io/prompts/the-gallium-chrysalis-unfurl/)
@@ -58,5 +60,3 @@
 - [The Rammed-Earth Pivot](https://promptbookapp.github.io/prompts/the-rammed-earth-pivot/)
 - [The Wax Sculptor's Penance](https://promptbookapp.github.io/prompts/the-wax-sculptor-s-penance/)
 - [The Music Box Ballerina](https://promptbookapp.github.io/prompts/the-music-box-ballerina/)
-- [The 1950s Soda Jerk Float](https://promptbookapp.github.io/prompts/the-1950s-soda-jerk-float/)
-- [The Deep Sea Glass Sponge](https://promptbookapp.github.io/prompts/the-deep-sea-glass-sponge/)
