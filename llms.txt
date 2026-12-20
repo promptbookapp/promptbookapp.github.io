@@ -10,6 +10,8 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Rammed Earth Pivot Threshold](https://promptbookapp.github.io/prompts/the-rammed-earth-pivot-threshold/)
+- [The Hazelnut Automaton Clockmaker](https://promptbookapp.github.io/prompts/the-hazelnut-automaton-clockmaker/)
 - [The Smoked Lavender Affogato Pour](https://promptbookapp.github.io/prompts/the-smoked-lavender-affogato-pour/)
 - [The Vacuum Tube Ignition](https://promptbookapp.github.io/prompts/the-vacuum-tube-ignition/)
 - [The Jovian Aerogel Harvester](https://promptbookapp.github.io/prompts/the-jovian-aerogel-harvester/)
@@ -58,5 +60,3 @@
 - [The Obsidian Sled Stride](https://promptbookapp.github.io/prompts/the-obsidian-sled-stride/)
 - [The Amber Darkroom Agitation](https://promptbookapp.github.io/prompts/the-amber-darkroom-agitation/)
 - [The Overweight Pigeon Bakery Heist](https://promptbookapp.github.io/prompts/the-overweight-pigeon-bakery-heist/)
-- [The Sub-Level Synapse Welder](https://promptbookapp.github.io/prompts/the-sub-level-synapse-welder/)
-- [The Master Calligrapher's Inkwell](https://promptbookapp.github.io/prompts/the-master-calligrapher-s-inkwell/)
