@@ -10,6 +10,7 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Charred Rosemary Focaccia Dimple](https://promptbookapp.github.io/prompts/the-charred-rosemary-focaccia-dimple/)
 - [The Weaver's Acacia Knot](https://promptbookapp.github.io/prompts/the-weaver-s-acacia-knot/)
 - [The Penthouse Helipad Pigeon Feast](https://promptbookapp.github.io/prompts/the-penthouse-helipad-pigeon-feast/)
 - [The Attic Patchwork Keepsake](https://promptbookapp.github.io/prompts/the-attic-patchwork-keepsake/)
@@ -59,4 +60,3 @@
 - [The Matchbox Bookbinder](https://promptbookapp.github.io/prompts/the-matchbox-bookbinder/)
 - [The Bronze Charioteer of Delphi](https://promptbookapp.github.io/prompts/the-bronze-charioteer-of-delphi-2/)
 - [The Dune Sandboard Arc](https://promptbookapp.github.io/prompts/the-dune-sandboard-arc/)
-- [The Obsidian Core Calibrator](https://promptbookapp.github.io/prompts/the-obsidian-core-calibrator/)

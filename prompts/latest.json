@@ -1,5 +1,13 @@
 [
  {
+  "title": "The Charred Rosemary Focaccia Dimple",
+  "slug": "the-charred-rosemary-focaccia-dimple",
+  "url": "https://promptbookapp.github.io/prompts/the-charred-rosemary-focaccia-dimple/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797800517062-the-charred-rosemary-focaccia-dimple.jpg",
+  "date": "2026-12-20"
+ },
+ {
   "title": "The Weaver's Acacia Knot",
   "slug": "the-weaver-s-acacia-knot",
   "url": "https://promptbookapp.github.io/prompts/the-weaver-s-acacia-knot/",
@@ -86,13 +94,5 @@
   "category": "Underwater World",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797728463475-the-coral-reef-clockmaker.jpg",
   "date": "2026-12-20"
- },
- {
-  "title": "The Rammed Earth Pivot Threshold",
-  "slug": "the-rammed-earth-pivot-threshold",
-  "url": "https://promptbookapp.github.io/prompts/the-rammed-earth-pivot-threshold/",
-  "category": "Architecture & Interiors",
-  "image": "",
-  "date": "2026-12-19"
  }
 ]
