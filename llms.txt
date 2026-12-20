@@ -10,6 +10,10 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Apothecary's Leaded Specimen](https://promptbookapp.github.io/prompts/the-apothecary-s-leaded-specimen/)
+- [The Skyway Origami Courier](https://promptbookapp.github.io/prompts/the-skyway-origami-courier/)
+- [The Minos Labyrinth Warden](https://promptbookapp.github.io/prompts/the-minos-labyrinth-warden/)
+- [The Coral Reef Clockmaker](https://promptbookapp.github.io/prompts/the-coral-reef-clockmaker/)
 - [The Rammed Earth Pivot Threshold](https://promptbookapp.github.io/prompts/the-rammed-earth-pivot-threshold/)
 - [The Hazelnut Automaton Clockmaker](https://promptbookapp.github.io/prompts/the-hazelnut-automaton-clockmaker/)
 - [The Smoked Lavender Affogato Pour](https://promptbookapp.github.io/prompts/the-smoked-lavender-affogato-pour/)
@@ -56,7 +60,3 @@
 - [The Fiber-Optic Orchid Graft](https://promptbookapp.github.io/prompts/the-fiber-optic-orchid-graft/)
 - [The Diamond Olive Splash](https://promptbookapp.github.io/prompts/the-diamond-olive-splash/)
 - [The Frosted Persimmon Forager](https://promptbookapp.github.io/prompts/the-frosted-persimmon-forager/)
-- [The Jovian Aerostat Tether](https://promptbookapp.github.io/prompts/the-jovian-aerostat-tether/)
-- [The Obsidian Sled Stride](https://promptbookapp.github.io/prompts/the-obsidian-sled-stride/)
-- [The Amber Darkroom Agitation](https://promptbookapp.github.io/prompts/the-amber-darkroom-agitation/)
-- [The Overweight Pigeon Bakery Heist](https://promptbookapp.github.io/prompts/the-overweight-pigeon-bakery-heist/)

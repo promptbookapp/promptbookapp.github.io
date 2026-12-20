@@ -1,10 +1,42 @@
 [
  {
+  "title": "The Apothecary's Leaded Specimen",
+  "slug": "the-apothecary-s-leaded-specimen",
+  "url": "https://promptbookapp.github.io/prompts/the-apothecary-s-leaded-specimen/",
+  "category": "Horror & Dark",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797750191908-the-apothecary-s-leaded-specimen.jpg",
+  "date": "2026-12-20"
+ },
+ {
+  "title": "The Skyway Origami Courier",
+  "slug": "the-skyway-origami-courier",
+  "url": "https://promptbookapp.github.io/prompts/the-skyway-origami-courier/",
+  "category": "Anime",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797742937962-the-skyway-origami-courier.jpg",
+  "date": "2026-12-20"
+ },
+ {
+  "title": "The Minos Labyrinth Warden",
+  "slug": "the-minos-labyrinth-warden",
+  "url": "https://promptbookapp.github.io/prompts/the-minos-labyrinth-warden/",
+  "category": "Mythology & History",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797735691251-the-minos-labyrinth-warden.jpg",
+  "date": "2026-12-20"
+ },
+ {
+  "title": "The Coral Reef Clockmaker",
+  "slug": "the-coral-reef-clockmaker",
+  "url": "https://promptbookapp.github.io/prompts/the-coral-reef-clockmaker/",
+  "category": "Underwater World",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797728463475-the-coral-reef-clockmaker.jpg",
+  "date": "2026-12-20"
+ },
+ {
   "title": "The Rammed Earth Pivot Threshold",
   "slug": "the-rammed-earth-pivot-threshold",
   "url": "https://promptbookapp.github.io/prompts/the-rammed-earth-pivot-threshold/",
   "category": "Architecture & Interiors",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797721327727-the-rammed-earth-pivot-threshold.jpg",
+  "image": "",
   "date": "2026-12-19"
  },
  {
@@ -61,38 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-glazed-windchime-tuner/",
   "category": "Anime",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797678144185-the-glazed-windchime-tuner.jpg",
-  "date": "2026-12-19"
- },
- {
-  "title": "The Wax Museum Thaw",
-  "slug": "the-wax-museum-thaw",
-  "url": "https://promptbookapp.github.io/prompts/the-wax-museum-thaw/",
-  "category": "Horror & Dark",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797670906096-the-wax-museum-thaw.jpg",
-  "date": "2026-12-19"
- },
- {
-  "title": "The Gallium Chrysalis Unfurl",
-  "slug": "the-gallium-chrysalis-unfurl",
-  "url": "https://promptbookapp.github.io/prompts/the-gallium-chrysalis-unfurl/",
-  "category": "Abstract & Surreal",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797663694698-the-gallium-chrysalis-unfurl.jpg",
-  "date": "2026-12-19"
- },
- {
-  "title": "The Salted Caramel Mille-Feuille Cascade",
-  "slug": "the-salted-caramel-mille-feuille-cascade",
-  "url": "https://promptbookapp.github.io/prompts/the-salted-caramel-mille-feuille-cascade/",
-  "category": "Product & Food",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797656540046-the-salted-caramel-mille-feuille-cascade.jpg",
-  "date": "2026-12-19"
- },
- {
-  "title": "The Harvest Mouse Blossom Ascent",
-  "slug": "the-harvest-mouse-blossom-ascent",
-  "url": "https://promptbookapp.github.io/prompts/the-harvest-mouse-blossom-ascent/",
-  "category": "Animal Content",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797656345412-the-harvest-mouse-blossom-ascent.jpg",
   "date": "2026-12-19"
  }
 ]
