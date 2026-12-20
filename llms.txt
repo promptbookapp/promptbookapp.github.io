@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Ottoman Horn Bowyer](https://promptbookapp.github.io/prompts/the-ottoman-horn-bowyer/)
+- [The Prismatic Cornea Calibration](https://promptbookapp.github.io/prompts/the-prismatic-cornea-calibration/)
+- [The Matera Twilight Staircase](https://promptbookapp.github.io/prompts/the-matera-twilight-staircase/)
 - [The Apothecary's Leaded Specimen](https://promptbookapp.github.io/prompts/the-apothecary-s-leaded-specimen/)
 - [The Skyway Origami Courier](https://promptbookapp.github.io/prompts/the-skyway-origami-courier/)
 - [The Minos Labyrinth Warden](https://promptbookapp.github.io/prompts/the-minos-labyrinth-warden/)
@@ -57,6 +60,3 @@
 - [The Lanzhou Lamian Flour Snap](https://promptbookapp.github.io/prompts/the-lanzhou-lamian-flour-snap/)
 - [The Silver Nitrate Restorer](https://promptbookapp.github.io/prompts/the-silver-nitrate-restorer/)
 - [The Neutron Spoon Drop](https://promptbookapp.github.io/prompts/the-neutron-spoon-drop/)
-- [The Fiber-Optic Orchid Graft](https://promptbookapp.github.io/prompts/the-fiber-optic-orchid-graft/)
-- [The Diamond Olive Splash](https://promptbookapp.github.io/prompts/the-diamond-olive-splash/)
-- [The Frosted Persimmon Forager](https://promptbookapp.github.io/prompts/the-frosted-persimmon-forager/)

@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Ottoman Horn Bowyer",
+  "slug": "the-ottoman-horn-bowyer",
+  "url": "https://promptbookapp.github.io/prompts/the-ottoman-horn-bowyer/",
+  "category": "Islamic Art",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797771803819-the-ottoman-horn-bowyer.jpg",
+  "date": "2026-12-20"
+ },
+ {
+  "title": "The Prismatic Cornea Calibration",
+  "slug": "the-prismatic-cornea-calibration",
+  "url": "https://promptbookapp.github.io/prompts/the-prismatic-cornea-calibration/",
+  "category": "Cyberpunk",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797764610109-the-prismatic-cornea-calibration.jpg",
+  "date": "2026-12-20"
+ },
+ {
+  "title": "The Matera Twilight Staircase",
+  "slug": "the-matera-twilight-staircase",
+  "url": "https://promptbookapp.github.io/prompts/the-matera-twilight-staircase/",
+  "category": "Travel & Cities",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797757288718-the-matera-twilight-staircase.jpg",
+  "date": "2026-12-20"
+ },
+ {
   "title": "The Apothecary's Leaded Specimen",
   "slug": "the-apothecary-s-leaded-specimen",
   "url": "https://promptbookapp.github.io/prompts/the-apothecary-s-leaded-specimen/",
@@ -69,30 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-jovian-aerogel-harvester/",
   "category": "Space & Astronomy",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797699716342-the-jovian-aerogel-harvester.jpg",
-  "date": "2026-12-19"
- },
- {
-  "title": "The Glacial Meltwater Boof",
-  "slug": "the-glacial-meltwater-boof",
-  "url": "https://promptbookapp.github.io/prompts/the-glacial-meltwater-boof/",
-  "category": "Sports & Action",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797692539071-the-glacial-meltwater-boof.jpg",
-  "date": "2026-12-19"
- },
- {
-  "title": "The Acorn Barrel Cooper",
-  "slug": "the-acorn-barrel-cooper",
-  "url": "https://promptbookapp.github.io/prompts/the-acorn-barrel-cooper/",
-  "category": "Miniature & 3D",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797685408257-the-acorn-barrel-cooper.jpg",
-  "date": "2026-12-19"
- },
- {
-  "title": "The Glazed Windchime Tuner",
-  "slug": "the-glazed-windchime-tuner",
-  "url": "https://promptbookapp.github.io/prompts/the-glazed-windchime-tuner/",
-  "category": "Anime",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797678144185-the-glazed-windchime-tuner.jpg",
   "date": "2026-12-19"
  }
 ]
