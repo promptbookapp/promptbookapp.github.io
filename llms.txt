@@ -10,6 +10,10 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Weaver's Acacia Knot](https://promptbookapp.github.io/prompts/the-weaver-s-acacia-knot/)
+- [The Penthouse Helipad Pigeon Feast](https://promptbookapp.github.io/prompts/the-penthouse-helipad-pigeon-feast/)
+- [The Attic Patchwork Keepsake](https://promptbookapp.github.io/prompts/the-attic-patchwork-keepsake/)
+- [The Prehistoric Shark Timeline](https://promptbookapp.github.io/prompts/the-prehistoric-shark-timeline/)
 - [The Ottoman Horn Bowyer](https://promptbookapp.github.io/prompts/the-ottoman-horn-bowyer/)
 - [The Prismatic Cornea Calibration](https://promptbookapp.github.io/prompts/the-prismatic-cornea-calibration/)
 - [The Matera Twilight Staircase](https://promptbookapp.github.io/prompts/the-matera-twilight-staircase/)
@@ -56,7 +60,3 @@
 - [The Bronze Charioteer of Delphi](https://promptbookapp.github.io/prompts/the-bronze-charioteer-of-delphi-2/)
 - [The Dune Sandboard Arc](https://promptbookapp.github.io/prompts/the-dune-sandboard-arc/)
 - [The Obsidian Core Calibrator](https://promptbookapp.github.io/prompts/the-obsidian-core-calibrator/)
-- [The Spirit Lantern Weaver](https://promptbookapp.github.io/prompts/the-spirit-lantern-weaver/)
-- [The Lanzhou Lamian Flour Snap](https://promptbookapp.github.io/prompts/the-lanzhou-lamian-flour-snap/)
-- [The Silver Nitrate Restorer](https://promptbookapp.github.io/prompts/the-silver-nitrate-restorer/)
-- [The Neutron Spoon Drop](https://promptbookapp.github.io/prompts/the-neutron-spoon-drop/)
