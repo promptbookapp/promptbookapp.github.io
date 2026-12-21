@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Chefchaouen Indigo Weaver",
+  "slug": "the-chefchaouen-indigo-weaver",
+  "url": "https://promptbookapp.github.io/prompts/the-chefchaouen-indigo-weaver/",
+  "category": "Travel & Cities",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797886966743-the-chefchaouen-indigo-weaver.jpg",
+  "date": "2026-12-21"
+ },
+ {
+  "title": "The Mexica Featherwork Artisan",
+  "slug": "the-mexica-featherwork-artisan",
+  "url": "https://promptbookapp.github.io/prompts/the-mexica-featherwork-artisan/",
+  "category": "Mythology & History",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797879785398-the-mexica-featherwork-artisan.jpg",
+  "date": "2026-12-21"
+ },
+ {
+  "title": "The Basalt Courtyard Glider",
+  "slug": "the-basalt-courtyard-glider",
+  "url": "https://promptbookapp.github.io/prompts/the-basalt-courtyard-glider/",
+  "category": "Luxury Car",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797872661776-the-basalt-courtyard-glider.jpg",
+  "date": "2026-12-21"
+ },
+ {
   "title": "The Jovian Acoustic Resonance",
   "slug": "the-jovian-acoustic-resonance",
   "url": "https://promptbookapp.github.io/prompts/the-jovian-acoustic-resonance/",
@@ -69,30 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-weaver-s-acacia-knot/",
   "category": "Animal Content",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797793414730-the-weaver-s-acacia-knot.jpg",
-  "date": "2026-12-20"
- },
- {
-  "title": "The Penthouse Helipad Pigeon Feast",
-  "slug": "the-penthouse-helipad-pigeon-feast",
-  "url": "https://promptbookapp.github.io/prompts/the-penthouse-helipad-pigeon-feast/",
-  "category": "Eccentric Luxury Skits",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797792504011-the-penthouse-helipad-pigeon-feast.jpg",
-  "date": "2026-12-20"
- },
- {
-  "title": "The Attic Patchwork Keepsake",
-  "slug": "the-attic-patchwork-keepsake",
-  "url": "https://promptbookapp.github.io/prompts/the-attic-patchwork-keepsake/",
-  "category": "Emotional Stories",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797786270952-the-attic-patchwork-keepsake.jpg",
-  "date": "2026-12-20"
- },
- {
-  "title": "The Prehistoric Shark Timeline",
-  "slug": "the-prehistoric-shark-timeline",
-  "url": "https://promptbookapp.github.io/prompts/the-prehistoric-shark-timeline/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797779069801-the-prehistoric-shark-timeline.jpg",
   "date": "2026-12-20"
  }
 ]

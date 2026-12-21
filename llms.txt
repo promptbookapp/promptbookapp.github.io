@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Chefchaouen Indigo Weaver](https://promptbookapp.github.io/prompts/the-chefchaouen-indigo-weaver/)
+- [The Mexica Featherwork Artisan](https://promptbookapp.github.io/prompts/the-mexica-featherwork-artisan/)
+- [The Basalt Courtyard Glider](https://promptbookapp.github.io/prompts/the-basalt-courtyard-glider/)
 - [The Jovian Acoustic Resonance](https://promptbookapp.github.io/prompts/the-jovian-acoustic-resonance/)
 - [The Arctic Fox Winter Hunt](https://promptbookapp.github.io/prompts/the-arctic-fox-winter-hunt/)
 - [The Mercury Origami Crane](https://promptbookapp.github.io/prompts/the-mercury-origami-crane/)
@@ -57,6 +60,3 @@
 - [The Tardigrade Survival Factor](https://promptbookapp.github.io/prompts/the-tardigrade-survival-factor/)
 - [The Galata Brass Astrolabe](https://promptbookapp.github.io/prompts/the-galata-brass-astrolabe/)
 - [The Chefchaouen Cobalt Wash](https://promptbookapp.github.io/prompts/the-chefchaouen-cobalt-wash/)
-- [The Steppe Frontier Archery](https://promptbookapp.github.io/prompts/the-steppe-frontier-archery/)
-- [The Alfama Cobblestone Curve](https://promptbookapp.github.io/prompts/the-alfama-cobblestone-curve/)
-- [The Mirrored Travertine Glide](https://promptbookapp.github.io/prompts/the-mirrored-travertine-glide/)
