@@ -10,6 +10,10 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Ruby Chandelier Toast](https://promptbookapp.github.io/prompts/the-ruby-chandelier-toast/)
+- [The Overweight Pug Skateboard Bail](https://promptbookapp.github.io/prompts/the-overweight-pug-skateboard-bail/)
+- [The Obsidian Cliff Parkour Ascent](https://promptbookapp.github.io/prompts/the-obsidian-cliff-parkour-ascent/)
+- [The Fjordland Grand Tourer Awakening](https://promptbookapp.github.io/prompts/the-fjordland-grand-tourer-awakening/)
 - [The Charred Rosemary Focaccia Dimple](https://promptbookapp.github.io/prompts/the-charred-rosemary-focaccia-dimple/)
 - [The Weaver's Acacia Knot](https://promptbookapp.github.io/prompts/the-weaver-s-acacia-knot/)
 - [The Penthouse Helipad Pigeon Feast](https://promptbookapp.github.io/prompts/the-penthouse-helipad-pigeon-feast/)
@@ -56,7 +60,3 @@
 - [The Porcelain Nautilus Navigator](https://promptbookapp.github.io/prompts/the-porcelain-nautilus-navigator/)
 - [The Lapis Gyroscope Weave](https://promptbookapp.github.io/prompts/the-lapis-gyroscope-weave/)
 - [The Basalt Oculus Threshold](https://promptbookapp.github.io/prompts/the-basalt-oculus-threshold/)
-- [The Glassblower's Final Breath](https://promptbookapp.github.io/prompts/the-glassblower-s-final-breath/)
-- [The Matchbox Bookbinder](https://promptbookapp.github.io/prompts/the-matchbox-bookbinder/)
-- [The Bronze Charioteer of Delphi](https://promptbookapp.github.io/prompts/the-bronze-charioteer-of-delphi-2/)
-- [The Dune Sandboard Arc](https://promptbookapp.github.io/prompts/the-dune-sandboard-arc/)
