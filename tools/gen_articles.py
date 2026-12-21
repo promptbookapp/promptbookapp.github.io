@@ -186,7 +186,7 @@ def main():
               open(os.path.join(pdir, 'latest.json'), 'w'), ensure_ascii=False, indent=1)
     # home page "latest" block between markers
     hp = os.path.join(ROOT, 'index.html'); s = open(hp, encoding='utf-8').read()
-    block = '<!--LATEST-->' + ''.join(card(i) for i in items[:6]) + '<!--/LATEST-->'
+    block = '<!--LATEST-->' + ''.join(card(i) for i in items[:12]) + '<!--/LATEST-->'
     if '<!--LATEST-->' in s: s = re.sub(r'<!--LATEST-->.*?<!--/LATEST-->', lambda m: block, s, flags=re.S); open(hp, 'w', encoding='utf-8').write(s)
     # sitemap + llms.txt
     urls = [(SITE + '/', today), (SITE + '/prompts/', today), (SITE + '/ai-prompt-book/', today), (SITE + '/ai-prompt-generator/', today), (SITE + '/ai-prompt-book-pdf/', today)] + [(f"{SITE}/prompts/{i['slug']}/", i['date']) for i in items]
