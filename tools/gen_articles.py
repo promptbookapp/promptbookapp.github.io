@@ -50,6 +50,36 @@ ol li{margin:.4em 0}.grid{display:grid;grid-template-columns:repeat(auto-fill,mi
 .c img{width:100%;aspect-ratio:9/12;object-fit:cover;display:block;background:var(--soft)}.c div{padding:10px 12px}.c b{display:block;font-size:.95rem;line-height:1.3}
 .c small{color:var(--muted)}footer{padding:30px 0 44px;color:var(--muted);font-size:.88rem;text-align:center}footer a{color:var(--muted)}"""
 
+# pb-cats-v1
+CSS += """
+.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 6px}
+@media(min-width:620px){.cats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cat{--a:#7c3aed;--b:#ec4899;display:flex;flex-direction:column;gap:4px;min-height:112px;padding:14px;border-radius:20px;text-decoration:none;color:#fff;background:linear-gradient(150deg,var(--a),var(--b));box-shadow:0 10px 22px -12px var(--a)}
+.cat:active{transform:scale(.97)}
+.cat .e{font-size:1.7rem;line-height:1}.cat b{font-size:.98rem;line-height:1.25;color:#fff;margin-top:auto}.cat small{color:#fff;opacity:.9;font-weight:600;font-size:.78rem}
+.cat:nth-child(6n+2){--a:#0ea5e9;--b:#6366f1}.cat:nth-child(6n+3){--a:#f97316;--b:#e11d48}.cat:nth-child(6n+4){--a:#10b981;--b:#0891b2}.cat:nth-child(6n+5){--a:#d946ef;--b:#7c3aed}.cat:nth-child(6n+6){--a:#f59e0b;--b:#dc2626}
+.catsec{display:none;scroll-margin-top:10px}.catsec:target{display:block}
+.catsec h2{margin-top:1.2em}
+.catsec .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:620px){.catsec .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.catsec .c{--a:#7c3aed;--b:#ec4899;border:0;color:#fff;background:linear-gradient(160deg,var(--a),var(--b));border-radius:20px;display:flex;flex-direction:column}
+.catsec .c:nth-child(6n+2){--a:#0ea5e9;--b:#6366f1}.catsec .c:nth-child(6n+3){--a:#f97316;--b:#e11d48}.catsec .c:nth-child(6n+4){--a:#10b981;--b:#0891b2}.catsec .c:nth-child(6n+5){--a:#d946ef;--b:#7c3aed}.catsec .c:nth-child(6n+6){--a:#f59e0b;--b:#dc2626}
+.catsec .c img{width:calc(100% - 10px);margin:5px 5px 0;border-radius:15px;aspect-ratio:4/5;background:rgba(255,255,255,.2)}
+.catsec .c div{padding:9px 11px 13px}.catsec .c b{color:#fff;font-size:.93rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.catsec .c small{display:none}
+.back{display:inline-block;margin:14px 0 4px;font-weight:700;text-decoration:none;background:var(--soft);padding:8px 14px;border-radius:999px}
+"""
+EMO = [('car','\U0001F697'),('anime','\U0001F38C'),('cyber','\U0001F916'),('travel','\u2708\uFE0F'),('city','\U0001F306'),('nature','\U0001F33F'),('wild','\U0001F43E'),
+       ('animal','\U0001F43E'),('space','\U0001F680'),('fantasy','\U0001F409'),('horror','\U0001F47B'),('food','\U0001F355'),('fashion','\U0001F457'),('beauty','\U0001F484'),
+       ('music','\U0001F3B5'),('dance','\U0001F483'),('story','\U0001F4D6'),('emotion','\U0001F495'),('retro','\U0001F4FC'),('vintage','\U0001F4FC'),('architect','\U0001F3DB\uFE0F'),
+       ('interior','\U0001F3E0'),('luxury','\U0001F48E'),('fact','\U0001F4A1'),('skit','\U0001F3AD'),('sport','\u26BD'),('science','\U0001F52C'),('history','\U0001F3FA'),('ocean','\U0001F30A'),('robot','\U0001F916')]
+def cat_emoji(c):
+    l = c.lower()
+    for k, e in EMO:
+        if k in l: return e
+    return '\u2728'
+
+
 def page(title, desc, canonical, body, ld, image=''):
     og = f'<meta property="og:image" content="{esc(image or SITE + "/og-image.png")}">'
     return f"""<!doctype html>
@@ -175,7 +205,10 @@ def main():
     # index page
     cats = {}
     for it in items: cats.setdefault(it['category'], []).append(it)
-    secs = ''.join(f'<h2>{esc(c)}</h2><div class="grid">{"".join(card(i) for i in v)}</div>' for c, v in cats.items())
+    _cs = {c: slugify(c) for c in cats}
+    _cards = ''.join(f'<a class="cat" href="#c-{_cs[c]}"><span class="e">{cat_emoji(c)}</span><b>{esc(c)}</b><small>{len(v)} prompts</small></a>' for c, v in cats.items())
+    secs = '<h2>Browse by category</h2><p>Tap a category to see its prompts.</p><div class="cats">' + _cards + '</div>' + ''.join(
+        f'<section class="catsec" id="c-{_cs[c]}"><a class="back" href="#top">\u2190 All categories</a><h2>{esc(c)}</h2><div class="grid">{"".join(card(i) for i in v)}</div><a class="back" href="#top">\u2190 All categories</a></section>' for c, v in cats.items())
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "AI video prompts", "url": SITE + "/prompts/",
           "hasPart": [{"@type": "Article", "headline": i['title'], "url": f"{SITE}/prompts/{i['slug']}/"} for i in items[:50]]}
     open(os.path.join(pdir, 'index.html'), 'w', encoding='utf-8').write(page('AI Video Prompts, Updated Daily | Prompt Book',

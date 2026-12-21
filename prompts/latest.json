@@ -1,5 +1,21 @@
 [
  {
+  "title": "The Arctic Fox Winter Hunt",
+  "slug": "the-arctic-fox-winter-hunt",
+  "url": "https://promptbookapp.github.io/prompts/the-arctic-fox-winter-hunt/",
+  "category": "Nature & Wildlife",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797843775317-the-arctic-fox-winter-hunt.jpg",
+  "date": "2026-12-21"
+ },
+ {
+  "title": "The Mercury Origami Crane",
+  "slug": "the-mercury-origami-crane",
+  "url": "https://promptbookapp.github.io/prompts/the-mercury-origami-crane/",
+  "category": "Abstract & Surreal",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797836462958-the-mercury-origami-crane.jpg",
+  "date": "2026-12-21"
+ },
+ {
   "title": "The Ruby Chandelier Toast",
   "slug": "the-ruby-chandelier-toast",
   "url": "https://promptbookapp.github.io/prompts/the-ruby-chandelier-toast/",
@@ -77,22 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-ottoman-horn-bowyer/",
   "category": "Islamic Art",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797771803819-the-ottoman-horn-bowyer.jpg",
-  "date": "2026-12-20"
- },
- {
-  "title": "The Prismatic Cornea Calibration",
-  "slug": "the-prismatic-cornea-calibration",
-  "url": "https://promptbookapp.github.io/prompts/the-prismatic-cornea-calibration/",
-  "category": "Cyberpunk",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797764610109-the-prismatic-cornea-calibration.jpg",
-  "date": "2026-12-20"
- },
- {
-  "title": "The Matera Twilight Staircase",
-  "slug": "the-matera-twilight-staircase",
-  "url": "https://promptbookapp.github.io/prompts/the-matera-twilight-staircase/",
-  "category": "Travel & Cities",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797757288718-the-matera-twilight-staircase.jpg",
   "date": "2026-12-20"
  }
 ]

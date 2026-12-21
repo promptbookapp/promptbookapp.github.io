@@ -10,6 +10,8 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Arctic Fox Winter Hunt](https://promptbookapp.github.io/prompts/the-arctic-fox-winter-hunt/)
+- [The Mercury Origami Crane](https://promptbookapp.github.io/prompts/the-mercury-origami-crane/)
 - [The Ruby Chandelier Toast](https://promptbookapp.github.io/prompts/the-ruby-chandelier-toast/)
 - [The Overweight Pug Skateboard Bail](https://promptbookapp.github.io/prompts/the-overweight-pug-skateboard-bail/)
 - [The Obsidian Cliff Parkour Ascent](https://promptbookapp.github.io/prompts/the-obsidian-cliff-parkour-ascent/)
@@ -58,5 +60,3 @@
 - [The Alfama Cobblestone Curve](https://promptbookapp.github.io/prompts/the-alfama-cobblestone-curve/)
 - [The Mirrored Travertine Glide](https://promptbookapp.github.io/prompts/the-mirrored-travertine-glide/)
 - [The Porcelain Nautilus Navigator](https://promptbookapp.github.io/prompts/the-porcelain-nautilus-navigator/)
-- [The Lapis Gyroscope Weave](https://promptbookapp.github.io/prompts/the-lapis-gyroscope-weave/)
-- [The Basalt Oculus Threshold](https://promptbookapp.github.io/prompts/the-basalt-oculus-threshold/)
