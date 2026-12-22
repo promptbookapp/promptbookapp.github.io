@@ -1,5 +1,37 @@
 [
  {
+  "title": "The Golden Vault Heist",
+  "slug": "the-golden-vault-heist",
+  "url": "https://promptbookapp.github.io/prompts/the-golden-vault-heist/",
+  "category": "Prince Yellow",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797973288757-the-golden-vault-heist.jpg",
+  "date": "2026-12-22"
+ },
+ {
+  "title": "The Neon Rain Courier",
+  "slug": "the-neon-rain-courier",
+  "url": "https://promptbookapp.github.io/prompts/the-neon-rain-courier/",
+  "category": "Cyberpunk",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797972553007-the-neon-rain-courier.jpg",
+  "date": "2026-12-22"
+ },
+ {
+  "title": "The Woodland Barista Spill",
+  "slug": "the-woodland-barista-spill",
+  "url": "https://promptbookapp.github.io/prompts/the-woodland-barista-spill/",
+  "category": "Funny Animation",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797966184632-the-woodland-barista-spill.jpg",
+  "date": "2026-12-22"
+ },
+ {
+  "title": "The Lighthouse Keeper's Letter",
+  "slug": "the-lighthouse-keeper-s-letter-2",
+  "url": "https://promptbookapp.github.io/prompts/the-lighthouse-keeper-s-letter-2/",
+  "category": "Emotional Stories",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797958900249-the-lighthouse-keeper-s-letter.jpg",
+  "date": "2026-12-22"
+ },
+ {
   "title": "The Nebula Glassblower",
   "slug": "the-nebula-glassblower",
   "url": "https://promptbookapp.github.io/prompts/the-nebula-glassblower/",
@@ -62,37 +94,5 @@
   "category": "Product & Food",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797908658843-the-torched-yuzu-meringue-swirl.jpg",
   "date": "2026-12-22"
- },
- {
-  "title": "The Highland Otter Pebble Roll",
-  "slug": "the-highland-otter-pebble-roll",
-  "url": "https://promptbookapp.github.io/prompts/the-highland-otter-pebble-roll/",
-  "category": "Animal Content",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797901460877-the-highland-otter-pebble-roll.jpg",
-  "date": "2026-12-22"
- },
- {
-  "title": "The Bioluminescent Angler Nursery",
-  "slug": "the-bioluminescent-angler-nursery",
-  "url": "https://promptbookapp.github.io/prompts/the-bioluminescent-angler-nursery/",
-  "category": "Underwater World",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797894144018-the-bioluminescent-angler-nursery.jpg",
-  "date": "2026-12-21"
- },
- {
-  "title": "The Chefchaouen Indigo Weaver",
-  "slug": "the-chefchaouen-indigo-weaver",
-  "url": "https://promptbookapp.github.io/prompts/the-chefchaouen-indigo-weaver/",
-  "category": "Travel & Cities",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797886966743-the-chefchaouen-indigo-weaver.jpg",
-  "date": "2026-12-21"
- },
- {
-  "title": "The Mexica Featherwork Artisan",
-  "slug": "the-mexica-featherwork-artisan",
-  "url": "https://promptbookapp.github.io/prompts/the-mexica-featherwork-artisan/",
-  "category": "Mythology & History",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797879785398-the-mexica-featherwork-artisan.jpg",
-  "date": "2026-12-21"
  }
 ]

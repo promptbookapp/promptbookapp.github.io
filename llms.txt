@@ -10,6 +10,10 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Golden Vault Heist](https://promptbookapp.github.io/prompts/the-golden-vault-heist/)
+- [The Neon Rain Courier](https://promptbookapp.github.io/prompts/the-neon-rain-courier/)
+- [The Woodland Barista Spill](https://promptbookapp.github.io/prompts/the-woodland-barista-spill/)
+- [The Lighthouse Keeper's Letter](https://promptbookapp.github.io/prompts/the-lighthouse-keeper-s-letter-2/)
 - [The Nebula Glassblower](https://promptbookapp.github.io/prompts/the-nebula-glassblower/)
 - [The Neon Canyon Parkour Leap](https://promptbookapp.github.io/prompts/the-neon-canyon-parkour-leap/)
 - [The Ruby Darkroom Print Emergence](https://promptbookapp.github.io/prompts/the-ruby-darkroom-print-emergence/)
@@ -56,7 +60,3 @@
 - [The Harvest Mouse Blossom Ascent](https://promptbookapp.github.io/prompts/the-harvest-mouse-blossom-ascent/)
 - [The Honey Onyx Partition](https://promptbookapp.github.io/prompts/the-honey-onyx-partition/)
 - [The Saffron Paella Frizzle](https://promptbookapp.github.io/prompts/the-saffron-paella-frizzle/)
-- [The Sumerian Cuneiform Scribe](https://promptbookapp.github.io/prompts/the-sumerian-cuneiform-scribe/)
-- [The Forgotten Greenhouse Key](https://promptbookapp.github.io/prompts/the-forgotten-greenhouse-key/)
-- [The Shackleton Permafrost Core](https://promptbookapp.github.io/prompts/the-shackleton-permafrost-core/)
-- [The Peacock Mantis Strike](https://promptbookapp.github.io/prompts/the-peacock-mantis-strike/)
