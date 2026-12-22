@@ -1,5 +1,53 @@
 [
  {
+  "title": "The Nebula Glassblower",
+  "slug": "the-nebula-glassblower",
+  "url": "https://promptbookapp.github.io/prompts/the-nebula-glassblower/",
+  "category": "Space & Astronomy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797951737929-the-nebula-glassblower.jpg",
+  "date": "2026-12-22"
+ },
+ {
+  "title": "The Neon Canyon Parkour Leap",
+  "slug": "the-neon-canyon-parkour-leap",
+  "url": "https://promptbookapp.github.io/prompts/the-neon-canyon-parkour-leap/",
+  "category": "Sports & Action",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797944866289-the-neon-canyon-parkour-leap.jpg",
+  "date": "2026-12-22"
+ },
+ {
+  "title": "The Ruby Darkroom Print Emergence",
+  "slug": "the-ruby-darkroom-print-emergence",
+  "url": "https://promptbookapp.github.io/prompts/the-ruby-darkroom-print-emergence/",
+  "category": "Retro & Vintage",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797937745691-the-ruby-darkroom-print-emergence.jpg",
+  "date": "2026-12-22"
+ },
+ {
+  "title": "The Neon Ramen Alchemist",
+  "slug": "the-neon-ramen-alchemist-2",
+  "url": "https://promptbookapp.github.io/prompts/the-neon-ramen-alchemist-2/",
+  "category": "Anime",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797930495501-the-neon-ramen-alchemist.jpg",
+  "date": "2026-12-22"
+ },
+ {
+  "title": "The Fluted Travertine Solarium Sweep",
+  "slug": "the-fluted-travertine-solarium-sweep",
+  "url": "https://promptbookapp.github.io/prompts/the-fluted-travertine-solarium-sweep/",
+  "category": "Architecture & Interiors",
+  "image": "",
+  "date": "2026-12-22"
+ },
+ {
+  "title": "The Mycelial Spore Siphon",
+  "slug": "the-mycelial-spore-siphon",
+  "url": "https://promptbookapp.github.io/prompts/the-mycelial-spore-siphon/",
+  "category": "Sci-Fi & Fantasy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797922862533-the-mycelial-spore-siphon.jpg",
+  "date": "2026-12-22"
+ },
+ {
   "title": "The Obsidian Pendulum",
   "slug": "the-obsidian-pendulum",
   "url": "https://promptbookapp.github.io/prompts/the-obsidian-pendulum/",
@@ -45,54 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-mexica-featherwork-artisan/",
   "category": "Mythology & History",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797879785398-the-mexica-featherwork-artisan.jpg",
-  "date": "2026-12-21"
- },
- {
-  "title": "The Basalt Courtyard Glider",
-  "slug": "the-basalt-courtyard-glider",
-  "url": "https://promptbookapp.github.io/prompts/the-basalt-courtyard-glider/",
-  "category": "Luxury Car",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797872661776-the-basalt-courtyard-glider.jpg",
-  "date": "2026-12-21"
- },
- {
-  "title": "The Jovian Acoustic Resonance",
-  "slug": "the-jovian-acoustic-resonance",
-  "url": "https://promptbookapp.github.io/prompts/the-jovian-acoustic-resonance/",
-  "category": "Sci-Fi & Fantasy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797851005862-the-jovian-acoustic-resonance.jpg",
-  "date": "2026-12-21"
- },
- {
-  "title": "The Arctic Fox Winter Hunt",
-  "slug": "the-arctic-fox-winter-hunt",
-  "url": "https://promptbookapp.github.io/prompts/the-arctic-fox-winter-hunt/",
-  "category": "Nature & Wildlife",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797843775317-the-arctic-fox-winter-hunt.jpg",
-  "date": "2026-12-21"
- },
- {
-  "title": "The Mercury Origami Crane",
-  "slug": "the-mercury-origami-crane",
-  "url": "https://promptbookapp.github.io/prompts/the-mercury-origami-crane/",
-  "category": "Abstract & Surreal",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797836462958-the-mercury-origami-crane.jpg",
-  "date": "2026-12-21"
- },
- {
-  "title": "The Ruby Chandelier Toast",
-  "slug": "the-ruby-chandelier-toast",
-  "url": "https://promptbookapp.github.io/prompts/the-ruby-chandelier-toast/",
-  "category": "Prince Yellow",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797829285495-the-ruby-chandelier-toast.jpg",
-  "date": "2026-12-21"
- },
- {
-  "title": "The Overweight Pug Skateboard Bail",
-  "slug": "the-overweight-pug-skateboard-bail",
-  "url": "https://promptbookapp.github.io/prompts/the-overweight-pug-skateboard-bail/",
-  "category": "Funny Animation",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797822061599-the-overweight-pug-skateboard-bail.jpg",
   "date": "2026-12-21"
  }
 ]
