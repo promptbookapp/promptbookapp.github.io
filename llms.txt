@@ -10,6 +10,10 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Obsidian Pendulum](https://promptbookapp.github.io/prompts/the-obsidian-pendulum/)
+- [The Torched Yuzu Meringue Swirl](https://promptbookapp.github.io/prompts/the-torched-yuzu-meringue-swirl/)
+- [The Highland Otter Pebble Roll](https://promptbookapp.github.io/prompts/the-highland-otter-pebble-roll/)
+- [The Bioluminescent Angler Nursery](https://promptbookapp.github.io/prompts/the-bioluminescent-angler-nursery/)
 - [The Chefchaouen Indigo Weaver](https://promptbookapp.github.io/prompts/the-chefchaouen-indigo-weaver/)
 - [The Mexica Featherwork Artisan](https://promptbookapp.github.io/prompts/the-mexica-featherwork-artisan/)
 - [The Basalt Courtyard Glider](https://promptbookapp.github.io/prompts/the-basalt-courtyard-glider/)
@@ -56,7 +60,3 @@
 - [The Golden Rollercoaster Dip](https://promptbookapp.github.io/prompts/the-golden-rollercoaster-dip/)
 - [The Emerald Alpine Ascent](https://promptbookapp.github.io/prompts/the-emerald-alpine-ascent/)
 - [The Emerald Caviar Vault Plunge](https://promptbookapp.github.io/prompts/the-emerald-caviar-vault-plunge/)
-- [The Neon Ramen Alchemist](https://promptbookapp.github.io/prompts/the-neon-ramen-alchemist/)
-- [The Tardigrade Survival Factor](https://promptbookapp.github.io/prompts/the-tardigrade-survival-factor/)
-- [The Galata Brass Astrolabe](https://promptbookapp.github.io/prompts/the-galata-brass-astrolabe/)
-- [The Chefchaouen Cobalt Wash](https://promptbookapp.github.io/prompts/the-chefchaouen-cobalt-wash/)

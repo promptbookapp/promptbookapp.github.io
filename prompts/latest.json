@@ -1,5 +1,37 @@
 [
  {
+  "title": "The Obsidian Pendulum",
+  "slug": "the-obsidian-pendulum",
+  "url": "https://promptbookapp.github.io/prompts/the-obsidian-pendulum/",
+  "category": "Abstract & Surreal",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797915665430-the-obsidian-pendulum.jpg",
+  "date": "2026-12-22"
+ },
+ {
+  "title": "The Torched Yuzu Meringue Swirl",
+  "slug": "the-torched-yuzu-meringue-swirl",
+  "url": "https://promptbookapp.github.io/prompts/the-torched-yuzu-meringue-swirl/",
+  "category": "Product & Food",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797908658843-the-torched-yuzu-meringue-swirl.jpg",
+  "date": "2026-12-22"
+ },
+ {
+  "title": "The Highland Otter Pebble Roll",
+  "slug": "the-highland-otter-pebble-roll",
+  "url": "https://promptbookapp.github.io/prompts/the-highland-otter-pebble-roll/",
+  "category": "Animal Content",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797901460877-the-highland-otter-pebble-roll.jpg",
+  "date": "2026-12-22"
+ },
+ {
+  "title": "The Bioluminescent Angler Nursery",
+  "slug": "the-bioluminescent-angler-nursery",
+  "url": "https://promptbookapp.github.io/prompts/the-bioluminescent-angler-nursery/",
+  "category": "Underwater World",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797894144018-the-bioluminescent-angler-nursery.jpg",
+  "date": "2026-12-21"
+ },
+ {
   "title": "The Chefchaouen Indigo Weaver",
   "slug": "the-chefchaouen-indigo-weaver",
   "url": "https://promptbookapp.github.io/prompts/the-chefchaouen-indigo-weaver/",
@@ -62,37 +94,5 @@
   "category": "Funny Animation",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797822061599-the-overweight-pug-skateboard-bail.jpg",
   "date": "2026-12-21"
- },
- {
-  "title": "The Obsidian Cliff Parkour Ascent",
-  "slug": "the-obsidian-cliff-parkour-ascent",
-  "url": "https://promptbookapp.github.io/prompts/the-obsidian-cliff-parkour-ascent/",
-  "category": "Sports & Action",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797814874891-the-obsidian-cliff-parkour-ascent.jpg",
-  "date": "2026-12-21"
- },
- {
-  "title": "The Fjordland Grand Tourer Awakening",
-  "slug": "the-fjordland-grand-tourer-awakening",
-  "url": "https://promptbookapp.github.io/prompts/the-fjordland-grand-tourer-awakening/",
-  "category": "Luxury Car",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797810097515-the-fjordland-grand-tourer-awakening.jpg",
-  "date": "2026-12-20"
- },
- {
-  "title": "The Charred Rosemary Focaccia Dimple",
-  "slug": "the-charred-rosemary-focaccia-dimple",
-  "url": "https://promptbookapp.github.io/prompts/the-charred-rosemary-focaccia-dimple/",
-  "category": "Cooking & Recipes",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797800517062-the-charred-rosemary-focaccia-dimple.jpg",
-  "date": "2026-12-20"
- },
- {
-  "title": "The Weaver's Acacia Knot",
-  "slug": "the-weaver-s-acacia-knot",
-  "url": "https://promptbookapp.github.io/prompts/the-weaver-s-acacia-knot/",
-  "category": "Animal Content",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797793414730-the-weaver-s-acacia-knot.jpg",
-  "date": "2026-12-20"
  }
 ]
