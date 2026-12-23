@@ -10,6 +10,7 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Brutalist Monastic Cloister](https://promptbookapp.github.io/prompts/the-brutalist-monastic-cloister/)
 - [The Terrarium Cog Railway](https://promptbookapp.github.io/prompts/the-terrarium-cog-railway/)
 - [The Deep Sea Bone Eater Worm](https://promptbookapp.github.io/prompts/the-deep-sea-bone-eater-worm/)
 - [The Golden Caviar Vault Bath](https://promptbookapp.github.io/prompts/the-golden-caviar-vault-bath/)
@@ -59,4 +60,3 @@
 - [The Vacuum Tube Ignition](https://promptbookapp.github.io/prompts/the-vacuum-tube-ignition/)
 - [The Jovian Aerogel Harvester](https://promptbookapp.github.io/prompts/the-jovian-aerogel-harvester/)
 - [The Glacial Meltwater Boof](https://promptbookapp.github.io/prompts/the-glacial-meltwater-boof/)
-- [The Acorn Barrel Cooper](https://promptbookapp.github.io/prompts/the-acorn-barrel-cooper/)

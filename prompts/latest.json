@@ -1,5 +1,13 @@
 [
  {
+  "title": "The Brutalist Monastic Cloister",
+  "slug": "the-brutalist-monastic-cloister",
+  "url": "https://promptbookapp.github.io/prompts/the-brutalist-monastic-cloister/",
+  "category": "Architecture & Interiors",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798045566020-the-brutalist-monastic-cloister.jpg",
+  "date": "2026-12-23"
+ },
+ {
   "title": "The Terrarium Cog Railway",
   "slug": "the-terrarium-cog-railway",
   "url": "https://promptbookapp.github.io/prompts/the-terrarium-cog-railway/",
@@ -85,14 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-lighthouse-keeper-s-letter-2/",
   "category": "Emotional Stories",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797958900249-the-lighthouse-keeper-s-letter.jpg",
-  "date": "2026-12-22"
- },
- {
-  "title": "The Nebula Glassblower",
-  "slug": "the-nebula-glassblower",
-  "url": "https://promptbookapp.github.io/prompts/the-nebula-glassblower/",
-  "category": "Space & Astronomy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797951737929-the-nebula-glassblower.jpg",
   "date": "2026-12-22"
  }
 ]
