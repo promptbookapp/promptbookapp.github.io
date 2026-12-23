@@ -1,5 +1,45 @@
 [
  {
+  "title": "The Terrarium Cog Railway",
+  "slug": "the-terrarium-cog-railway",
+  "url": "https://promptbookapp.github.io/prompts/the-terrarium-cog-railway/",
+  "category": "Miniature & 3D",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798023781795-the-terrarium-cog-railway.jpg",
+  "date": "2026-12-23"
+ },
+ {
+  "title": "The Deep Sea Bone Eater Worm",
+  "slug": "the-deep-sea-bone-eater-worm",
+  "url": "https://promptbookapp.github.io/prompts/the-deep-sea-bone-eater-worm/",
+  "category": "Stickman Facts",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798016485086-the-deep-sea-bone-eater-worm.jpg",
+  "date": "2026-12-23"
+ },
+ {
+  "title": "The Golden Caviar Vault Bath",
+  "slug": "the-golden-caviar-vault-bath",
+  "url": "https://promptbookapp.github.io/prompts/the-golden-caviar-vault-bath/",
+  "category": "Eccentric Luxury Skits",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798009565454-the-golden-caviar-vault-bath.jpg",
+  "date": "2026-12-23"
+ },
+ {
+  "title": "The Celestial Astrolabe Scholar",
+  "slug": "the-celestial-astrolabe-scholar",
+  "url": "https://promptbookapp.github.io/prompts/the-celestial-astrolabe-scholar/",
+  "category": "Islamic Art",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798002211302-the-celestial-astrolabe-scholar.jpg",
+  "date": "2026-12-23"
+ },
+ {
+  "title": "The Porcelain Doll Maker's Crypt",
+  "slug": "the-porcelain-doll-maker-s-crypt",
+  "url": "https://promptbookapp.github.io/prompts/the-porcelain-doll-maker-s-crypt/",
+  "category": "Horror & Dark",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797994880161-the-porcelain-doll-maker-s-crypt.jpg",
+  "date": "2026-12-23"
+ },
+ {
   "title": "The Alpine Ibex Ridge Traverse",
   "slug": "the-alpine-ibex-ridge-traverse",
   "url": "https://promptbookapp.github.io/prompts/the-alpine-ibex-ridge-traverse/",
@@ -53,46 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-nebula-glassblower/",
   "category": "Space & Astronomy",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797951737929-the-nebula-glassblower.jpg",
-  "date": "2026-12-22"
- },
- {
-  "title": "The Neon Canyon Parkour Leap",
-  "slug": "the-neon-canyon-parkour-leap",
-  "url": "https://promptbookapp.github.io/prompts/the-neon-canyon-parkour-leap/",
-  "category": "Sports & Action",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797944866289-the-neon-canyon-parkour-leap.jpg",
-  "date": "2026-12-22"
- },
- {
-  "title": "The Ruby Darkroom Print Emergence",
-  "slug": "the-ruby-darkroom-print-emergence",
-  "url": "https://promptbookapp.github.io/prompts/the-ruby-darkroom-print-emergence/",
-  "category": "Retro & Vintage",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797937745691-the-ruby-darkroom-print-emergence.jpg",
-  "date": "2026-12-22"
- },
- {
-  "title": "The Neon Ramen Alchemist",
-  "slug": "the-neon-ramen-alchemist-2",
-  "url": "https://promptbookapp.github.io/prompts/the-neon-ramen-alchemist-2/",
-  "category": "Anime",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797930495501-the-neon-ramen-alchemist.jpg",
-  "date": "2026-12-22"
- },
- {
-  "title": "The Fluted Travertine Solarium Sweep",
-  "slug": "the-fluted-travertine-solarium-sweep",
-  "url": "https://promptbookapp.github.io/prompts/the-fluted-travertine-solarium-sweep/",
-  "category": "Architecture & Interiors",
-  "image": "",
-  "date": "2026-12-22"
- },
- {
-  "title": "The Mycelial Spore Siphon",
-  "slug": "the-mycelial-spore-siphon",
-  "url": "https://promptbookapp.github.io/prompts/the-mycelial-spore-siphon/",
-  "category": "Sci-Fi & Fantasy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797922862533-the-mycelial-spore-siphon.jpg",
   "date": "2026-12-22"
  }
 ]

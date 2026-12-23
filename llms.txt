@@ -10,6 +10,11 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Terrarium Cog Railway](https://promptbookapp.github.io/prompts/the-terrarium-cog-railway/)
+- [The Deep Sea Bone Eater Worm](https://promptbookapp.github.io/prompts/the-deep-sea-bone-eater-worm/)
+- [The Golden Caviar Vault Bath](https://promptbookapp.github.io/prompts/the-golden-caviar-vault-bath/)
+- [The Celestial Astrolabe Scholar](https://promptbookapp.github.io/prompts/the-celestial-astrolabe-scholar/)
+- [The Porcelain Doll Maker's Crypt](https://promptbookapp.github.io/prompts/the-porcelain-doll-maker-s-crypt/)
 - [The Alpine Ibex Ridge Traverse](https://promptbookapp.github.io/prompts/the-alpine-ibex-ridge-traverse/)
 - [The Sizzling Scallion Chili Splash](https://promptbookapp.github.io/prompts/the-sizzling-scallion-chili-splash/)
 - [The Golden Vault Heist](https://promptbookapp.github.io/prompts/the-golden-vault-heist/)
@@ -55,8 +60,3 @@
 - [The Jovian Aerogel Harvester](https://promptbookapp.github.io/prompts/the-jovian-aerogel-harvester/)
 - [The Glacial Meltwater Boof](https://promptbookapp.github.io/prompts/the-glacial-meltwater-boof/)
 - [The Acorn Barrel Cooper](https://promptbookapp.github.io/prompts/the-acorn-barrel-cooper/)
-- [The Glazed Windchime Tuner](https://promptbookapp.github.io/prompts/the-glazed-windchime-tuner/)
-- [The Wax Museum Thaw](https://promptbookapp.github.io/prompts/the-wax-museum-thaw/)
-- [The Gallium Chrysalis Unfurl](https://promptbookapp.github.io/prompts/the-gallium-chrysalis-unfurl/)
-- [The Salted Caramel Mille-Feuille Cascade](https://promptbookapp.github.io/prompts/the-salted-caramel-mille-feuille-cascade/)
-- [The Harvest Mouse Blossom Ascent](https://promptbookapp.github.io/prompts/the-harvest-mouse-blossom-ascent/)
