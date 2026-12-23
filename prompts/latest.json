@@ -1,5 +1,21 @@
 [
  {
+  "title": "The Alpine Ibex Ridge Traverse",
+  "slug": "the-alpine-ibex-ridge-traverse",
+  "url": "https://promptbookapp.github.io/prompts/the-alpine-ibex-ridge-traverse/",
+  "category": "Nature & Wildlife",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797987681667-the-alpine-ibex-ridge-traverse.jpg",
+  "date": "2026-12-23"
+ },
+ {
+  "title": "The Sizzling Scallion Chili Splash",
+  "slug": "the-sizzling-scallion-chili-splash",
+  "url": "https://promptbookapp.github.io/prompts/the-sizzling-scallion-chili-splash/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797980574658-the-sizzling-scallion-chili-splash.jpg",
+  "date": "2026-12-22"
+ },
+ {
   "title": "The Golden Vault Heist",
   "slug": "the-golden-vault-heist",
   "url": "https://promptbookapp.github.io/prompts/the-golden-vault-heist/",
@@ -77,22 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-mycelial-spore-siphon/",
   "category": "Sci-Fi & Fantasy",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797922862533-the-mycelial-spore-siphon.jpg",
-  "date": "2026-12-22"
- },
- {
-  "title": "The Obsidian Pendulum",
-  "slug": "the-obsidian-pendulum",
-  "url": "https://promptbookapp.github.io/prompts/the-obsidian-pendulum/",
-  "category": "Abstract & Surreal",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797915665430-the-obsidian-pendulum.jpg",
-  "date": "2026-12-22"
- },
- {
-  "title": "The Torched Yuzu Meringue Swirl",
-  "slug": "the-torched-yuzu-meringue-swirl",
-  "url": "https://promptbookapp.github.io/prompts/the-torched-yuzu-meringue-swirl/",
-  "category": "Product & Food",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797908658843-the-torched-yuzu-meringue-swirl.jpg",
   "date": "2026-12-22"
  }
 ]

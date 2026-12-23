@@ -10,6 +10,8 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Alpine Ibex Ridge Traverse](https://promptbookapp.github.io/prompts/the-alpine-ibex-ridge-traverse/)
+- [The Sizzling Scallion Chili Splash](https://promptbookapp.github.io/prompts/the-sizzling-scallion-chili-splash/)
 - [The Golden Vault Heist](https://promptbookapp.github.io/prompts/the-golden-vault-heist/)
 - [The Neon Rain Courier](https://promptbookapp.github.io/prompts/the-neon-rain-courier/)
 - [The Woodland Barista Spill](https://promptbookapp.github.io/prompts/the-woodland-barista-spill/)
@@ -58,5 +60,3 @@
 - [The Gallium Chrysalis Unfurl](https://promptbookapp.github.io/prompts/the-gallium-chrysalis-unfurl/)
 - [The Salted Caramel Mille-Feuille Cascade](https://promptbookapp.github.io/prompts/the-salted-caramel-mille-feuille-cascade/)
 - [The Harvest Mouse Blossom Ascent](https://promptbookapp.github.io/prompts/the-harvest-mouse-blossom-ascent/)
-- [The Honey Onyx Partition](https://promptbookapp.github.io/prompts/the-honey-onyx-partition/)
-- [The Saffron Paella Frizzle](https://promptbookapp.github.io/prompts/the-saffron-paella-frizzle/)
