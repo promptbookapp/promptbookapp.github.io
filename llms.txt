@@ -10,6 +10,8 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Searing Wagyu Butter Baste](https://promptbookapp.github.io/prompts/the-searing-wagyu-butter-baste/)
+- [The Thorny Devil Dew Channel](https://promptbookapp.github.io/prompts/the-thorny-devil-dew-channel/)
 - [The Crystalline Archivist](https://promptbookapp.github.io/prompts/the-crystalline-archivist/)
 - [The Master Bowyer's Workshop](https://promptbookapp.github.io/prompts/the-master-bowyer-s-workshop/)
 - [The Emerald Silk Roadster](https://promptbookapp.github.io/prompts/the-emerald-silk-roadster/)
@@ -58,5 +60,3 @@
 - [The Weaver's Acacia Knot](https://promptbookapp.github.io/prompts/the-weaver-s-acacia-knot/)
 - [The Penthouse Helipad Pigeon Feast](https://promptbookapp.github.io/prompts/the-penthouse-helipad-pigeon-feast/)
 - [The Attic Patchwork Keepsake](https://promptbookapp.github.io/prompts/the-attic-patchwork-keepsake/)
-- [The Prehistoric Shark Timeline](https://promptbookapp.github.io/prompts/the-prehistoric-shark-timeline/)
-- [The Ottoman Horn Bowyer](https://promptbookapp.github.io/prompts/the-ottoman-horn-bowyer/)
