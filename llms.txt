@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Autumn Fox Leap](https://promptbookapp.github.io/prompts/the-autumn-fox-leap/)
+- [The Pulsar Dust Harvester](https://promptbookapp.github.io/prompts/the-pulsar-dust-harvester/)
+- [The Bronze Scribe's Cuneiform Tablet](https://promptbookapp.github.io/prompts/the-bronze-scribe-s-cuneiform-tablet/)
 - [The Pistachio Baklava Syrup Drench](https://promptbookapp.github.io/prompts/the-pistachio-baklava-syrup-drench/)
 - [The Supercar Valet Drop](https://promptbookapp.github.io/prompts/the-supercar-valet-drop/)
 - [The Million Pound Cloud Drop](https://promptbookapp.github.io/prompts/the-million-pound-cloud-drop/)
@@ -57,6 +60,3 @@
 - [The Skyway Origami Courier](https://promptbookapp.github.io/prompts/the-skyway-origami-courier/)
 - [The Minos Labyrinth Warden](https://promptbookapp.github.io/prompts/the-minos-labyrinth-warden/)
 - [The Coral Reef Clockmaker](https://promptbookapp.github.io/prompts/the-coral-reef-clockmaker/)
-- [The Rammed Earth Pivot Threshold](https://promptbookapp.github.io/prompts/the-rammed-earth-pivot-threshold/)
-- [The Hazelnut Automaton Clockmaker](https://promptbookapp.github.io/prompts/the-hazelnut-automaton-clockmaker/)
-- [The Smoked Lavender Affogato Pour](https://promptbookapp.github.io/prompts/the-smoked-lavender-affogato-pour/)

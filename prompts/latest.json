@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Autumn Fox Leap",
+  "slug": "the-autumn-fox-leap",
+  "url": "https://promptbookapp.github.io/prompts/the-autumn-fox-leap/",
+  "category": "Animal Content",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798088766711-the-autumn-fox-leap.jpg",
+  "date": "2026-12-24"
+ },
+ {
+  "title": "The Pulsar Dust Harvester",
+  "slug": "the-pulsar-dust-harvester",
+  "url": "https://promptbookapp.github.io/prompts/the-pulsar-dust-harvester/",
+  "category": "Space & Astronomy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798081311145-the-pulsar-dust-harvester.jpg",
+  "date": "2026-12-24"
+ },
+ {
+  "title": "The Bronze Scribe's Cuneiform Tablet",
+  "slug": "the-bronze-scribe-s-cuneiform-tablet",
+  "url": "https://promptbookapp.github.io/prompts/the-bronze-scribe-s-cuneiform-tablet/",
+  "category": "Mythology & History",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798074061793-the-bronze-scribe-s-cuneiform-tablet.jpg",
+  "date": "2026-12-24"
+ },
+ {
   "title": "The Pistachio Baklava Syrup Drench",
   "slug": "the-pistachio-baklava-syrup-drench",
   "url": "https://promptbookapp.github.io/prompts/the-pistachio-baklava-syrup-drench/",
@@ -70,29 +94,5 @@
   "category": "Horror & Dark",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797994880161-the-porcelain-doll-maker-s-crypt.jpg",
   "date": "2026-12-23"
- },
- {
-  "title": "The Alpine Ibex Ridge Traverse",
-  "slug": "the-alpine-ibex-ridge-traverse",
-  "url": "https://promptbookapp.github.io/prompts/the-alpine-ibex-ridge-traverse/",
-  "category": "Nature & Wildlife",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797987681667-the-alpine-ibex-ridge-traverse.jpg",
-  "date": "2026-12-23"
- },
- {
-  "title": "The Sizzling Scallion Chili Splash",
-  "slug": "the-sizzling-scallion-chili-splash",
-  "url": "https://promptbookapp.github.io/prompts/the-sizzling-scallion-chili-splash/",
-  "category": "Cooking & Recipes",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797980574658-the-sizzling-scallion-chili-splash.jpg",
-  "date": "2026-12-22"
- },
- {
-  "title": "The Golden Vault Heist",
-  "slug": "the-golden-vault-heist",
-  "url": "https://promptbookapp.github.io/prompts/the-golden-vault-heist/",
-  "category": "Prince Yellow",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797973288757-the-golden-vault-heist.jpg",
-  "date": "2026-12-22"
  }
 ]
