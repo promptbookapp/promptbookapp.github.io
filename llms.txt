@@ -10,6 +10,12 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Crystalline Archivist](https://promptbookapp.github.io/prompts/the-crystalline-archivist/)
+- [The Master Bowyer's Workshop](https://promptbookapp.github.io/prompts/the-master-bowyer-s-workshop/)
+- [The Emerald Silk Roadster](https://promptbookapp.github.io/prompts/the-emerald-silk-roadster/)
+- [The Cuttlefish Chromatic Pulse](https://promptbookapp.github.io/prompts/the-cuttlefish-chromatic-pulse/)
+- [The Old Watchmaker's Reunion Gift](https://promptbookapp.github.io/prompts/the-old-watchmaker-s-reunion-gift/)
+- [The Porcelain Cryptiderm](https://promptbookapp.github.io/prompts/the-porcelain-cryptiderm/)
 - [The Autumn Fox Leap](https://promptbookapp.github.io/prompts/the-autumn-fox-leap/)
 - [The Pulsar Dust Harvester](https://promptbookapp.github.io/prompts/the-pulsar-dust-harvester/)
 - [The Bronze Scribe's Cuneiform Tablet](https://promptbookapp.github.io/prompts/the-bronze-scribe-s-cuneiform-tablet/)
@@ -54,9 +60,3 @@
 - [The Attic Patchwork Keepsake](https://promptbookapp.github.io/prompts/the-attic-patchwork-keepsake/)
 - [The Prehistoric Shark Timeline](https://promptbookapp.github.io/prompts/the-prehistoric-shark-timeline/)
 - [The Ottoman Horn Bowyer](https://promptbookapp.github.io/prompts/the-ottoman-horn-bowyer/)
-- [The Prismatic Cornea Calibration](https://promptbookapp.github.io/prompts/the-prismatic-cornea-calibration/)
-- [The Matera Twilight Staircase](https://promptbookapp.github.io/prompts/the-matera-twilight-staircase/)
-- [The Apothecary's Leaded Specimen](https://promptbookapp.github.io/prompts/the-apothecary-s-leaded-specimen/)
-- [The Skyway Origami Courier](https://promptbookapp.github.io/prompts/the-skyway-origami-courier/)
-- [The Minos Labyrinth Warden](https://promptbookapp.github.io/prompts/the-minos-labyrinth-warden/)
-- [The Coral Reef Clockmaker](https://promptbookapp.github.io/prompts/the-coral-reef-clockmaker/)

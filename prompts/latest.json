@@ -1,5 +1,53 @@
 [
  {
+  "title": "The Crystalline Archivist",
+  "slug": "the-crystalline-archivist",
+  "url": "https://promptbookapp.github.io/prompts/the-crystalline-archivist/",
+  "category": "Sci-Fi & Fantasy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798132260265-the-crystalline-archivist.jpg",
+  "date": "2026-12-24"
+ },
+ {
+  "title": "The Master Bowyer's Workshop",
+  "slug": "the-master-bowyer-s-workshop",
+  "url": "https://promptbookapp.github.io/prompts/the-master-bowyer-s-workshop/",
+  "category": "Islamic Art",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798124511276-the-master-bowyer-s-workshop.jpg",
+  "date": "2026-12-24"
+ },
+ {
+  "title": "The Emerald Silk Roadster",
+  "slug": "the-emerald-silk-roadster",
+  "url": "https://promptbookapp.github.io/prompts/the-emerald-silk-roadster/",
+  "category": "Luxury Car",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798117281465-the-emerald-silk-roadster.jpg",
+  "date": "2026-12-24"
+ },
+ {
+  "title": "The Cuttlefish Chromatic Pulse",
+  "slug": "the-cuttlefish-chromatic-pulse",
+  "url": "https://promptbookapp.github.io/prompts/the-cuttlefish-chromatic-pulse/",
+  "category": "Underwater World",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798110158442-the-cuttlefish-chromatic-pulse.jpg",
+  "date": "2026-12-24"
+ },
+ {
+  "title": "The Old Watchmaker's Reunion Gift",
+  "slug": "the-old-watchmaker-s-reunion-gift",
+  "url": "https://promptbookapp.github.io/prompts/the-old-watchmaker-s-reunion-gift/",
+  "category": "Emotional Stories",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798103129700-the-old-watchmaker-s-reunion-gift.jpg",
+  "date": "2026-12-24"
+ },
+ {
+  "title": "The Porcelain Cryptiderm",
+  "slug": "the-porcelain-cryptiderm",
+  "url": "https://promptbookapp.github.io/prompts/the-porcelain-cryptiderm/",
+  "category": "Horror & Dark",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798102151457-the-porcelain-cryptiderm.jpg",
+  "date": "2026-12-24"
+ },
+ {
   "title": "The Autumn Fox Leap",
   "slug": "the-autumn-fox-leap",
   "url": "https://promptbookapp.github.io/prompts/the-autumn-fox-leap/",
@@ -45,54 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-million-pound-cloud-drop/",
   "category": "Stickman Facts",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798052745585-the-million-pound-cloud-drop.jpg",
-  "date": "2026-12-23"
- },
- {
-  "title": "The Brutalist Monastic Cloister",
-  "slug": "the-brutalist-monastic-cloister",
-  "url": "https://promptbookapp.github.io/prompts/the-brutalist-monastic-cloister/",
-  "category": "Architecture & Interiors",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798045566020-the-brutalist-monastic-cloister.jpg",
-  "date": "2026-12-23"
- },
- {
-  "title": "The Terrarium Cog Railway",
-  "slug": "the-terrarium-cog-railway",
-  "url": "https://promptbookapp.github.io/prompts/the-terrarium-cog-railway/",
-  "category": "Miniature & 3D",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798023781795-the-terrarium-cog-railway.jpg",
-  "date": "2026-12-23"
- },
- {
-  "title": "The Deep Sea Bone Eater Worm",
-  "slug": "the-deep-sea-bone-eater-worm",
-  "url": "https://promptbookapp.github.io/prompts/the-deep-sea-bone-eater-worm/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798016485086-the-deep-sea-bone-eater-worm.jpg",
-  "date": "2026-12-23"
- },
- {
-  "title": "The Golden Caviar Vault Bath",
-  "slug": "the-golden-caviar-vault-bath",
-  "url": "https://promptbookapp.github.io/prompts/the-golden-caviar-vault-bath/",
-  "category": "Eccentric Luxury Skits",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798009565454-the-golden-caviar-vault-bath.jpg",
-  "date": "2026-12-23"
- },
- {
-  "title": "The Celestial Astrolabe Scholar",
-  "slug": "the-celestial-astrolabe-scholar",
-  "url": "https://promptbookapp.github.io/prompts/the-celestial-astrolabe-scholar/",
-  "category": "Islamic Art",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798002211302-the-celestial-astrolabe-scholar.jpg",
-  "date": "2026-12-23"
- },
- {
-  "title": "The Porcelain Doll Maker's Crypt",
-  "slug": "the-porcelain-doll-maker-s-crypt",
-  "url": "https://promptbookapp.github.io/prompts/the-porcelain-doll-maker-s-crypt/",
-  "category": "Horror & Dark",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1797994880161-the-porcelain-doll-maker-s-crypt.jpg",
   "date": "2026-12-23"
  }
 ]
