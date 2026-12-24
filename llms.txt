@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Pistachio Baklava Syrup Drench](https://promptbookapp.github.io/prompts/the-pistachio-baklava-syrup-drench/)
+- [The Supercar Valet Drop](https://promptbookapp.github.io/prompts/the-supercar-valet-drop/)
+- [The Million Pound Cloud Drop](https://promptbookapp.github.io/prompts/the-million-pound-cloud-drop/)
 - [The Brutalist Monastic Cloister](https://promptbookapp.github.io/prompts/the-brutalist-monastic-cloister/)
 - [The Terrarium Cog Railway](https://promptbookapp.github.io/prompts/the-terrarium-cog-railway/)
 - [The Deep Sea Bone Eater Worm](https://promptbookapp.github.io/prompts/the-deep-sea-bone-eater-worm/)
@@ -57,6 +60,3 @@
 - [The Rammed Earth Pivot Threshold](https://promptbookapp.github.io/prompts/the-rammed-earth-pivot-threshold/)
 - [The Hazelnut Automaton Clockmaker](https://promptbookapp.github.io/prompts/the-hazelnut-automaton-clockmaker/)
 - [The Smoked Lavender Affogato Pour](https://promptbookapp.github.io/prompts/the-smoked-lavender-affogato-pour/)
-- [The Vacuum Tube Ignition](https://promptbookapp.github.io/prompts/the-vacuum-tube-ignition/)
-- [The Jovian Aerogel Harvester](https://promptbookapp.github.io/prompts/the-jovian-aerogel-harvester/)
-- [The Glacial Meltwater Boof](https://promptbookapp.github.io/prompts/the-glacial-meltwater-boof/)
