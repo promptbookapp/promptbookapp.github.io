@@ -10,6 +10,10 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Circuitry Orchid Cultivator](https://promptbookapp.github.io/prompts/the-circuitry-orchid-cultivator/)
+- [The Floating Tea House](https://promptbookapp.github.io/prompts/the-floating-tea-house/)
+- [The Chrome Fountain Jerk](https://promptbookapp.github.io/prompts/the-chrome-fountain-jerk/)
+- [The Velodrome Banking Sprint](https://promptbookapp.github.io/prompts/the-velodrome-banking-sprint/)
 - [The Searing Wagyu Butter Baste](https://promptbookapp.github.io/prompts/the-searing-wagyu-butter-baste/)
 - [The Thorny Devil Dew Channel](https://promptbookapp.github.io/prompts/the-thorny-devil-dew-channel/)
 - [The Crystalline Archivist](https://promptbookapp.github.io/prompts/the-crystalline-archivist/)
@@ -56,7 +60,3 @@
 - [The Overweight Pug Skateboard Bail](https://promptbookapp.github.io/prompts/the-overweight-pug-skateboard-bail/)
 - [The Obsidian Cliff Parkour Ascent](https://promptbookapp.github.io/prompts/the-obsidian-cliff-parkour-ascent/)
 - [The Fjordland Grand Tourer Awakening](https://promptbookapp.github.io/prompts/the-fjordland-grand-tourer-awakening/)
-- [The Charred Rosemary Focaccia Dimple](https://promptbookapp.github.io/prompts/the-charred-rosemary-focaccia-dimple/)
-- [The Weaver's Acacia Knot](https://promptbookapp.github.io/prompts/the-weaver-s-acacia-knot/)
-- [The Penthouse Helipad Pigeon Feast](https://promptbookapp.github.io/prompts/the-penthouse-helipad-pigeon-feast/)
-- [The Attic Patchwork Keepsake](https://promptbookapp.github.io/prompts/the-attic-patchwork-keepsake/)

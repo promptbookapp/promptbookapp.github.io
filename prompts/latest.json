@@ -1,5 +1,37 @@
 [
  {
+  "title": "The Circuitry Orchid Cultivator",
+  "slug": "the-circuitry-orchid-cultivator",
+  "url": "https://promptbookapp.github.io/prompts/the-circuitry-orchid-cultivator/",
+  "category": "Cyberpunk",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798174876784-the-circuitry-orchid-cultivator.jpg",
+  "date": "2026-12-25"
+ },
+ {
+  "title": "The Floating Tea House",
+  "slug": "the-floating-tea-house",
+  "url": "https://promptbookapp.github.io/prompts/the-floating-tea-house/",
+  "category": "Anime",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798167838794-the-floating-tea-house.jpg",
+  "date": "2026-12-08"
+ },
+ {
+  "title": "The Chrome Fountain Jerk",
+  "slug": "the-chrome-fountain-jerk",
+  "url": "https://promptbookapp.github.io/prompts/the-chrome-fountain-jerk/",
+  "category": "Retro & Vintage",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798160645022-the-chrome-fountain-jerk.jpg",
+  "date": "2026-12-25"
+ },
+ {
+  "title": "The Velodrome Banking Sprint",
+  "slug": "the-velodrome-banking-sprint",
+  "url": "https://promptbookapp.github.io/prompts/the-velodrome-banking-sprint/",
+  "category": "Sports & Action",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798153368533-the-velodrome-banking-sprint.jpg",
+  "date": "2026-12-24"
+ },
+ {
   "title": "The Searing Wagyu Butter Baste",
   "slug": "the-searing-wagyu-butter-baste",
   "url": "https://promptbookapp.github.io/prompts/the-searing-wagyu-butter-baste/",
@@ -62,37 +94,5 @@
   "category": "Horror & Dark",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798102151457-the-porcelain-cryptiderm.jpg",
   "date": "2026-12-24"
- },
- {
-  "title": "The Autumn Fox Leap",
-  "slug": "the-autumn-fox-leap",
-  "url": "https://promptbookapp.github.io/prompts/the-autumn-fox-leap/",
-  "category": "Animal Content",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798088766711-the-autumn-fox-leap.jpg",
-  "date": "2026-12-24"
- },
- {
-  "title": "The Pulsar Dust Harvester",
-  "slug": "the-pulsar-dust-harvester",
-  "url": "https://promptbookapp.github.io/prompts/the-pulsar-dust-harvester/",
-  "category": "Space & Astronomy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798081311145-the-pulsar-dust-harvester.jpg",
-  "date": "2026-12-24"
- },
- {
-  "title": "The Bronze Scribe's Cuneiform Tablet",
-  "slug": "the-bronze-scribe-s-cuneiform-tablet",
-  "url": "https://promptbookapp.github.io/prompts/the-bronze-scribe-s-cuneiform-tablet/",
-  "category": "Mythology & History",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798074061793-the-bronze-scribe-s-cuneiform-tablet.jpg",
-  "date": "2026-12-24"
- },
- {
-  "title": "The Pistachio Baklava Syrup Drench",
-  "slug": "the-pistachio-baklava-syrup-drench",
-  "url": "https://promptbookapp.github.io/prompts/the-pistachio-baklava-syrup-drench/",
-  "category": "Cooking & Recipes",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798066957538-the-pistachio-baklava-syrup-drench.jpg",
-  "date": "2026-12-23"
  }
 ]
