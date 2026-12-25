@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Neon Ramen Chef](https://promptbookapp.github.io/prompts/the-neon-ramen-chef/)
+- [The Saffron Honeycomb Pour](https://promptbookapp.github.io/prompts/the-saffron-honeycomb-pour/)
+- [The Overweight Pigeon Bakery Heist](https://promptbookapp.github.io/prompts/the-overweight-pigeon-bakery-heist/)
 - [The Molten Amber Chrysalis](https://promptbookapp.github.io/prompts/the-molten-amber-chrysalis/)
 - [The Bosphorus Dawn Crossing](https://promptbookapp.github.io/prompts/the-bosphorus-dawn-crossing/)
 - [The Truffle Fountain Croissant](https://promptbookapp.github.io/prompts/the-truffle-fountain-croissant/)
@@ -57,6 +60,3 @@
 - [The Bioluminescent Angler Nursery](https://promptbookapp.github.io/prompts/the-bioluminescent-angler-nursery/)
 - [The Chefchaouen Indigo Weaver](https://promptbookapp.github.io/prompts/the-chefchaouen-indigo-weaver/)
 - [The Mexica Featherwork Artisan](https://promptbookapp.github.io/prompts/the-mexica-featherwork-artisan/)
-- [The Basalt Courtyard Glider](https://promptbookapp.github.io/prompts/the-basalt-courtyard-glider/)
-- [The Jovian Acoustic Resonance](https://promptbookapp.github.io/prompts/the-jovian-acoustic-resonance/)
-- [The Arctic Fox Winter Hunt](https://promptbookapp.github.io/prompts/the-arctic-fox-winter-hunt/)

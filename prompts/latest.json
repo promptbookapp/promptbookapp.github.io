@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Neon Ramen Chef",
+  "slug": "the-neon-ramen-chef",
+  "url": "https://promptbookapp.github.io/prompts/the-neon-ramen-chef/",
+  "category": "Cyberpunk",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798225567135-the-neon-ramen-chef.jpg",
+  "date": "2026-12-25"
+ },
+ {
+  "title": "The Saffron Honeycomb Pour",
+  "slug": "the-saffron-honeycomb-pour",
+  "url": "https://promptbookapp.github.io/prompts/the-saffron-honeycomb-pour/",
+  "category": "Product & Food",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798218077154-the-saffron-honeycomb-pour.jpg",
+  "date": "2026-12-25"
+ },
+ {
+  "title": "The Overweight Pigeon Bakery Heist",
+  "slug": "the-overweight-pigeon-bakery-heist",
+  "url": "https://promptbookapp.github.io/prompts/the-overweight-pigeon-bakery-heist/",
+  "category": "Funny Animation",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798210876991-the-overweight-pigeon-bakery-heist.jpg",
+  "date": "2026-12-16"
+ },
+ {
   "title": "The Molten Amber Chrysalis",
   "slug": "the-molten-amber-chrysalis",
   "url": "https://promptbookapp.github.io/prompts/the-molten-amber-chrysalis/",
@@ -69,30 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-velodrome-banking-sprint/",
   "category": "Sports & Action",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798153368533-the-velodrome-banking-sprint.jpg",
-  "date": "2026-12-24"
- },
- {
-  "title": "The Searing Wagyu Butter Baste",
-  "slug": "the-searing-wagyu-butter-baste",
-  "url": "https://promptbookapp.github.io/prompts/the-searing-wagyu-butter-baste/",
-  "category": "Product & Food",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798146250115-the-searing-wagyu-butter-baste.jpg",
-  "date": "2026-12-24"
- },
- {
-  "title": "The Thorny Devil Dew Channel",
-  "slug": "the-thorny-devil-dew-channel",
-  "url": "https://promptbookapp.github.io/prompts/the-thorny-devil-dew-channel/",
-  "category": "Nature & Wildlife",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798138973199-the-thorny-devil-dew-channel.jpg",
-  "date": "2026-12-24"
- },
- {
-  "title": "The Crystalline Archivist",
-  "slug": "the-crystalline-archivist",
-  "url": "https://promptbookapp.github.io/prompts/the-crystalline-archivist/",
-  "category": "Sci-Fi & Fantasy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798132260265-the-crystalline-archivist.jpg",
   "date": "2026-12-24"
  }
 ]
