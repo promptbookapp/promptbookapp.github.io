@@ -1,5 +1,45 @@
 [
  {
+  "title": "The Molten Amber Chrysalis",
+  "slug": "the-molten-amber-chrysalis",
+  "url": "https://promptbookapp.github.io/prompts/the-molten-amber-chrysalis/",
+  "category": "Abstract & Surreal",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798203778320-the-molten-amber-chrysalis.jpg",
+  "date": "2026-12-25"
+ },
+ {
+  "title": "The Bosphorus Dawn Crossing",
+  "slug": "the-bosphorus-dawn-crossing",
+  "url": "https://promptbookapp.github.io/prompts/the-bosphorus-dawn-crossing/",
+  "category": "Travel & Cities",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798196634172-the-bosphorus-dawn-crossing.jpg",
+  "date": "2026-12-25"
+ },
+ {
+  "title": "The Truffle Fountain Croissant",
+  "slug": "the-truffle-fountain-croissant",
+  "url": "https://promptbookapp.github.io/prompts/the-truffle-fountain-croissant/",
+  "category": "Eccentric Luxury Skits",
+  "image": "",
+  "date": "2026-12-25"
+ },
+ {
+  "title": "The Golden Tarmac Champagne Cascade",
+  "slug": "the-golden-tarmac-champagne-cascade",
+  "url": "https://promptbookapp.github.io/prompts/the-golden-tarmac-champagne-cascade/",
+  "category": "Eccentric Luxury Skits",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798189110924-the-golden-tarmac-champagne-cascade.jpg",
+  "date": "2026-12-25"
+ },
+ {
+  "title": "The Mossy Clockwork Greenhouse",
+  "slug": "the-mossy-clockwork-greenhouse",
+  "url": "https://promptbookapp.github.io/prompts/the-mossy-clockwork-greenhouse/",
+  "category": "Miniature & 3D",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798182061668-the-mossy-clockwork-greenhouse.jpg",
+  "date": "2026-12-25"
+ },
+ {
   "title": "The Circuitry Orchid Cultivator",
   "slug": "the-circuitry-orchid-cultivator",
   "url": "https://promptbookapp.github.io/prompts/the-circuitry-orchid-cultivator/",
@@ -53,46 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-crystalline-archivist/",
   "category": "Sci-Fi & Fantasy",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798132260265-the-crystalline-archivist.jpg",
-  "date": "2026-12-24"
- },
- {
-  "title": "The Master Bowyer's Workshop",
-  "slug": "the-master-bowyer-s-workshop",
-  "url": "https://promptbookapp.github.io/prompts/the-master-bowyer-s-workshop/",
-  "category": "Islamic Art",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798124511276-the-master-bowyer-s-workshop.jpg",
-  "date": "2026-12-24"
- },
- {
-  "title": "The Emerald Silk Roadster",
-  "slug": "the-emerald-silk-roadster",
-  "url": "https://promptbookapp.github.io/prompts/the-emerald-silk-roadster/",
-  "category": "Luxury Car",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798117281465-the-emerald-silk-roadster.jpg",
-  "date": "2026-12-24"
- },
- {
-  "title": "The Cuttlefish Chromatic Pulse",
-  "slug": "the-cuttlefish-chromatic-pulse",
-  "url": "https://promptbookapp.github.io/prompts/the-cuttlefish-chromatic-pulse/",
-  "category": "Underwater World",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798110158442-the-cuttlefish-chromatic-pulse.jpg",
-  "date": "2026-12-24"
- },
- {
-  "title": "The Old Watchmaker's Reunion Gift",
-  "slug": "the-old-watchmaker-s-reunion-gift",
-  "url": "https://promptbookapp.github.io/prompts/the-old-watchmaker-s-reunion-gift/",
-  "category": "Emotional Stories",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798103129700-the-old-watchmaker-s-reunion-gift.jpg",
-  "date": "2026-12-24"
- },
- {
-  "title": "The Porcelain Cryptiderm",
-  "slug": "the-porcelain-cryptiderm",
-  "url": "https://promptbookapp.github.io/prompts/the-porcelain-cryptiderm/",
-  "category": "Horror & Dark",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798102151457-the-porcelain-cryptiderm.jpg",
   "date": "2026-12-24"
  }
 ]

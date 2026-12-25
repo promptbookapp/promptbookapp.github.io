@@ -10,6 +10,11 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Molten Amber Chrysalis](https://promptbookapp.github.io/prompts/the-molten-amber-chrysalis/)
+- [The Bosphorus Dawn Crossing](https://promptbookapp.github.io/prompts/the-bosphorus-dawn-crossing/)
+- [The Truffle Fountain Croissant](https://promptbookapp.github.io/prompts/the-truffle-fountain-croissant/)
+- [The Golden Tarmac Champagne Cascade](https://promptbookapp.github.io/prompts/the-golden-tarmac-champagne-cascade/)
+- [The Mossy Clockwork Greenhouse](https://promptbookapp.github.io/prompts/the-mossy-clockwork-greenhouse/)
 - [The Circuitry Orchid Cultivator](https://promptbookapp.github.io/prompts/the-circuitry-orchid-cultivator/)
 - [The Floating Tea House](https://promptbookapp.github.io/prompts/the-floating-tea-house/)
 - [The Chrome Fountain Jerk](https://promptbookapp.github.io/prompts/the-chrome-fountain-jerk/)
@@ -55,8 +60,3 @@
 - [The Basalt Courtyard Glider](https://promptbookapp.github.io/prompts/the-basalt-courtyard-glider/)
 - [The Jovian Acoustic Resonance](https://promptbookapp.github.io/prompts/the-jovian-acoustic-resonance/)
 - [The Arctic Fox Winter Hunt](https://promptbookapp.github.io/prompts/the-arctic-fox-winter-hunt/)
-- [The Mercury Origami Crane](https://promptbookapp.github.io/prompts/the-mercury-origami-crane/)
-- [The Ruby Chandelier Toast](https://promptbookapp.github.io/prompts/the-ruby-chandelier-toast/)
-- [The Overweight Pug Skateboard Bail](https://promptbookapp.github.io/prompts/the-overweight-pug-skateboard-bail/)
-- [The Obsidian Cliff Parkour Ascent](https://promptbookapp.github.io/prompts/the-obsidian-cliff-parkour-ascent/)
-- [The Fjordland Grand Tourer Awakening](https://promptbookapp.github.io/prompts/the-fjordland-grand-tourer-awakening/)
