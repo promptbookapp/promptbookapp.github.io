@@ -1,5 +1,21 @@
 [
  {
+  "title": "The Wild Mushroom Tart",
+  "slug": "the-wild-mushroom-tart",
+  "url": "https://promptbookapp.github.io/prompts/the-wild-mushroom-tart/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798239665578-the-wild-mushroom-tart.jpg",
+  "date": "2026-12-25"
+ },
+ {
+  "title": "The Chameleon Puzzle Panic",
+  "slug": "the-chameleon-puzzle-panic",
+  "url": "https://promptbookapp.github.io/prompts/the-chameleon-puzzle-panic/",
+  "category": "Funny Animation",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798232557606-the-chameleon-puzzle-panic.jpg",
+  "date": "2026-12-25"
+ },
+ {
   "title": "The Neon Ramen Chef",
   "slug": "the-neon-ramen-chef",
   "url": "https://promptbookapp.github.io/prompts/the-neon-ramen-chef/",
@@ -78,21 +94,5 @@
   "category": "Anime",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798167838794-the-floating-tea-house.jpg",
   "date": "2026-12-08"
- },
- {
-  "title": "The Chrome Fountain Jerk",
-  "slug": "the-chrome-fountain-jerk",
-  "url": "https://promptbookapp.github.io/prompts/the-chrome-fountain-jerk/",
-  "category": "Retro & Vintage",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798160645022-the-chrome-fountain-jerk.jpg",
-  "date": "2026-12-25"
- },
- {
-  "title": "The Velodrome Banking Sprint",
-  "slug": "the-velodrome-banking-sprint",
-  "url": "https://promptbookapp.github.io/prompts/the-velodrome-banking-sprint/",
-  "category": "Sports & Action",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798153368533-the-velodrome-banking-sprint.jpg",
-  "date": "2026-12-24"
  }
 ]

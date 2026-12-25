@@ -10,6 +10,8 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Wild Mushroom Tart](https://promptbookapp.github.io/prompts/the-wild-mushroom-tart/)
+- [The Chameleon Puzzle Panic](https://promptbookapp.github.io/prompts/the-chameleon-puzzle-panic/)
 - [The Neon Ramen Chef](https://promptbookapp.github.io/prompts/the-neon-ramen-chef/)
 - [The Saffron Honeycomb Pour](https://promptbookapp.github.io/prompts/the-saffron-honeycomb-pour/)
 - [The Overweight Pigeon Bakery Heist](https://promptbookapp.github.io/prompts/the-overweight-pigeon-bakery-heist/)
@@ -58,5 +60,3 @@
 - [The Torched Yuzu Meringue Swirl](https://promptbookapp.github.io/prompts/the-torched-yuzu-meringue-swirl/)
 - [The Highland Otter Pebble Roll](https://promptbookapp.github.io/prompts/the-highland-otter-pebble-roll/)
 - [The Bioluminescent Angler Nursery](https://promptbookapp.github.io/prompts/the-bioluminescent-angler-nursery/)
-- [The Chefchaouen Indigo Weaver](https://promptbookapp.github.io/prompts/the-chefchaouen-indigo-weaver/)
-- [The Mexica Featherwork Artisan](https://promptbookapp.github.io/prompts/the-mexica-featherwork-artisan/)
