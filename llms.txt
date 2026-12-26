@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Weaver's Parting Gift](https://promptbookapp.github.io/prompts/the-weaver-s-parting-gift/)
+- [The Bioluminescent Jellyfish Symphony](https://promptbookapp.github.io/prompts/the-bioluminescent-jellyfish-symphony/)
+- [The Cryptic Taxidermist's Final Stitch](https://promptbookapp.github.io/prompts/the-cryptic-taxidermist-s-final-stitch/)
 - [The Wild Mushroom Tart](https://promptbookapp.github.io/prompts/the-wild-mushroom-tart/)
 - [The Chameleon Puzzle Panic](https://promptbookapp.github.io/prompts/the-chameleon-puzzle-panic/)
 - [The Neon Ramen Chef](https://promptbookapp.github.io/prompts/the-neon-ramen-chef/)
@@ -57,6 +60,3 @@
 - [The Fluted Travertine Solarium Sweep](https://promptbookapp.github.io/prompts/the-fluted-travertine-solarium-sweep/)
 - [The Mycelial Spore Siphon](https://promptbookapp.github.io/prompts/the-mycelial-spore-siphon/)
 - [The Obsidian Pendulum](https://promptbookapp.github.io/prompts/the-obsidian-pendulum/)
-- [The Torched Yuzu Meringue Swirl](https://promptbookapp.github.io/prompts/the-torched-yuzu-meringue-swirl/)
-- [The Highland Otter Pebble Roll](https://promptbookapp.github.io/prompts/the-highland-otter-pebble-roll/)
-- [The Bioluminescent Angler Nursery](https://promptbookapp.github.io/prompts/the-bioluminescent-angler-nursery/)

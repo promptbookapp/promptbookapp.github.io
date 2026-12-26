@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Weaver's Parting Gift",
+  "slug": "the-weaver-s-parting-gift",
+  "url": "https://promptbookapp.github.io/prompts/the-weaver-s-parting-gift/",
+  "category": "Emotional Stories",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798261567463-the-weaver-s-parting-gift.jpg",
+  "date": "2026-12-26"
+ },
+ {
+  "title": "The Bioluminescent Jellyfish Symphony",
+  "slug": "the-bioluminescent-jellyfish-symphony",
+  "url": "https://promptbookapp.github.io/prompts/the-bioluminescent-jellyfish-symphony/",
+  "category": "Underwater World",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798254659870-the-bioluminescent-jellyfish-symphony.jpg",
+  "date": "2026-12-06"
+ },
+ {
+  "title": "The Cryptic Taxidermist's Final Stitch",
+  "slug": "the-cryptic-taxidermist-s-final-stitch",
+  "url": "https://promptbookapp.github.io/prompts/the-cryptic-taxidermist-s-final-stitch/",
+  "category": "Horror & Dark",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798246904603-the-cryptic-taxidermist-s-final-stitch.jpg",
+  "date": "2026-12-26"
+ },
+ {
   "title": "The Wild Mushroom Tart",
   "slug": "the-wild-mushroom-tart",
   "url": "https://promptbookapp.github.io/prompts/the-wild-mushroom-tart/",
@@ -70,29 +94,5 @@
   "category": "Eccentric Luxury Skits",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798189110924-the-golden-tarmac-champagne-cascade.jpg",
   "date": "2026-12-25"
- },
- {
-  "title": "The Mossy Clockwork Greenhouse",
-  "slug": "the-mossy-clockwork-greenhouse",
-  "url": "https://promptbookapp.github.io/prompts/the-mossy-clockwork-greenhouse/",
-  "category": "Miniature & 3D",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798182061668-the-mossy-clockwork-greenhouse.jpg",
-  "date": "2026-12-25"
- },
- {
-  "title": "The Circuitry Orchid Cultivator",
-  "slug": "the-circuitry-orchid-cultivator",
-  "url": "https://promptbookapp.github.io/prompts/the-circuitry-orchid-cultivator/",
-  "category": "Cyberpunk",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798174876784-the-circuitry-orchid-cultivator.jpg",
-  "date": "2026-12-25"
- },
- {
-  "title": "The Floating Tea House",
-  "slug": "the-floating-tea-house",
-  "url": "https://promptbookapp.github.io/prompts/the-floating-tea-house/",
-  "category": "Anime",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798167838794-the-floating-tea-house.jpg",
-  "date": "2026-12-08"
  }
 ]
