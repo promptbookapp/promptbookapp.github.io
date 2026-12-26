@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Amber Darkroom Bloom",
+  "slug": "the-amber-darkroom-bloom",
+  "url": "https://promptbookapp.github.io/prompts/the-amber-darkroom-bloom/",
+  "category": "Retro & Vintage",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798304712440-the-amber-darkroom-bloom.jpg",
+  "date": "2026-12-26"
+ },
+ {
+  "title": "The Obsidian Forge of Hephaestus",
+  "slug": "the-obsidian-forge-of-hephaestus",
+  "url": "https://promptbookapp.github.io/prompts/the-obsidian-forge-of-hephaestus/",
+  "category": "Mythology & History",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798297870917-the-obsidian-forge-of-hephaestus.jpg",
+  "date": "2026-12-26"
+ },
+ {
+  "title": "The Lantern Carver's Alley",
+  "slug": "the-lantern-carver-s-alley",
+  "url": "https://promptbookapp.github.io/prompts/the-lantern-carver-s-alley/",
+  "category": "Travel & Cities",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798290073421-the-lantern-carver-s-alley.jpg",
+  "date": "2026-12-26"
+ },
+ {
   "title": "The Prehistoric Shark Timeline",
   "slug": "the-prehistoric-shark-timeline",
   "url": "https://promptbookapp.github.io/prompts/the-prehistoric-shark-timeline/",
@@ -69,30 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-neon-ramen-chef/",
   "category": "Cyberpunk",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798225567135-the-neon-ramen-chef.jpg",
-  "date": "2026-12-25"
- },
- {
-  "title": "The Saffron Honeycomb Pour",
-  "slug": "the-saffron-honeycomb-pour",
-  "url": "https://promptbookapp.github.io/prompts/the-saffron-honeycomb-pour/",
-  "category": "Product & Food",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798218077154-the-saffron-honeycomb-pour.jpg",
-  "date": "2026-12-25"
- },
- {
-  "title": "The Overweight Pigeon Bakery Heist",
-  "slug": "the-overweight-pigeon-bakery-heist",
-  "url": "https://promptbookapp.github.io/prompts/the-overweight-pigeon-bakery-heist/",
-  "category": "Funny Animation",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798210876991-the-overweight-pigeon-bakery-heist.jpg",
-  "date": "2026-12-16"
- },
- {
-  "title": "The Molten Amber Chrysalis",
-  "slug": "the-molten-amber-chrysalis",
-  "url": "https://promptbookapp.github.io/prompts/the-molten-amber-chrysalis/",
-  "category": "Abstract & Surreal",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798203778320-the-molten-amber-chrysalis.jpg",
   "date": "2026-12-25"
  }
 ]
