@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Prehistoric Shark Timeline",
+  "slug": "the-prehistoric-shark-timeline",
+  "url": "https://promptbookapp.github.io/prompts/the-prehistoric-shark-timeline/",
+  "category": "Stickman Facts",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798283092235-the-prehistoric-shark-timeline.jpg",
+  "date": "2026-12-20"
+ },
+ {
+  "title": "The Quicksilver Origami Blossom",
+  "slug": "the-quicksilver-origami-blossom",
+  "url": "https://promptbookapp.github.io/prompts/the-quicksilver-origami-blossom/",
+  "category": "Abstract & Surreal",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798275853365-the-quicksilver-origami-blossom.jpg",
+  "date": "2026-12-26"
+ },
+ {
+  "title": "The Nebula Harvester",
+  "slug": "the-nebula-harvester",
+  "url": "https://promptbookapp.github.io/prompts/the-nebula-harvester/",
+  "category": "Space & Astronomy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798268479337-the-nebula-harvester.jpg",
+  "date": "2026-12-26"
+ },
+ {
   "title": "The Weaver's Parting Gift",
   "slug": "the-weaver-s-parting-gift",
   "url": "https://promptbookapp.github.io/prompts/the-weaver-s-parting-gift/",
@@ -69,30 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-molten-amber-chrysalis/",
   "category": "Abstract & Surreal",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798203778320-the-molten-amber-chrysalis.jpg",
-  "date": "2026-12-25"
- },
- {
-  "title": "The Bosphorus Dawn Crossing",
-  "slug": "the-bosphorus-dawn-crossing",
-  "url": "https://promptbookapp.github.io/prompts/the-bosphorus-dawn-crossing/",
-  "category": "Travel & Cities",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798196634172-the-bosphorus-dawn-crossing.jpg",
-  "date": "2026-12-25"
- },
- {
-  "title": "The Truffle Fountain Croissant",
-  "slug": "the-truffle-fountain-croissant",
-  "url": "https://promptbookapp.github.io/prompts/the-truffle-fountain-croissant/",
-  "category": "Eccentric Luxury Skits",
-  "image": "",
-  "date": "2026-12-25"
- },
- {
-  "title": "The Golden Tarmac Champagne Cascade",
-  "slug": "the-golden-tarmac-champagne-cascade",
-  "url": "https://promptbookapp.github.io/prompts/the-golden-tarmac-champagne-cascade/",
-  "category": "Eccentric Luxury Skits",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798189110924-the-golden-tarmac-champagne-cascade.jpg",
   "date": "2026-12-25"
  }
 ]
