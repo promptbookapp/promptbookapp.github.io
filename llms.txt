@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Clocktower Cartographer](https://promptbookapp.github.io/prompts/the-clocktower-cartographer/)
+- [The Alpine Slate Funicular](https://promptbookapp.github.io/prompts/the-alpine-slate-funicular/)
+- [The Master Swordsmith's Crucible](https://promptbookapp.github.io/prompts/the-master-swordsmith-s-crucible/)
 - [The Amber Darkroom Bloom](https://promptbookapp.github.io/prompts/the-amber-darkroom-bloom/)
 - [The Obsidian Forge of Hephaestus](https://promptbookapp.github.io/prompts/the-obsidian-forge-of-hephaestus/)
 - [The Lantern Carver's Alley](https://promptbookapp.github.io/prompts/the-lantern-carver-s-alley/)
@@ -57,6 +60,3 @@
 - [The Sizzling Scallion Chili Splash](https://promptbookapp.github.io/prompts/the-sizzling-scallion-chili-splash/)
 - [The Golden Vault Heist](https://promptbookapp.github.io/prompts/the-golden-vault-heist/)
 - [The Neon Rain Courier](https://promptbookapp.github.io/prompts/the-neon-rain-courier/)
-- [The Woodland Barista Spill](https://promptbookapp.github.io/prompts/the-woodland-barista-spill/)
-- [The Lighthouse Keeper's Letter](https://promptbookapp.github.io/prompts/the-lighthouse-keeper-s-letter-2/)
-- [The Nebula Glassblower](https://promptbookapp.github.io/prompts/the-nebula-glassblower/)

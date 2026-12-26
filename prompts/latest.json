@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Clocktower Cartographer",
+  "slug": "the-clocktower-cartographer",
+  "url": "https://promptbookapp.github.io/prompts/the-clocktower-cartographer/",
+  "category": "Anime",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798326126205-the-clocktower-cartographer.jpg",
+  "date": "2026-12-26"
+ },
+ {
+  "title": "The Alpine Slate Funicular",
+  "slug": "the-alpine-slate-funicular",
+  "url": "https://promptbookapp.github.io/prompts/the-alpine-slate-funicular/",
+  "category": "Miniature & 3D",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798318942232-the-alpine-slate-funicular.jpg",
+  "date": "2026-12-26"
+ },
+ {
+  "title": "The Master Swordsmith's Crucible",
+  "slug": "the-master-swordsmith-s-crucible",
+  "url": "https://promptbookapp.github.io/prompts/the-master-swordsmith-s-crucible/",
+  "category": "Islamic Art",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798311677905-the-master-swordsmith-s-crucible.jpg",
+  "date": "2026-12-26"
+ },
+ {
   "title": "The Amber Darkroom Bloom",
   "slug": "the-amber-darkroom-bloom",
   "url": "https://promptbookapp.github.io/prompts/the-amber-darkroom-bloom/",
@@ -70,29 +94,5 @@
   "category": "Horror & Dark",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798246904603-the-cryptic-taxidermist-s-final-stitch.jpg",
   "date": "2026-12-26"
- },
- {
-  "title": "The Wild Mushroom Tart",
-  "slug": "the-wild-mushroom-tart",
-  "url": "https://promptbookapp.github.io/prompts/the-wild-mushroom-tart/",
-  "category": "Cooking & Recipes",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798239665578-the-wild-mushroom-tart.jpg",
-  "date": "2026-12-25"
- },
- {
-  "title": "The Chameleon Puzzle Panic",
-  "slug": "the-chameleon-puzzle-panic",
-  "url": "https://promptbookapp.github.io/prompts/the-chameleon-puzzle-panic/",
-  "category": "Funny Animation",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798232557606-the-chameleon-puzzle-panic.jpg",
-  "date": "2026-12-25"
- },
- {
-  "title": "The Neon Ramen Chef",
-  "slug": "the-neon-ramen-chef",
-  "url": "https://promptbookapp.github.io/prompts/the-neon-ramen-chef/",
-  "category": "Cyberpunk",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798225567135-the-neon-ramen-chef.jpg",
-  "date": "2026-12-25"
  }
 ]
