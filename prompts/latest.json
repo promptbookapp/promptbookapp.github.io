@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Ravenna Mosaicist's Golden Tessera",
+  "slug": "the-ravenna-mosaicist-s-golden-tessera",
+  "url": "https://promptbookapp.github.io/prompts/the-ravenna-mosaicist-s-golden-tessera/",
+  "category": "Mythology & History",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798412740797-the-ravenna-mosaicist-s-golden-tessera.jpg",
+  "date": "2026-12-27"
+ },
+ {
+  "title": "The Cloudbreak Torii Ritual",
+  "slug": "the-cloudbreak-torii-ritual",
+  "url": "https://promptbookapp.github.io/prompts/the-cloudbreak-torii-ritual/",
+  "category": "Anime",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798405394928-the-cloudbreak-torii-ritual.jpg",
+  "date": "2026-12-27"
+ },
+ {
+  "title": "The Violin Hollow Atelier",
+  "slug": "the-violin-hollow-atelier",
+  "url": "https://promptbookapp.github.io/prompts/the-violin-hollow-atelier/",
+  "category": "Miniature & 3D",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798398364189-the-violin-hollow-atelier.jpg",
+  "date": "2026-12-27"
+ },
+ {
   "title": "The Prima Ballerina's Keepsake",
   "slug": "the-prima-ballerina-s-keepsake",
   "url": "https://promptbookapp.github.io/prompts/the-prima-ballerina-s-keepsake/",
@@ -70,29 +94,5 @@
   "category": "Architecture & Interiors",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798333579507-the-terraced-bamboo-atrium.jpg",
   "date": "2026-12-27"
- },
- {
-  "title": "The Clocktower Cartographer",
-  "slug": "the-clocktower-cartographer",
-  "url": "https://promptbookapp.github.io/prompts/the-clocktower-cartographer/",
-  "category": "Anime",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798326126205-the-clocktower-cartographer.jpg",
-  "date": "2026-12-26"
- },
- {
-  "title": "The Alpine Slate Funicular",
-  "slug": "the-alpine-slate-funicular",
-  "url": "https://promptbookapp.github.io/prompts/the-alpine-slate-funicular/",
-  "category": "Miniature & 3D",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798318942232-the-alpine-slate-funicular.jpg",
-  "date": "2026-12-26"
- },
- {
-  "title": "The Master Swordsmith's Crucible",
-  "slug": "the-master-swordsmith-s-crucible",
-  "url": "https://promptbookapp.github.io/prompts/the-master-swordsmith-s-crucible/",
-  "category": "Islamic Art",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798311677905-the-master-swordsmith-s-crucible.jpg",
-  "date": "2026-12-26"
  }
 ]
