@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Obsidian Dunes Cruiser",
+  "slug": "the-obsidian-dunes-cruiser",
+  "url": "https://promptbookapp.github.io/prompts/the-obsidian-dunes-cruiser/",
+  "category": "Luxury Car",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798369597686-the-obsidian-dunes-cruiser.jpg",
+  "date": "2026-12-27"
+ },
+ {
+  "title": "The Glass Frog Rain Watch",
+  "slug": "the-glass-frog-rain-watch",
+  "url": "https://promptbookapp.github.io/prompts/the-glass-frog-rain-watch/",
+  "category": "Nature & Wildlife",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798362239936-the-glass-frog-rain-watch.jpg",
+  "date": "2026-12-27"
+ },
+ {
+  "title": "The Void-Seed Cultivator",
+  "slug": "the-void-seed-cultivator",
+  "url": "https://promptbookapp.github.io/prompts/the-void-seed-cultivator/",
+  "category": "Sci-Fi & Fantasy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798355151152-the-void-seed-cultivator.jpg",
+  "date": "2026-12-27"
+ },
+ {
   "title": "The Gilded Heliport Ascent",
   "slug": "the-gilded-heliport-ascent",
   "url": "https://promptbookapp.github.io/prompts/the-gilded-heliport-ascent/",
@@ -69,30 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-obsidian-forge-of-hephaestus/",
   "category": "Mythology & History",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798297870917-the-obsidian-forge-of-hephaestus.jpg",
-  "date": "2026-12-26"
- },
- {
-  "title": "The Lantern Carver's Alley",
-  "slug": "the-lantern-carver-s-alley",
-  "url": "https://promptbookapp.github.io/prompts/the-lantern-carver-s-alley/",
-  "category": "Travel & Cities",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798290073421-the-lantern-carver-s-alley.jpg",
-  "date": "2026-12-26"
- },
- {
-  "title": "The Prehistoric Shark Timeline",
-  "slug": "the-prehistoric-shark-timeline",
-  "url": "https://promptbookapp.github.io/prompts/the-prehistoric-shark-timeline/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798283092235-the-prehistoric-shark-timeline.jpg",
-  "date": "2026-12-20"
- },
- {
-  "title": "The Quicksilver Origami Blossom",
-  "slug": "the-quicksilver-origami-blossom",
-  "url": "https://promptbookapp.github.io/prompts/the-quicksilver-origami-blossom/",
-  "category": "Abstract & Surreal",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798275853365-the-quicksilver-origami-blossom.jpg",
   "date": "2026-12-26"
  }
 ]

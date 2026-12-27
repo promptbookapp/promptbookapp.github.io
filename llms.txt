@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Obsidian Dunes Cruiser](https://promptbookapp.github.io/prompts/the-obsidian-dunes-cruiser/)
+- [The Glass Frog Rain Watch](https://promptbookapp.github.io/prompts/the-glass-frog-rain-watch/)
+- [The Void-Seed Cultivator](https://promptbookapp.github.io/prompts/the-void-seed-cultivator/)
 - [The Gilded Heliport Ascent](https://promptbookapp.github.io/prompts/the-gilded-heliport-ascent/)
 - [The Chalk-Dust High Dive](https://promptbookapp.github.io/prompts/the-chalk-dust-high-dive/)
 - [The Qinling Snow Monkey Feast](https://promptbookapp.github.io/prompts/the-qinling-snow-monkey-feast/)
@@ -57,6 +60,3 @@
 - [The Brutalist Monastic Cloister](https://promptbookapp.github.io/prompts/the-brutalist-monastic-cloister/)
 - [The Terrarium Cog Railway](https://promptbookapp.github.io/prompts/the-terrarium-cog-railway/)
 - [The Deep Sea Bone Eater Worm](https://promptbookapp.github.io/prompts/the-deep-sea-bone-eater-worm/)
-- [The Golden Caviar Vault Bath](https://promptbookapp.github.io/prompts/the-golden-caviar-vault-bath/)
-- [The Celestial Astrolabe Scholar](https://promptbookapp.github.io/prompts/the-celestial-astrolabe-scholar/)
-- [The Porcelain Doll Maker's Crypt](https://promptbookapp.github.io/prompts/the-porcelain-doll-maker-s-crypt/)
