@@ -1,5 +1,37 @@
 [
  {
+  "title": "The Gilded Heliport Ascent",
+  "slug": "the-gilded-heliport-ascent",
+  "url": "https://promptbookapp.github.io/prompts/the-gilded-heliport-ascent/",
+  "category": "Prince Yellow",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798347679350-the-gilded-heliport-ascent.jpg",
+  "date": "2026-12-27"
+ },
+ {
+  "title": "The Chalk-Dust High Dive",
+  "slug": "the-chalk-dust-high-dive",
+  "url": "https://promptbookapp.github.io/prompts/the-chalk-dust-high-dive/",
+  "category": "Sports & Action",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798340492075-the-chalk-dust-high-dive.jpg",
+  "date": "2026-12-27"
+ },
+ {
+  "title": "The Qinling Snow Monkey Feast",
+  "slug": "the-qinling-snow-monkey-feast",
+  "url": "https://promptbookapp.github.io/prompts/the-qinling-snow-monkey-feast/",
+  "category": "Animal Content",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798340154232-the-qinling-snow-monkey-feast.jpg",
+  "date": "2026-12-27"
+ },
+ {
+  "title": "The Terraced Bamboo Atrium",
+  "slug": "the-terraced-bamboo-atrium",
+  "url": "https://promptbookapp.github.io/prompts/the-terraced-bamboo-atrium/",
+  "category": "Architecture & Interiors",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798333579507-the-terraced-bamboo-atrium.jpg",
+  "date": "2026-12-27"
+ },
+ {
   "title": "The Clocktower Cartographer",
   "slug": "the-clocktower-cartographer",
   "url": "https://promptbookapp.github.io/prompts/the-clocktower-cartographer/",
@@ -61,38 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-quicksilver-origami-blossom/",
   "category": "Abstract & Surreal",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798275853365-the-quicksilver-origami-blossom.jpg",
-  "date": "2026-12-26"
- },
- {
-  "title": "The Nebula Harvester",
-  "slug": "the-nebula-harvester",
-  "url": "https://promptbookapp.github.io/prompts/the-nebula-harvester/",
-  "category": "Space & Astronomy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798268479337-the-nebula-harvester.jpg",
-  "date": "2026-12-26"
- },
- {
-  "title": "The Weaver's Parting Gift",
-  "slug": "the-weaver-s-parting-gift",
-  "url": "https://promptbookapp.github.io/prompts/the-weaver-s-parting-gift/",
-  "category": "Emotional Stories",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798261567463-the-weaver-s-parting-gift.jpg",
-  "date": "2026-12-26"
- },
- {
-  "title": "The Bioluminescent Jellyfish Symphony",
-  "slug": "the-bioluminescent-jellyfish-symphony",
-  "url": "https://promptbookapp.github.io/prompts/the-bioluminescent-jellyfish-symphony/",
-  "category": "Underwater World",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798254659870-the-bioluminescent-jellyfish-symphony.jpg",
-  "date": "2026-12-06"
- },
- {
-  "title": "The Cryptic Taxidermist's Final Stitch",
-  "slug": "the-cryptic-taxidermist-s-final-stitch",
-  "url": "https://promptbookapp.github.io/prompts/the-cryptic-taxidermist-s-final-stitch/",
-  "category": "Horror & Dark",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798246904603-the-cryptic-taxidermist-s-final-stitch.jpg",
   "date": "2026-12-26"
  }
 ]
