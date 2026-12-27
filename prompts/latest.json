@@ -1,5 +1,21 @@
 [
  {
+  "title": "The Prima Ballerina's Keepsake",
+  "slug": "the-prima-ballerina-s-keepsake",
+  "url": "https://promptbookapp.github.io/prompts/the-prima-ballerina-s-keepsake/",
+  "category": "Emotional Stories",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798391087258-the-prima-ballerina-s-keepsake.jpg",
+  "date": "2026-12-27"
+ },
+ {
+  "title": "The Ottoman Astrolabe Scholar",
+  "slug": "the-ottoman-astrolabe-scholar",
+  "url": "https://promptbookapp.github.io/prompts/the-ottoman-astrolabe-scholar/",
+  "category": "Islamic Art",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798391107008-the-ottoman-astrolabe-scholar.jpg",
+  "date": "2026-12-27"
+ },
+ {
   "title": "The Obsidian Dunes Cruiser",
   "slug": "the-obsidian-dunes-cruiser",
   "url": "https://promptbookapp.github.io/prompts/the-obsidian-dunes-cruiser/",
@@ -77,22 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-master-swordsmith-s-crucible/",
   "category": "Islamic Art",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798311677905-the-master-swordsmith-s-crucible.jpg",
-  "date": "2026-12-26"
- },
- {
-  "title": "The Amber Darkroom Bloom",
-  "slug": "the-amber-darkroom-bloom",
-  "url": "https://promptbookapp.github.io/prompts/the-amber-darkroom-bloom/",
-  "category": "Retro & Vintage",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798304712440-the-amber-darkroom-bloom.jpg",
-  "date": "2026-12-26"
- },
- {
-  "title": "The Obsidian Forge of Hephaestus",
-  "slug": "the-obsidian-forge-of-hephaestus",
-  "url": "https://promptbookapp.github.io/prompts/the-obsidian-forge-of-hephaestus/",
-  "category": "Mythology & History",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798297870917-the-obsidian-forge-of-hephaestus.jpg",
   "date": "2026-12-26"
  }
 ]

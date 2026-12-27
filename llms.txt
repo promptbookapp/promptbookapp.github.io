@@ -10,6 +10,8 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Prima Ballerina's Keepsake](https://promptbookapp.github.io/prompts/the-prima-ballerina-s-keepsake/)
+- [The Ottoman Astrolabe Scholar](https://promptbookapp.github.io/prompts/the-ottoman-astrolabe-scholar/)
 - [The Obsidian Dunes Cruiser](https://promptbookapp.github.io/prompts/the-obsidian-dunes-cruiser/)
 - [The Glass Frog Rain Watch](https://promptbookapp.github.io/prompts/the-glass-frog-rain-watch/)
 - [The Void-Seed Cultivator](https://promptbookapp.github.io/prompts/the-void-seed-cultivator/)
@@ -58,5 +60,3 @@
 - [The Supercar Valet Drop](https://promptbookapp.github.io/prompts/the-supercar-valet-drop/)
 - [The Million Pound Cloud Drop](https://promptbookapp.github.io/prompts/the-million-pound-cloud-drop/)
 - [The Brutalist Monastic Cloister](https://promptbookapp.github.io/prompts/the-brutalist-monastic-cloister/)
-- [The Terrarium Cog Railway](https://promptbookapp.github.io/prompts/the-terrarium-cog-railway/)
-- [The Deep Sea Bone Eater Worm](https://promptbookapp.github.io/prompts/the-deep-sea-bone-eater-worm/)
