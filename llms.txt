@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Diamond Oyster Caviar Plunge](https://promptbookapp.github.io/prompts/the-diamond-oyster-caviar-plunge/)
+- [The Emerald Matcha Whisk](https://promptbookapp.github.io/prompts/the-emerald-matcha-whisk/)
+- [The Alpine Ibex Cliff Leap](https://promptbookapp.github.io/prompts/the-alpine-ibex-cliff-leap/)
 - [The Ravenna Mosaicist's Golden Tessera](https://promptbookapp.github.io/prompts/the-ravenna-mosaicist-s-golden-tessera/)
 - [The Cloudbreak Torii Ritual](https://promptbookapp.github.io/prompts/the-cloudbreak-torii-ritual/)
 - [The Violin Hollow Atelier](https://promptbookapp.github.io/prompts/the-violin-hollow-atelier/)
@@ -57,6 +60,3 @@
 - [The Old Watchmaker's Reunion Gift](https://promptbookapp.github.io/prompts/the-old-watchmaker-s-reunion-gift/)
 - [The Porcelain Cryptiderm](https://promptbookapp.github.io/prompts/the-porcelain-cryptiderm/)
 - [The Autumn Fox Leap](https://promptbookapp.github.io/prompts/the-autumn-fox-leap/)
-- [The Pulsar Dust Harvester](https://promptbookapp.github.io/prompts/the-pulsar-dust-harvester/)
-- [The Bronze Scribe's Cuneiform Tablet](https://promptbookapp.github.io/prompts/the-bronze-scribe-s-cuneiform-tablet/)
-- [The Pistachio Baklava Syrup Drench](https://promptbookapp.github.io/prompts/the-pistachio-baklava-syrup-drench/)

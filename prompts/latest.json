@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Diamond Oyster Caviar Plunge",
+  "slug": "the-diamond-oyster-caviar-plunge",
+  "url": "https://promptbookapp.github.io/prompts/the-diamond-oyster-caviar-plunge/",
+  "category": "Eccentric Luxury Skits",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798434111495-the-diamond-oyster-caviar-plunge.jpg",
+  "date": "2026-12-28"
+ },
+ {
+  "title": "The Emerald Matcha Whisk",
+  "slug": "the-emerald-matcha-whisk",
+  "url": "https://promptbookapp.github.io/prompts/the-emerald-matcha-whisk/",
+  "category": "Product & Food",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798426867405-the-emerald-matcha-whisk.jpg",
+  "date": "2026-12-28"
+ },
+ {
+  "title": "The Alpine Ibex Cliff Leap",
+  "slug": "the-alpine-ibex-cliff-leap",
+  "url": "https://promptbookapp.github.io/prompts/the-alpine-ibex-cliff-leap/",
+  "category": "Animal Content",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798419703197-the-alpine-ibex-cliff-leap.jpg",
+  "date": "2026-12-28"
+ },
+ {
   "title": "The Ravenna Mosaicist's Golden Tessera",
   "slug": "the-ravenna-mosaicist-s-golden-tessera",
   "url": "https://promptbookapp.github.io/prompts/the-ravenna-mosaicist-s-golden-tessera/",
@@ -12,7 +36,7 @@
   "slug": "the-cloudbreak-torii-ritual",
   "url": "https://promptbookapp.github.io/prompts/the-cloudbreak-torii-ritual/",
   "category": "Anime",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798405394928-the-cloudbreak-torii-ritual.jpg",
+  "image": "",
   "date": "2026-12-27"
  },
  {
@@ -28,7 +52,7 @@
   "slug": "the-prima-ballerina-s-keepsake",
   "url": "https://promptbookapp.github.io/prompts/the-prima-ballerina-s-keepsake/",
   "category": "Emotional Stories",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798391087258-the-prima-ballerina-s-keepsake.jpg",
+  "image": "",
   "date": "2026-12-27"
  },
  {
@@ -69,30 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-gilded-heliport-ascent/",
   "category": "Prince Yellow",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798347679350-the-gilded-heliport-ascent.jpg",
-  "date": "2026-12-27"
- },
- {
-  "title": "The Chalk-Dust High Dive",
-  "slug": "the-chalk-dust-high-dive",
-  "url": "https://promptbookapp.github.io/prompts/the-chalk-dust-high-dive/",
-  "category": "Sports & Action",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798340492075-the-chalk-dust-high-dive.jpg",
-  "date": "2026-12-27"
- },
- {
-  "title": "The Qinling Snow Monkey Feast",
-  "slug": "the-qinling-snow-monkey-feast",
-  "url": "https://promptbookapp.github.io/prompts/the-qinling-snow-monkey-feast/",
-  "category": "Animal Content",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798340154232-the-qinling-snow-monkey-feast.jpg",
-  "date": "2026-12-27"
- },
- {
-  "title": "The Terraced Bamboo Atrium",
-  "slug": "the-terraced-bamboo-atrium",
-  "url": "https://promptbookapp.github.io/prompts/the-terraced-bamboo-atrium/",
-  "category": "Architecture & Interiors",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798333579507-the-terraced-bamboo-atrium.jpg",
   "date": "2026-12-27"
  }
 ]
