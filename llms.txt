@@ -10,6 +10,10 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Porcelain Octopus Tea Ceremony](https://promptbookapp.github.io/prompts/the-porcelain-octopus-tea-ceremony/)
+- [The Synthetic Iris Calibrator](https://promptbookapp.github.io/prompts/the-synthetic-iris-calibrator/)
+- [The Whitewater Slalom Gate](https://promptbookapp.github.io/prompts/the-whitewater-slalom-gate/)
+- [The Teak Reel-to-Reel Thread](https://promptbookapp.github.io/prompts/the-teak-reel-to-reel-thread/)
 - [The Overweight Pug Skateboard Panic](https://promptbookapp.github.io/prompts/the-overweight-pug-skateboard-panic/)
 - [The Ruby Vault Deposit](https://promptbookapp.github.io/prompts/the-ruby-vault-deposit/)
 - [The Comet Geologist](https://promptbookapp.github.io/prompts/the-comet-geologist/)
@@ -56,7 +60,3 @@
 - [The Chrome Fountain Jerk](https://promptbookapp.github.io/prompts/the-chrome-fountain-jerk/)
 - [The Velodrome Banking Sprint](https://promptbookapp.github.io/prompts/the-velodrome-banking-sprint/)
 - [The Searing Wagyu Butter Baste](https://promptbookapp.github.io/prompts/the-searing-wagyu-butter-baste/)
-- [The Thorny Devil Dew Channel](https://promptbookapp.github.io/prompts/the-thorny-devil-dew-channel/)
-- [The Crystalline Archivist](https://promptbookapp.github.io/prompts/the-crystalline-archivist/)
-- [The Master Bowyer's Workshop](https://promptbookapp.github.io/prompts/the-master-bowyer-s-workshop/)
-- [The Emerald Silk Roadster](https://promptbookapp.github.io/prompts/the-emerald-silk-roadster/)

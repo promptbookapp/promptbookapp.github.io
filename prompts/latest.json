@@ -1,5 +1,37 @@
 [
  {
+  "title": "The Porcelain Octopus Tea Ceremony",
+  "slug": "the-porcelain-octopus-tea-ceremony",
+  "url": "https://promptbookapp.github.io/prompts/the-porcelain-octopus-tea-ceremony/",
+  "category": "Underwater World",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798506073749-the-porcelain-octopus-tea-ceremony.jpg",
+  "date": "2026-12-29"
+ },
+ {
+  "title": "The Synthetic Iris Calibrator",
+  "slug": "the-synthetic-iris-calibrator",
+  "url": "https://promptbookapp.github.io/prompts/the-synthetic-iris-calibrator/",
+  "category": "Cyberpunk",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798499243709-the-synthetic-iris-calibrator.jpg",
+  "date": "2026-12-28"
+ },
+ {
+  "title": "The Whitewater Slalom Gate",
+  "slug": "the-whitewater-slalom-gate",
+  "url": "https://promptbookapp.github.io/prompts/the-whitewater-slalom-gate/",
+  "category": "Sports & Action",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798491732258-the-whitewater-slalom-gate.jpg",
+  "date": "2026-12-28"
+ },
+ {
+  "title": "The Teak Reel-to-Reel Thread",
+  "slug": "the-teak-reel-to-reel-thread",
+  "url": "https://promptbookapp.github.io/prompts/the-teak-reel-to-reel-thread/",
+  "category": "Retro & Vintage",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798484664236-the-teak-reel-to-reel-thread.jpg",
+  "date": "2026-12-28"
+ },
+ {
   "title": "The Overweight Pug Skateboard Panic",
   "slug": "the-overweight-pug-skateboard-panic",
   "url": "https://promptbookapp.github.io/prompts/the-overweight-pug-skateboard-panic/",
@@ -61,38 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-ravenna-mosaicist-s-golden-tessera/",
   "category": "Mythology & History",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798412740797-the-ravenna-mosaicist-s-golden-tessera.jpg",
-  "date": "2026-12-27"
- },
- {
-  "title": "The Cloudbreak Torii Ritual",
-  "slug": "the-cloudbreak-torii-ritual",
-  "url": "https://promptbookapp.github.io/prompts/the-cloudbreak-torii-ritual/",
-  "category": "Anime",
-  "image": "",
-  "date": "2026-12-27"
- },
- {
-  "title": "The Violin Hollow Atelier",
-  "slug": "the-violin-hollow-atelier",
-  "url": "https://promptbookapp.github.io/prompts/the-violin-hollow-atelier/",
-  "category": "Miniature & 3D",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798398364189-the-violin-hollow-atelier.jpg",
-  "date": "2026-12-27"
- },
- {
-  "title": "The Prima Ballerina's Keepsake",
-  "slug": "the-prima-ballerina-s-keepsake",
-  "url": "https://promptbookapp.github.io/prompts/the-prima-ballerina-s-keepsake/",
-  "category": "Emotional Stories",
-  "image": "",
-  "date": "2026-12-27"
- },
- {
-  "title": "The Ottoman Astrolabe Scholar",
-  "slug": "the-ottoman-astrolabe-scholar",
-  "url": "https://promptbookapp.github.io/prompts/the-ottoman-astrolabe-scholar/",
-  "category": "Islamic Art",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798391107008-the-ottoman-astrolabe-scholar.jpg",
   "date": "2026-12-27"
  }
 ]
