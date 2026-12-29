@@ -1,5 +1,37 @@
 [
  {
+  "title": "The Emerald Abyss Coupe",
+  "slug": "the-emerald-abyss-coupe",
+  "url": "https://promptbookapp.github.io/prompts/the-emerald-abyss-coupe/",
+  "category": "Luxury Car",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798542459770-the-emerald-abyss-coupe.jpg",
+  "date": "2026-12-29"
+ },
+ {
+  "title": "The Arctic Fox Snow Plunge",
+  "slug": "the-arctic-fox-snow-plunge",
+  "url": "https://promptbookapp.github.io/prompts/the-arctic-fox-snow-plunge/",
+  "category": "Nature & Wildlife",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798527691898-the-arctic-fox-snow-plunge.jpg",
+  "date": "2026-12-29"
+ },
+ {
+  "title": "The Brutalist Moss Library",
+  "slug": "the-brutalist-moss-library",
+  "url": "https://promptbookapp.github.io/prompts/the-brutalist-moss-library/",
+  "category": "Architecture & Interiors",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798520469319-the-brutalist-moss-library.jpg",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The Million-Pound Cloud Weigh-In",
+  "slug": "the-million-pound-cloud-weigh-in",
+  "url": "https://promptbookapp.github.io/prompts/the-million-pound-cloud-weigh-in/",
+  "category": "Stickman Facts",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798515529042-the-million-pound-cloud-weigh-in.jpg",
+  "date": "2026-12-29"
+ },
+ {
   "title": "The Porcelain Octopus Tea Ceremony",
   "slug": "the-porcelain-octopus-tea-ceremony",
   "url": "https://promptbookapp.github.io/prompts/the-porcelain-octopus-tea-ceremony/",
@@ -62,37 +94,5 @@
   "category": "Cooking & Recipes",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798441276469-the-glazed-citrus-brioche.jpg",
   "date": "2026-12-28"
- },
- {
-  "title": "The Diamond Oyster Caviar Plunge",
-  "slug": "the-diamond-oyster-caviar-plunge",
-  "url": "https://promptbookapp.github.io/prompts/the-diamond-oyster-caviar-plunge/",
-  "category": "Eccentric Luxury Skits",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798434111495-the-diamond-oyster-caviar-plunge.jpg",
-  "date": "2026-12-28"
- },
- {
-  "title": "The Emerald Matcha Whisk",
-  "slug": "the-emerald-matcha-whisk",
-  "url": "https://promptbookapp.github.io/prompts/the-emerald-matcha-whisk/",
-  "category": "Product & Food",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798426867405-the-emerald-matcha-whisk.jpg",
-  "date": "2026-12-28"
- },
- {
-  "title": "The Alpine Ibex Cliff Leap",
-  "slug": "the-alpine-ibex-cliff-leap",
-  "url": "https://promptbookapp.github.io/prompts/the-alpine-ibex-cliff-leap/",
-  "category": "Animal Content",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798419703197-the-alpine-ibex-cliff-leap.jpg",
-  "date": "2026-12-28"
- },
- {
-  "title": "The Ravenna Mosaicist's Golden Tessera",
-  "slug": "the-ravenna-mosaicist-s-golden-tessera",
-  "url": "https://promptbookapp.github.io/prompts/the-ravenna-mosaicist-s-golden-tessera/",
-  "category": "Mythology & History",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798412740797-the-ravenna-mosaicist-s-golden-tessera.jpg",
-  "date": "2026-12-27"
  }
 ]

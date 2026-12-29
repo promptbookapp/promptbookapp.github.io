@@ -10,6 +10,10 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Emerald Abyss Coupe](https://promptbookapp.github.io/prompts/the-emerald-abyss-coupe/)
+- [The Arctic Fox Snow Plunge](https://promptbookapp.github.io/prompts/the-arctic-fox-snow-plunge/)
+- [The Brutalist Moss Library](https://promptbookapp.github.io/prompts/the-brutalist-moss-library/)
+- [The Million-Pound Cloud Weigh-In](https://promptbookapp.github.io/prompts/the-million-pound-cloud-weigh-in/)
 - [The Porcelain Octopus Tea Ceremony](https://promptbookapp.github.io/prompts/the-porcelain-octopus-tea-ceremony/)
 - [The Synthetic Iris Calibrator](https://promptbookapp.github.io/prompts/the-synthetic-iris-calibrator/)
 - [The Whitewater Slalom Gate](https://promptbookapp.github.io/prompts/the-whitewater-slalom-gate/)
@@ -56,7 +60,3 @@
 - [The Golden Tarmac Champagne Cascade](https://promptbookapp.github.io/prompts/the-golden-tarmac-champagne-cascade/)
 - [The Mossy Clockwork Greenhouse](https://promptbookapp.github.io/prompts/the-mossy-clockwork-greenhouse/)
 - [The Circuitry Orchid Cultivator](https://promptbookapp.github.io/prompts/the-circuitry-orchid-cultivator/)
-- [The Floating Tea House](https://promptbookapp.github.io/prompts/the-floating-tea-house/)
-- [The Chrome Fountain Jerk](https://promptbookapp.github.io/prompts/the-chrome-fountain-jerk/)
-- [The Velodrome Banking Sprint](https://promptbookapp.github.io/prompts/the-velodrome-banking-sprint/)
-- [The Searing Wagyu Butter Baste](https://promptbookapp.github.io/prompts/the-searing-wagyu-butter-baste/)
