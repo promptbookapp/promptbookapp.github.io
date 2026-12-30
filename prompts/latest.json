@@ -1,5 +1,21 @@
 [
  {
+  "title": "The Melodic Glass Metronome",
+  "slug": "the-melodic-glass-metronome",
+  "url": "https://promptbookapp.github.io/prompts/the-melodic-glass-metronome/",
+  "category": "Abstract & Surreal",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798592477156-the-melodic-glass-metronome.jpg",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "The Neon Bicycle Courier",
+  "slug": "the-neon-bicycle-courier",
+  "url": "https://promptbookapp.github.io/prompts/the-neon-bicycle-courier/",
+  "category": "Travel & Cities",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798585293107-the-neon-bicycle-courier.jpg",
+  "date": "2026-12-29"
+ },
+ {
   "title": "The Black Tallow Dipper",
   "slug": "the-black-tallow-dipper",
   "url": "https://promptbookapp.github.io/prompts/the-black-tallow-dipper/",
@@ -77,22 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-teak-reel-to-reel-thread/",
   "category": "Retro & Vintage",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798484664236-the-teak-reel-to-reel-thread.jpg",
-  "date": "2026-12-28"
- },
- {
-  "title": "The Overweight Pug Skateboard Panic",
-  "slug": "the-overweight-pug-skateboard-panic",
-  "url": "https://promptbookapp.github.io/prompts/the-overweight-pug-skateboard-panic/",
-  "category": "Funny Animation",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798477405618-the-overweight-pug-skateboard-panic.jpg",
-  "date": "2026-12-28"
- },
- {
-  "title": "The Ruby Vault Deposit",
-  "slug": "the-ruby-vault-deposit",
-  "url": "https://promptbookapp.github.io/prompts/the-ruby-vault-deposit/",
-  "category": "Prince Yellow",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798470179390-the-ruby-vault-deposit.jpg",
   "date": "2026-12-28"
  }
 ]

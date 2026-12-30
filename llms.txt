@@ -10,6 +10,8 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Melodic Glass Metronome](https://promptbookapp.github.io/prompts/the-melodic-glass-metronome/)
+- [The Neon Bicycle Courier](https://promptbookapp.github.io/prompts/the-neon-bicycle-courier/)
 - [The Black Tallow Dipper](https://promptbookapp.github.io/prompts/the-black-tallow-dipper/)
 - [The Orbital Xenobotanist's Graft](https://promptbookapp.github.io/prompts/the-orbital-xenobotanist-s-graft/)
 - [The Emerald Abyss Coupe](https://promptbookapp.github.io/prompts/the-emerald-abyss-coupe/)
@@ -58,5 +60,3 @@
 - [The Overweight Pigeon Bakery Heist](https://promptbookapp.github.io/prompts/the-overweight-pigeon-bakery-heist/)
 - [The Molten Amber Chrysalis](https://promptbookapp.github.io/prompts/the-molten-amber-chrysalis/)
 - [The Bosphorus Dawn Crossing](https://promptbookapp.github.io/prompts/the-bosphorus-dawn-crossing/)
-- [The Truffle Fountain Croissant](https://promptbookapp.github.io/prompts/the-truffle-fountain-croissant/)
-- [The Golden Tarmac Champagne Cascade](https://promptbookapp.github.io/prompts/the-golden-tarmac-champagne-cascade/)
