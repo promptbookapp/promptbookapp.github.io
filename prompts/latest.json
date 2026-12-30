@@ -1,5 +1,53 @@
 [
  {
+  "title": "The Nebula Glassblower",
+  "slug": "the-nebula-glassblower",
+  "url": "https://promptbookapp.github.io/prompts/the-nebula-glassblower/",
+  "category": "Sci-Fi & Fantasy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798671667150-the-nebula-glassblower.jpg",
+  "date": "2026-12-22"
+ },
+ {
+  "title": "The Sunken Travertine Solarium",
+  "slug": "the-sunken-travertine-solarium",
+  "url": "https://promptbookapp.github.io/prompts/the-sunken-travertine-solarium/",
+  "category": "Architecture & Interiors",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798664597571-the-sunken-travertine-solarium.jpg",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "The Bioluminescent Coral Weaver",
+  "slug": "the-bioluminescent-coral-weaver",
+  "url": "https://promptbookapp.github.io/prompts/the-bioluminescent-coral-weaver/",
+  "category": "Underwater World",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798657314127-the-bioluminescent-coral-weaver.jpg",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "The Mud-Run Parkour Vault",
+  "slug": "the-mud-run-parkour-vault",
+  "url": "https://promptbookapp.github.io/prompts/the-mud-run-parkour-vault/",
+  "category": "Sports & Action",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798650099887-the-mud-run-parkour-vault.jpg",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "The Pulsar Astronomer's Brass Chronometer",
+  "slug": "the-pulsar-astronomer-s-brass-chronometer",
+  "url": "https://promptbookapp.github.io/prompts/the-pulsar-astronomer-s-brass-chronometer/",
+  "category": "Space & Astronomy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798642918874-the-pulsar-astronomer-s-brass-chronomete.jpg",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "The Honey Preservation Secret",
+  "slug": "the-honey-preservation-secret",
+  "url": "https://promptbookapp.github.io/prompts/the-honey-preservation-secret/",
+  "category": "Stickman Facts",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798635742963-the-honey-preservation-secret.jpg",
+  "date": "2026-12-30"
+ },
+ {
   "title": "The Sapphire Blueberry Tart",
   "slug": "the-sapphire-blueberry-tart",
   "url": "https://promptbookapp.github.io/prompts/the-sapphire-blueberry-tart/",
@@ -46,53 +94,5 @@
   "category": "Abstract & Surreal",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798592477156-the-melodic-glass-metronome.jpg",
   "date": "2026-12-30"
- },
- {
-  "title": "The Neon Bicycle Courier",
-  "slug": "the-neon-bicycle-courier",
-  "url": "https://promptbookapp.github.io/prompts/the-neon-bicycle-courier/",
-  "category": "Travel & Cities",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798585293107-the-neon-bicycle-courier.jpg",
-  "date": "2026-12-29"
- },
- {
-  "title": "The Black Tallow Dipper",
-  "slug": "the-black-tallow-dipper",
-  "url": "https://promptbookapp.github.io/prompts/the-black-tallow-dipper/",
-  "category": "Horror & Dark",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798578161036-the-black-tallow-dipper.jpg",
-  "date": "2026-12-29"
- },
- {
-  "title": "The Orbital Xenobotanist's Graft",
-  "slug": "the-orbital-xenobotanist-s-graft",
-  "url": "https://promptbookapp.github.io/prompts/the-orbital-xenobotanist-s-graft/",
-  "category": "Sci-Fi & Fantasy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798570979128-the-orbital-xenobotanist-s-graft.jpg",
-  "date": "2026-12-29"
- },
- {
-  "title": "The Emerald Abyss Coupe",
-  "slug": "the-emerald-abyss-coupe",
-  "url": "https://promptbookapp.github.io/prompts/the-emerald-abyss-coupe/",
-  "category": "Luxury Car",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798542459770-the-emerald-abyss-coupe.jpg",
-  "date": "2026-12-29"
- },
- {
-  "title": "The Arctic Fox Snow Plunge",
-  "slug": "the-arctic-fox-snow-plunge",
-  "url": "https://promptbookapp.github.io/prompts/the-arctic-fox-snow-plunge/",
-  "category": "Nature & Wildlife",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798527691898-the-arctic-fox-snow-plunge.jpg",
-  "date": "2026-12-29"
- },
- {
-  "title": "The Brutalist Moss Library",
-  "slug": "the-brutalist-moss-library",
-  "url": "https://promptbookapp.github.io/prompts/the-brutalist-moss-library/",
-  "category": "Architecture & Interiors",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798520469319-the-brutalist-moss-library.jpg",
-  "date": "2026-12-09"
  }
 ]
