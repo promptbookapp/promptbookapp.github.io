@@ -1,5 +1,45 @@
 [
  {
+  "title": "The Sapphire Blueberry Tart",
+  "slug": "the-sapphire-blueberry-tart",
+  "url": "https://promptbookapp.github.io/prompts/the-sapphire-blueberry-tart/",
+  "category": "Product & Food",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798628519505-the-sapphire-blueberry-tart.jpg",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "The Neon Ramen Alchemist",
+  "slug": "the-neon-ramen-alchemist-3",
+  "url": "https://promptbookapp.github.io/prompts/the-neon-ramen-alchemist-3/",
+  "category": "Cyberpunk",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798621406412-the-neon-ramen-alchemist.jpg",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "The Saffron Honey Glaze",
+  "slug": "the-saffron-honey-glaze",
+  "url": "https://promptbookapp.github.io/prompts/the-saffron-honey-glaze/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798614082153-the-saffron-honey-glaze.jpg",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "The Bakelite Rotary Dial",
+  "slug": "the-bakelite-rotary-dial",
+  "url": "https://promptbookapp.github.io/prompts/the-bakelite-rotary-dial/",
+  "category": "Retro & Vintage",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798606869376-the-bakelite-rotary-dial.jpg",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "The Bronze Minotaur's Labyrinth Hearth",
+  "slug": "the-bronze-minotaur-s-labyrinth-hearth",
+  "url": "https://promptbookapp.github.io/prompts/the-bronze-minotaur-s-labyrinth-hearth/",
+  "category": "Mythology & History",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798599690578-the-bronze-minotaur-s-labyrinth-hearth.jpg",
+  "date": "2026-12-30"
+ },
+ {
   "title": "The Melodic Glass Metronome",
   "slug": "the-melodic-glass-metronome",
   "url": "https://promptbookapp.github.io/prompts/the-melodic-glass-metronome/",
@@ -54,45 +94,5 @@
   "category": "Architecture & Interiors",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798520469319-the-brutalist-moss-library.jpg",
   "date": "2026-12-09"
- },
- {
-  "title": "The Million-Pound Cloud Weigh-In",
-  "slug": "the-million-pound-cloud-weigh-in",
-  "url": "https://promptbookapp.github.io/prompts/the-million-pound-cloud-weigh-in/",
-  "category": "Stickman Facts",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798515529042-the-million-pound-cloud-weigh-in.jpg",
-  "date": "2026-12-29"
- },
- {
-  "title": "The Porcelain Octopus Tea Ceremony",
-  "slug": "the-porcelain-octopus-tea-ceremony",
-  "url": "https://promptbookapp.github.io/prompts/the-porcelain-octopus-tea-ceremony/",
-  "category": "Underwater World",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798506073749-the-porcelain-octopus-tea-ceremony.jpg",
-  "date": "2026-12-29"
- },
- {
-  "title": "The Synthetic Iris Calibrator",
-  "slug": "the-synthetic-iris-calibrator",
-  "url": "https://promptbookapp.github.io/prompts/the-synthetic-iris-calibrator/",
-  "category": "Cyberpunk",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798499243709-the-synthetic-iris-calibrator.jpg",
-  "date": "2026-12-28"
- },
- {
-  "title": "The Whitewater Slalom Gate",
-  "slug": "the-whitewater-slalom-gate",
-  "url": "https://promptbookapp.github.io/prompts/the-whitewater-slalom-gate/",
-  "category": "Sports & Action",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798491732258-the-whitewater-slalom-gate.jpg",
-  "date": "2026-12-28"
- },
- {
-  "title": "The Teak Reel-to-Reel Thread",
-  "slug": "the-teak-reel-to-reel-thread",
-  "url": "https://promptbookapp.github.io/prompts/the-teak-reel-to-reel-thread/",
-  "category": "Retro & Vintage",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798484664236-the-teak-reel-to-reel-thread.jpg",
-  "date": "2026-12-28"
  }
 ]
