@@ -10,6 +10,10 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Obsidian Clockwork Heart](https://promptbookapp.github.io/prompts/the-obsidian-clockwork-heart/)
+- [The Golden Snub-Nosed Monkey Frost Berry](https://promptbookapp.github.io/prompts/the-golden-snub-nosed-monkey-frost-berry/)
+- [The Cybernetic Bonsai Pruner](https://promptbookapp.github.io/prompts/the-cybernetic-bonsai-pruner/)
+- [The Golden Spatula Champagne Peril](https://promptbookapp.github.io/prompts/the-golden-spatula-champagne-peril/)
 - [The Chefchaouen Flower Porter](https://promptbookapp.github.io/prompts/the-chefchaouen-flower-porter/)
 - [The Gilded Aviary Hatch](https://promptbookapp.github.io/prompts/the-gilded-aviary-hatch/)
 - [The Titanium Drift Monolith](https://promptbookapp.github.io/prompts/the-titanium-drift-monolith/)
@@ -56,7 +60,3 @@
 - [The Gilded Heliport Ascent](https://promptbookapp.github.io/prompts/the-gilded-heliport-ascent/)
 - [The Chalk-Dust High Dive](https://promptbookapp.github.io/prompts/the-chalk-dust-high-dive/)
 - [The Qinling Snow Monkey Feast](https://promptbookapp.github.io/prompts/the-qinling-snow-monkey-feast/)
-- [The Terraced Bamboo Atrium](https://promptbookapp.github.io/prompts/the-terraced-bamboo-atrium/)
-- [The Clocktower Cartographer](https://promptbookapp.github.io/prompts/the-clocktower-cartographer/)
-- [The Alpine Slate Funicular](https://promptbookapp.github.io/prompts/the-alpine-slate-funicular/)
-- [The Master Swordsmith's Crucible](https://promptbookapp.github.io/prompts/the-master-swordsmith-s-crucible/)
