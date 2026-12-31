@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Master Calligrapher's Inkwell](https://promptbookapp.github.io/prompts/the-master-calligrapher-s-inkwell/)
+- [The Hamster Calisthenics Blunder](https://promptbookapp.github.io/prompts/the-hamster-calisthenics-blunder/)
+- [The Cryptographer's Wax Ear](https://promptbookapp.github.io/prompts/the-cryptographer-s-wax-ear/)
 - [The Obsidian Clockwork Heart](https://promptbookapp.github.io/prompts/the-obsidian-clockwork-heart/)
 - [The Golden Snub-Nosed Monkey Frost Berry](https://promptbookapp.github.io/prompts/the-golden-snub-nosed-monkey-frost-berry/)
 - [The Cybernetic Bonsai Pruner](https://promptbookapp.github.io/prompts/the-cybernetic-bonsai-pruner/)
@@ -57,6 +60,3 @@
 - [The Obsidian Dunes Cruiser](https://promptbookapp.github.io/prompts/the-obsidian-dunes-cruiser/)
 - [The Glass Frog Rain Watch](https://promptbookapp.github.io/prompts/the-glass-frog-rain-watch/)
 - [The Void-Seed Cultivator](https://promptbookapp.github.io/prompts/the-void-seed-cultivator/)
-- [The Gilded Heliport Ascent](https://promptbookapp.github.io/prompts/the-gilded-heliport-ascent/)
-- [The Chalk-Dust High Dive](https://promptbookapp.github.io/prompts/the-chalk-dust-high-dive/)
-- [The Qinling Snow Monkey Feast](https://promptbookapp.github.io/prompts/the-qinling-snow-monkey-feast/)

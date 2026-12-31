@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Master Calligrapher's Inkwell",
+  "slug": "the-master-calligrapher-s-inkwell",
+  "url": "https://promptbookapp.github.io/prompts/the-master-calligrapher-s-inkwell/",
+  "category": "Islamic Art",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798758066089-the-master-calligrapher-s-inkwell.jpg",
+  "date": "2026-12-15"
+ },
+ {
+  "title": "The Hamster Calisthenics Blunder",
+  "slug": "the-hamster-calisthenics-blunder",
+  "url": "https://promptbookapp.github.io/prompts/the-hamster-calisthenics-blunder/",
+  "category": "Funny Animation",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798751058815-the-hamster-calisthenics-blunder.jpg",
+  "date": "2026-12-31"
+ },
+ {
+  "title": "The Cryptographer's Wax Ear",
+  "slug": "the-cryptographer-s-wax-ear",
+  "url": "https://promptbookapp.github.io/prompts/the-cryptographer-s-wax-ear/",
+  "category": "Horror & Dark",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798743846307-the-cryptographer-s-wax-ear.jpg",
+  "date": "2026-12-31"
+ },
+ {
   "title": "The Obsidian Clockwork Heart",
   "slug": "the-obsidian-clockwork-heart",
   "url": "https://promptbookapp.github.io/prompts/the-obsidian-clockwork-heart/",
@@ -70,29 +94,5 @@
   "category": "Emotional Stories",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798679043387-the-harbor-widower-s-miniature-sloop.jpg",
   "date": "2026-12-31"
- },
- {
-  "title": "The Nebula Glassblower",
-  "slug": "the-nebula-glassblower",
-  "url": "https://promptbookapp.github.io/prompts/the-nebula-glassblower/",
-  "category": "Sci-Fi & Fantasy",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798671667150-the-nebula-glassblower.jpg",
-  "date": "2026-12-22"
- },
- {
-  "title": "The Sunken Travertine Solarium",
-  "slug": "the-sunken-travertine-solarium",
-  "url": "https://promptbookapp.github.io/prompts/the-sunken-travertine-solarium/",
-  "category": "Architecture & Interiors",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798664597571-the-sunken-travertine-solarium.jpg",
-  "date": "2026-12-30"
- },
- {
-  "title": "The Bioluminescent Coral Weaver",
-  "slug": "the-bioluminescent-coral-weaver",
-  "url": "https://promptbookapp.github.io/prompts/the-bioluminescent-coral-weaver/",
-  "category": "Underwater World",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798657314127-the-bioluminescent-coral-weaver.jpg",
-  "date": "2026-12-30"
  }
 ]
