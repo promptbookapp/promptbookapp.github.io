@@ -1,5 +1,45 @@
 [
  {
+  "title": "The Chefchaouen Flower Porter",
+  "slug": "the-chefchaouen-flower-porter",
+  "url": "https://promptbookapp.github.io/prompts/the-chefchaouen-flower-porter/",
+  "category": "Travel & Cities",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798707724512-the-chefchaouen-flower-porter.jpg",
+  "date": "2026-12-31"
+ },
+ {
+  "title": "The Gilded Aviary Hatch",
+  "slug": "the-gilded-aviary-hatch",
+  "url": "https://promptbookapp.github.io/prompts/the-gilded-aviary-hatch/",
+  "category": "Prince Yellow",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798700617780-the-gilded-aviary-hatch.jpg",
+  "date": "2026-12-31"
+ },
+ {
+  "title": "The Titanium Drift Monolith",
+  "slug": "the-titanium-drift-monolith",
+  "url": "https://promptbookapp.github.io/prompts/the-titanium-drift-monolith/",
+  "category": "Luxury Car",
+  "image": "",
+  "date": "2026-12-31"
+ },
+ {
+  "title": "The Resplendent Quetzal Canopy Dive",
+  "slug": "the-resplendent-quetzal-canopy-dive",
+  "url": "https://promptbookapp.github.io/prompts/the-resplendent-quetzal-canopy-dive/",
+  "category": "Nature & Wildlife",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798686076609-the-resplendent-quetzal-canopy-dive.jpg",
+  "date": "2026-12-31"
+ },
+ {
+  "title": "The Harbor Widower's Miniature Sloop",
+  "slug": "the-harbor-widower-s-miniature-sloop",
+  "url": "https://promptbookapp.github.io/prompts/the-harbor-widower-s-miniature-sloop/",
+  "category": "Emotional Stories",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798679043387-the-harbor-widower-s-miniature-sloop.jpg",
+  "date": "2026-12-31"
+ },
+ {
   "title": "The Nebula Glassblower",
   "slug": "the-nebula-glassblower",
   "url": "https://promptbookapp.github.io/prompts/the-nebula-glassblower/",
@@ -53,46 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-sapphire-blueberry-tart/",
   "category": "Product & Food",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798628519505-the-sapphire-blueberry-tart.jpg",
-  "date": "2026-12-30"
- },
- {
-  "title": "The Neon Ramen Alchemist",
-  "slug": "the-neon-ramen-alchemist-3",
-  "url": "https://promptbookapp.github.io/prompts/the-neon-ramen-alchemist-3/",
-  "category": "Cyberpunk",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798621406412-the-neon-ramen-alchemist.jpg",
-  "date": "2026-12-30"
- },
- {
-  "title": "The Saffron Honey Glaze",
-  "slug": "the-saffron-honey-glaze",
-  "url": "https://promptbookapp.github.io/prompts/the-saffron-honey-glaze/",
-  "category": "Cooking & Recipes",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798614082153-the-saffron-honey-glaze.jpg",
-  "date": "2026-12-30"
- },
- {
-  "title": "The Bakelite Rotary Dial",
-  "slug": "the-bakelite-rotary-dial",
-  "url": "https://promptbookapp.github.io/prompts/the-bakelite-rotary-dial/",
-  "category": "Retro & Vintage",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798606869376-the-bakelite-rotary-dial.jpg",
-  "date": "2026-12-30"
- },
- {
-  "title": "The Bronze Minotaur's Labyrinth Hearth",
-  "slug": "the-bronze-minotaur-s-labyrinth-hearth",
-  "url": "https://promptbookapp.github.io/prompts/the-bronze-minotaur-s-labyrinth-hearth/",
-  "category": "Mythology & History",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798599690578-the-bronze-minotaur-s-labyrinth-hearth.jpg",
-  "date": "2026-12-30"
- },
- {
-  "title": "The Melodic Glass Metronome",
-  "slug": "the-melodic-glass-metronome",
-  "url": "https://promptbookapp.github.io/prompts/the-melodic-glass-metronome/",
-  "category": "Abstract & Surreal",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798592477156-the-melodic-glass-metronome.jpg",
   "date": "2026-12-30"
  }
 ]

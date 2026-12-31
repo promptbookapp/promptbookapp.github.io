@@ -10,6 +10,11 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Chefchaouen Flower Porter](https://promptbookapp.github.io/prompts/the-chefchaouen-flower-porter/)
+- [The Gilded Aviary Hatch](https://promptbookapp.github.io/prompts/the-gilded-aviary-hatch/)
+- [The Titanium Drift Monolith](https://promptbookapp.github.io/prompts/the-titanium-drift-monolith/)
+- [The Resplendent Quetzal Canopy Dive](https://promptbookapp.github.io/prompts/the-resplendent-quetzal-canopy-dive/)
+- [The Harbor Widower's Miniature Sloop](https://promptbookapp.github.io/prompts/the-harbor-widower-s-miniature-sloop/)
 - [The Nebula Glassblower](https://promptbookapp.github.io/prompts/the-nebula-glassblower/)
 - [The Sunken Travertine Solarium](https://promptbookapp.github.io/prompts/the-sunken-travertine-solarium/)
 - [The Bioluminescent Coral Weaver](https://promptbookapp.github.io/prompts/the-bioluminescent-coral-weaver/)
@@ -55,8 +60,3 @@
 - [The Clocktower Cartographer](https://promptbookapp.github.io/prompts/the-clocktower-cartographer/)
 - [The Alpine Slate Funicular](https://promptbookapp.github.io/prompts/the-alpine-slate-funicular/)
 - [The Master Swordsmith's Crucible](https://promptbookapp.github.io/prompts/the-master-swordsmith-s-crucible/)
-- [The Amber Darkroom Bloom](https://promptbookapp.github.io/prompts/the-amber-darkroom-bloom/)
-- [The Obsidian Forge of Hephaestus](https://promptbookapp.github.io/prompts/the-obsidian-forge-of-hephaestus/)
-- [The Lantern Carver's Alley](https://promptbookapp.github.io/prompts/the-lantern-carver-s-alley/)
-- [The Prehistoric Shark Timeline](https://promptbookapp.github.io/prompts/the-prehistoric-shark-timeline/)
-- [The Quicksilver Origami Blossom](https://promptbookapp.github.io/prompts/the-quicksilver-origami-blossom/)
