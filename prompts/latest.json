@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Whispering Bone Carver",
+  "slug": "the-whispering-bone-carver",
+  "url": "https://promptbookapp.github.io/prompts/the-whispering-bone-carver/",
+  "category": "Horror & Dark",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798779680029-the-whispering-bone-carver.jpg",
+  "date": "2027-01-01"
+ },
+ {
+  "title": "The Master Calligrapher's Inkwell",
+  "slug": "the-master-calligrapher-s-inkwell",
+  "url": "https://promptbookapp.github.io/prompts/the-master-calligrapher-s-inkwell/",
+  "category": "Islamic Art",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798772485691-the-master-calligrapher-s-inkwell.jpg",
+  "date": "2026-12-15"
+ },
+ {
+  "title": "The Terrarium Lighthouse Keeper",
+  "slug": "the-terrarium-lighthouse-keeper",
+  "url": "https://promptbookapp.github.io/prompts/the-terrarium-lighthouse-keeper/",
+  "category": "Miniature & 3D",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798765274428-the-terrarium-lighthouse-keeper.jpg",
+  "date": "2027-01-01"
+ },
+ {
   "title": "The Master Calligrapher's Inkwell",
   "slug": "the-master-calligrapher-s-inkwell",
   "url": "https://promptbookapp.github.io/prompts/the-master-calligrapher-s-inkwell/",
@@ -69,30 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-gilded-aviary-hatch/",
   "category": "Prince Yellow",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798700617780-the-gilded-aviary-hatch.jpg",
-  "date": "2026-12-31"
- },
- {
-  "title": "The Titanium Drift Monolith",
-  "slug": "the-titanium-drift-monolith",
-  "url": "https://promptbookapp.github.io/prompts/the-titanium-drift-monolith/",
-  "category": "Luxury Car",
-  "image": "",
-  "date": "2026-12-31"
- },
- {
-  "title": "The Resplendent Quetzal Canopy Dive",
-  "slug": "the-resplendent-quetzal-canopy-dive",
-  "url": "https://promptbookapp.github.io/prompts/the-resplendent-quetzal-canopy-dive/",
-  "category": "Nature & Wildlife",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798686076609-the-resplendent-quetzal-canopy-dive.jpg",
-  "date": "2026-12-31"
- },
- {
-  "title": "The Harbor Widower's Miniature Sloop",
-  "slug": "the-harbor-widower-s-miniature-sloop",
-  "url": "https://promptbookapp.github.io/prompts/the-harbor-widower-s-miniature-sloop/",
-  "category": "Emotional Stories",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798679043387-the-harbor-widower-s-miniature-sloop.jpg",
   "date": "2026-12-31"
  }
 ]

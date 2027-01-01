@@ -10,6 +10,9 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Whispering Bone Carver](https://promptbookapp.github.io/prompts/the-whispering-bone-carver/)
+- [The Master Calligrapher's Inkwell](https://promptbookapp.github.io/prompts/the-master-calligrapher-s-inkwell/)
+- [The Terrarium Lighthouse Keeper](https://promptbookapp.github.io/prompts/the-terrarium-lighthouse-keeper/)
 - [The Master Calligrapher's Inkwell](https://promptbookapp.github.io/prompts/the-master-calligrapher-s-inkwell/)
 - [The Hamster Calisthenics Blunder](https://promptbookapp.github.io/prompts/the-hamster-calisthenics-blunder/)
 - [The Cryptographer's Wax Ear](https://promptbookapp.github.io/prompts/the-cryptographer-s-wax-ear/)
@@ -57,6 +60,3 @@
 - [The Violin Hollow Atelier](https://promptbookapp.github.io/prompts/the-violin-hollow-atelier/)
 - [The Prima Ballerina's Keepsake](https://promptbookapp.github.io/prompts/the-prima-ballerina-s-keepsake/)
 - [The Ottoman Astrolabe Scholar](https://promptbookapp.github.io/prompts/the-ottoman-astrolabe-scholar/)
-- [The Obsidian Dunes Cruiser](https://promptbookapp.github.io/prompts/the-obsidian-dunes-cruiser/)
-- [The Glass Frog Rain Watch](https://promptbookapp.github.io/prompts/the-glass-frog-rain-watch/)
-- [The Void-Seed Cultivator](https://promptbookapp.github.io/prompts/the-void-seed-cultivator/)
