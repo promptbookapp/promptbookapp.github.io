@@ -10,6 +10,11 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Alabaster Dune Tourer](https://promptbookapp.github.io/prompts/the-alabaster-dune-tourer/)
+- [The Chalk-Dust High Altitude Boulder Leap](https://promptbookapp.github.io/prompts/the-chalk-dust-high-altitude-boulder-leap/)
+- [The Sumerian Cuneiform Scribe](https://promptbookapp.github.io/prompts/the-sumerian-cuneiform-scribe-2/)
+- [The Pygmy Seahorse Kelp Ballet](https://promptbookapp.github.io/prompts/the-pygmy-seahorse-kelp-ballet/)
+- [The Twilight Wagasa Restoration](https://promptbookapp.github.io/prompts/the-twilight-wagasa-restoration/)
 - [The Whispering Bone Carver](https://promptbookapp.github.io/prompts/the-whispering-bone-carver/)
 - [The Master Calligrapher's Inkwell](https://promptbookapp.github.io/prompts/the-master-calligrapher-s-inkwell/)
 - [The Terrarium Lighthouse Keeper](https://promptbookapp.github.io/prompts/the-terrarium-lighthouse-keeper/)
@@ -55,8 +60,3 @@
 - [The Diamond Oyster Caviar Plunge](https://promptbookapp.github.io/prompts/the-diamond-oyster-caviar-plunge/)
 - [The Emerald Matcha Whisk](https://promptbookapp.github.io/prompts/the-emerald-matcha-whisk/)
 - [The Alpine Ibex Cliff Leap](https://promptbookapp.github.io/prompts/the-alpine-ibex-cliff-leap/)
-- [The Ravenna Mosaicist's Golden Tessera](https://promptbookapp.github.io/prompts/the-ravenna-mosaicist-s-golden-tessera/)
-- [The Cloudbreak Torii Ritual](https://promptbookapp.github.io/prompts/the-cloudbreak-torii-ritual/)
-- [The Violin Hollow Atelier](https://promptbookapp.github.io/prompts/the-violin-hollow-atelier/)
-- [The Prima Ballerina's Keepsake](https://promptbookapp.github.io/prompts/the-prima-ballerina-s-keepsake/)
-- [The Ottoman Astrolabe Scholar](https://promptbookapp.github.io/prompts/the-ottoman-astrolabe-scholar/)
