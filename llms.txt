@@ -10,6 +10,10 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Spiny Bush Viper Dew Coil](https://promptbookapp.github.io/prompts/the-spiny-bush-viper-dew-coil/)
+- [The Overstuffed Puffin Luggage Fiasco](https://promptbookapp.github.io/prompts/the-overstuffed-puffin-luggage-fiasco/)
+- [The Celluloid Projectionist's Loop](https://promptbookapp.github.io/prompts/the-celluloid-projectionist-s-loop/)
+- [The Crystallized Sugar Sphere Affogato](https://promptbookapp.github.io/prompts/the-crystallized-sugar-sphere-affogato/)
 - [The Alabaster Dune Tourer](https://promptbookapp.github.io/prompts/the-alabaster-dune-tourer/)
 - [The Chalk-Dust High Altitude Boulder Leap](https://promptbookapp.github.io/prompts/the-chalk-dust-high-altitude-boulder-leap/)
 - [The Sumerian Cuneiform Scribe](https://promptbookapp.github.io/prompts/the-sumerian-cuneiform-scribe-2/)
@@ -56,7 +60,3 @@
 - [The Overweight Pug Skateboard Panic](https://promptbookapp.github.io/prompts/the-overweight-pug-skateboard-panic/)
 - [The Ruby Vault Deposit](https://promptbookapp.github.io/prompts/the-ruby-vault-deposit/)
 - [The Comet Geologist](https://promptbookapp.github.io/prompts/the-comet-geologist/)
-- [The Glazed Citrus Brioche](https://promptbookapp.github.io/prompts/the-glazed-citrus-brioche/)
-- [The Diamond Oyster Caviar Plunge](https://promptbookapp.github.io/prompts/the-diamond-oyster-caviar-plunge/)
-- [The Emerald Matcha Whisk](https://promptbookapp.github.io/prompts/the-emerald-matcha-whisk/)
-- [The Alpine Ibex Cliff Leap](https://promptbookapp.github.io/prompts/the-alpine-ibex-cliff-leap/)
