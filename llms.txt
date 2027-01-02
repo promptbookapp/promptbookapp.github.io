@@ -10,6 +10,10 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Pocket Watch Atelier](https://promptbookapp.github.io/prompts/the-pocket-watch-atelier/)
+- [The Foaming Brown Butter Scallop Baste](https://promptbookapp.github.io/prompts/the-foaming-brown-butter-scallop-baste/)
+- [The Venetian Dawn Lantern](https://promptbookapp.github.io/prompts/the-venetian-dawn-lantern/)
+- [The Golden Lobster Leash](https://promptbookapp.github.io/prompts/the-golden-lobster-leash/)
 - [The Brutalist Moss Alcove](https://promptbookapp.github.io/prompts/the-brutalist-moss-alcove/)
 - [The Jade Geometer's Ribbon](https://promptbookapp.github.io/prompts/the-jade-geometer-s-ribbon/)
 - [The Rings of Saturn Ice Harvester](https://promptbookapp.github.io/prompts/the-rings-of-saturn-ice-harvester/)
@@ -56,7 +60,3 @@
 - [The Emerald Abyss Coupe](https://promptbookapp.github.io/prompts/the-emerald-abyss-coupe/)
 - [The Arctic Fox Snow Plunge](https://promptbookapp.github.io/prompts/the-arctic-fox-snow-plunge/)
 - [The Brutalist Moss Library](https://promptbookapp.github.io/prompts/the-brutalist-moss-library/)
-- [The Million-Pound Cloud Weigh-In](https://promptbookapp.github.io/prompts/the-million-pound-cloud-weigh-in/)
-- [The Porcelain Octopus Tea Ceremony](https://promptbookapp.github.io/prompts/the-porcelain-octopus-tea-ceremony/)
-- [The Synthetic Iris Calibrator](https://promptbookapp.github.io/prompts/the-synthetic-iris-calibrator/)
-- [The Whitewater Slalom Gate](https://promptbookapp.github.io/prompts/the-whitewater-slalom-gate/)

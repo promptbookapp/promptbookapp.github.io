@@ -1,5 +1,37 @@
 [
  {
+  "title": "The Pocket Watch Atelier",
+  "slug": "the-pocket-watch-atelier",
+  "url": "https://promptbookapp.github.io/prompts/the-pocket-watch-atelier/",
+  "category": "Miniature & 3D",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798895106116-the-pocket-watch-atelier.jpg",
+  "date": "2027-01-02"
+ },
+ {
+  "title": "The Foaming Brown Butter Scallop Baste",
+  "slug": "the-foaming-brown-butter-scallop-baste",
+  "url": "https://promptbookapp.github.io/prompts/the-foaming-brown-butter-scallop-baste/",
+  "category": "Cooking & Recipes",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798888001656-the-foaming-brown-butter-scallop-baste.jpg",
+  "date": "2027-01-02"
+ },
+ {
+  "title": "The Venetian Dawn Lantern",
+  "slug": "the-venetian-dawn-lantern",
+  "url": "https://promptbookapp.github.io/prompts/the-venetian-dawn-lantern/",
+  "category": "Travel & Cities",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798880498215-the-venetian-dawn-lantern.jpg",
+  "date": "2027-01-02"
+ },
+ {
+  "title": "The Golden Lobster Leash",
+  "slug": "the-golden-lobster-leash",
+  "url": "https://promptbookapp.github.io/prompts/the-golden-lobster-leash/",
+  "category": "Eccentric Luxury Skits",
+  "image": "",
+  "date": "2027-01-02"
+ },
+ {
   "title": "The Brutalist Moss Alcove",
   "slug": "the-brutalist-moss-alcove",
   "url": "https://promptbookapp.github.io/prompts/the-brutalist-moss-alcove/",
@@ -12,7 +44,7 @@
   "slug": "the-jade-geometer-s-ribbon",
   "url": "https://promptbookapp.github.io/prompts/the-jade-geometer-s-ribbon/",
   "category": "Abstract & Surreal",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798859136523-the-jade-geometer-s-ribbon.jpg",
+  "image": "",
   "date": "2027-01-02"
  },
  {
@@ -61,38 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-crystallized-sugar-sphere-affogato/",
   "category": "Product & Food",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798823192382-the-crystallized-sugar-sphere-affogato.jpg",
-  "date": "2027-01-01"
- },
- {
-  "title": "The Alabaster Dune Tourer",
-  "slug": "the-alabaster-dune-tourer",
-  "url": "https://promptbookapp.github.io/prompts/the-alabaster-dune-tourer/",
-  "category": "Luxury Car",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798815732654-the-alabaster-dune-tourer.jpg",
-  "date": "2027-01-01"
- },
- {
-  "title": "The Chalk-Dust High Altitude Boulder Leap",
-  "slug": "the-chalk-dust-high-altitude-boulder-leap",
-  "url": "https://promptbookapp.github.io/prompts/the-chalk-dust-high-altitude-boulder-leap/",
-  "category": "Sports & Action",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798808488225-the-chalk-dust-high-altitude-boulder-lea.jpg",
-  "date": "2027-01-01"
- },
- {
-  "title": "The Sumerian Cuneiform Scribe",
-  "slug": "the-sumerian-cuneiform-scribe-2",
-  "url": "https://promptbookapp.github.io/prompts/the-sumerian-cuneiform-scribe-2/",
-  "category": "Mythology & History",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798801484674-the-sumerian-cuneiform-scribe.jpg",
-  "date": "2027-01-01"
- },
- {
-  "title": "The Pygmy Seahorse Kelp Ballet",
-  "slug": "the-pygmy-seahorse-kelp-ballet",
-  "url": "https://promptbookapp.github.io/prompts/the-pygmy-seahorse-kelp-ballet/",
-  "category": "Underwater World",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798794231467-the-pygmy-seahorse-kelp-ballet.jpg",
   "date": "2027-01-01"
  }
 ]
