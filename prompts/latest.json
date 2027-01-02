@@ -1,5 +1,37 @@
 [
  {
+  "title": "The Brutalist Moss Alcove",
+  "slug": "the-brutalist-moss-alcove",
+  "url": "https://promptbookapp.github.io/prompts/the-brutalist-moss-alcove/",
+  "category": "Architecture & Interiors",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798866358294-the-brutalist-moss-alcove.jpg",
+  "date": "2027-01-02"
+ },
+ {
+  "title": "The Jade Geometer's Ribbon",
+  "slug": "the-jade-geometer-s-ribbon",
+  "url": "https://promptbookapp.github.io/prompts/the-jade-geometer-s-ribbon/",
+  "category": "Abstract & Surreal",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798859136523-the-jade-geometer-s-ribbon.jpg",
+  "date": "2027-01-02"
+ },
+ {
+  "title": "The Rings of Saturn Ice Harvester",
+  "slug": "the-rings-of-saturn-ice-harvester",
+  "url": "https://promptbookapp.github.io/prompts/the-rings-of-saturn-ice-harvester/",
+  "category": "Space & Astronomy",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798858459611-the-rings-of-saturn-ice-harvester.jpg",
+  "date": "2027-01-02"
+ },
+ {
+  "title": "The Arctic Fox Snow Drift Dive",
+  "slug": "the-arctic-fox-snow-drift-dive",
+  "url": "https://promptbookapp.github.io/prompts/the-arctic-fox-snow-drift-dive/",
+  "category": "Animal Content",
+  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798851696531-the-arctic-fox-snow-drift-dive.jpg",
+  "date": "2027-01-02"
+ },
+ {
   "title": "The Spiny Bush Viper Dew Coil",
   "slug": "the-spiny-bush-viper-dew-coil",
   "url": "https://promptbookapp.github.io/prompts/the-spiny-bush-viper-dew-coil/",
@@ -61,38 +93,6 @@
   "url": "https://promptbookapp.github.io/prompts/the-pygmy-seahorse-kelp-ballet/",
   "category": "Underwater World",
   "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798794231467-the-pygmy-seahorse-kelp-ballet.jpg",
-  "date": "2027-01-01"
- },
- {
-  "title": "The Twilight Wagasa Restoration",
-  "slug": "the-twilight-wagasa-restoration",
-  "url": "https://promptbookapp.github.io/prompts/the-twilight-wagasa-restoration/",
-  "category": "Anime",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798786870746-the-twilight-wagasa-restoration.jpg",
-  "date": "2027-01-01"
- },
- {
-  "title": "The Whispering Bone Carver",
-  "slug": "the-whispering-bone-carver",
-  "url": "https://promptbookapp.github.io/prompts/the-whispering-bone-carver/",
-  "category": "Horror & Dark",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798779680029-the-whispering-bone-carver.jpg",
-  "date": "2027-01-01"
- },
- {
-  "title": "The Master Calligrapher's Inkwell",
-  "slug": "the-master-calligrapher-s-inkwell",
-  "url": "https://promptbookapp.github.io/prompts/the-master-calligrapher-s-inkwell/",
-  "category": "Islamic Art",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798772485691-the-master-calligrapher-s-inkwell.jpg",
-  "date": "2026-12-15"
- },
- {
-  "title": "The Terrarium Lighthouse Keeper",
-  "slug": "the-terrarium-lighthouse-keeper",
-  "url": "https://promptbookapp.github.io/prompts/the-terrarium-lighthouse-keeper/",
-  "category": "Miniature & 3D",
-  "image": "https://raw.githubusercontent.com/mansoorkhan8185/prompt-book-auto/main/images/1798765274428-the-terrarium-lighthouse-keeper.jpg",
   "date": "2027-01-01"
  }
 ]

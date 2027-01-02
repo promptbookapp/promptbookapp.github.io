@@ -10,6 +10,10 @@
 - AI prompt book PDF: https://promptbookapp.github.io/ai-prompt-book-pdf/
 
 ## Latest prompts
+- [The Brutalist Moss Alcove](https://promptbookapp.github.io/prompts/the-brutalist-moss-alcove/)
+- [The Jade Geometer's Ribbon](https://promptbookapp.github.io/prompts/the-jade-geometer-s-ribbon/)
+- [The Rings of Saturn Ice Harvester](https://promptbookapp.github.io/prompts/the-rings-of-saturn-ice-harvester/)
+- [The Arctic Fox Snow Drift Dive](https://promptbookapp.github.io/prompts/the-arctic-fox-snow-drift-dive/)
 - [The Spiny Bush Viper Dew Coil](https://promptbookapp.github.io/prompts/the-spiny-bush-viper-dew-coil/)
 - [The Overstuffed Puffin Luggage Fiasco](https://promptbookapp.github.io/prompts/the-overstuffed-puffin-luggage-fiasco/)
 - [The Celluloid Projectionist's Loop](https://promptbookapp.github.io/prompts/the-celluloid-projectionist-s-loop/)
@@ -56,7 +60,3 @@
 - [The Porcelain Octopus Tea Ceremony](https://promptbookapp.github.io/prompts/the-porcelain-octopus-tea-ceremony/)
 - [The Synthetic Iris Calibrator](https://promptbookapp.github.io/prompts/the-synthetic-iris-calibrator/)
 - [The Whitewater Slalom Gate](https://promptbookapp.github.io/prompts/the-whitewater-slalom-gate/)
-- [The Teak Reel-to-Reel Thread](https://promptbookapp.github.io/prompts/the-teak-reel-to-reel-thread/)
-- [The Overweight Pug Skateboard Panic](https://promptbookapp.github.io/prompts/the-overweight-pug-skateboard-panic/)
-- [The Ruby Vault Deposit](https://promptbookapp.github.io/prompts/the-ruby-vault-deposit/)
-- [The Comet Geologist](https://promptbookapp.github.io/prompts/the-comet-geologist/)
